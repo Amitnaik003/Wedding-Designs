@@ -1,0 +1,8 @@
+{
+  "name": "wedding-demo-gallery",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
+

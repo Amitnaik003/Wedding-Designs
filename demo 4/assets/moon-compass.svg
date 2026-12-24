@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="410" viewBox="0 0 520 410" fill="none">
+  <defs>
+    <radialGradient id="sky" cx="260" cy="164" r="238" gradientUnits="userSpaceOnUse"><stop stop-color="#34486c"/><stop offset=".76" stop-color="#1c294a"/><stop offset="1" stop-color="#141c35"/></radialGradient>
+    <linearGradient id="moon" x1="224" y1="112" x2="321" y2="302" gradientUnits="userSpaceOnUse"><stop stop-color="#ffdf9d"/><stop offset=".55" stop-color="#d7ab6e"/><stop offset="1" stop-color="#af7e54"/></linearGradient>
+    <pattern id="dots" width="45" height="59" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r=".75" fill="#bac8ed" opacity=".65"/><circle cx="33" cy="47" r=".51" fill="#bac8ed" opacity=".64"/><circle cx="42" cy="28" r=".4" fill="#bac8ed" opacity=".73"/></pattern>
+    <clipPath id="crescent"><path d="M290 125c-35 20-49 64-31 101 18 37 60 54 98 42-30 37-81 48-123 24-45-26-60-83-34-129 17-29 50-46 90-38Z"/></clipPath>
+    <g id="star" fill="#f2d195"><path d="M0-8C1-3 3-1 8 0 3 1 1 3 0 8-1 3-3 1-8 0-3-1-1-3 0-8Z"/><circle r="1.15" fill="#fff2c6"/></g>
+  </defs>
+  <path d="M0 0h520v410H0z" fill="url(#sky)"/>
+  <path d="M0 0h520v410H0z" fill="url(#dots)"/>
+  <path d="M13 13h494v384H13zM21 21h478v368H21z" stroke="#ccb080" stroke-opacity=".45" stroke-width=".8"/>
+  <circle cx="260" cy="199" r="143" stroke="#bba5b1" opacity=".63"/>
+  <circle cx="260" cy="199" r="136" stroke="#9dabcc" opacity=".75" stroke-dasharray="1.5 3.6"/>
+  <circle cx="260" cy="199" r="124" stroke="#c2a589" opacity=".55"/>
+  <path d="M260 64v270m-143-135h286M151 89l218 220m0-220L151 309" stroke="#a6b4d5" stroke-width=".77" stroke-opacity=".39" stroke-dasharray="2 5"/>
+  <path d="M260 52l5 11-5 11-5-11Zm0 271 5 11-5 11-5-11ZM103 199l11-5 11 5-11 5zm292 0 11-5 11 5-11 5Z" fill="#d9af75"/>
+  <path d="M290 125c-35 20-49 64-31 101 18 37 60 54 98 42-30 37-81 48-123 24-45-26-60-83-34-129 17-29 50-46 90-38Z" fill="url(#moon)" stroke="#ffe0a0" stroke-width="1.5"/>
+  <g clip-path="url(#crescent)" stroke="#855e58" opacity=".46" stroke-width=".75">
+    <path d="M188 222c28 57 84 83 155 62M191 211c27 58 86 85 158 67M192 200c29 60 97 84 165 73m-162-85c26 50 83 80 153 79m-149-90c21 46 71 75 130 76m-124-84c20 37 52 60 97 72m-88-81c14 30 40 52 63 56m-54-65c10 24 23 40 38 52m-28-60c5 13 12 23 23 34m-13-47c3 11 9 23 16 28m-6-37c2 9 5 14 12 21"/>
+    <circle cx="233" cy="241" r="10"/><circle cx="219" cy="205" r="6"/><circle cx="266" cy="277" r="8"/><circle cx="237" cy="166" r="5"/>
+  </g>
+  <ellipse cx="260" cy="199" rx="176" ry="59" transform="rotate(-17 260 199)" stroke="#d8b68e" stroke-opacity=".66" stroke-width=".85"/>
+  <ellipse cx="260" cy="199" rx="163" ry="69" transform="rotate(22 260 199)" stroke="#afbfdd" stroke-opacity=".46" stroke-width=".8" stroke-dasharray="1 4"/>
+  <g fill="#c7d3ea"><circle cx="173" cy="111" r="1.6"/><circle cx="319" cy="97" r="1.55"/><circle cx="360" cy="169" r="1.45"/><circle cx="323" cy="203" r="2"/><circle cx="304" cy="222" r="1.25"/><circle cx="372" cy="216" r="1.66"/><circle cx="141" cy="263" r="1.61"/><circle cx="166" cy="276" r="1.55"/></g>
+  <use href="#star" x="326" y="157"/><use href="#star" transform="translate(345 192) scale(.6)"/><use href="#star" transform="translate(296 186) scale(.52)"/><use href="#star" transform="translate(139 162) scale(.7)"/><use href="#star" transform="translate(389 102) scale(.58)"/><use href="#star" x="74" y="81" opacity=".64"/><use href="#star" x="445" y="329" opacity=".67"/>
+  <g fill="#e4cb9b" font-family="Georgia,serif" font-size="12" letter-spacing="2"><text x="260" y="45" text-anchor="middle">N</text><text x="422" y="203">E</text><text x="260" y="360" text-anchor="middle">S</text><text x="96" y="203" text-anchor="end">W</text></g>
+  <path d="M59 366h82m238 0h82" stroke="#c7ac7e" stroke-width=".8" opacity=".66"/>
+  <text x="260" y="377" fill="#d6c49f" font-family="Georgia,serif" font-size="10" letter-spacing="3.35" text-anchor="middle">BENGALURU · INDIA</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5d1112"/>
+      <stop offset=".48" stop-color="#96201a"/>
+      <stop offset="1" stop-color="#480e10"/>
+    </linearGradient>
+    <linearGradient id="zari" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbe4a4"/>
+      <stop offset=".5" stop-color="#d89d3e"/>
+      <stop offset="1" stop-color="#f7da92"/>
+    </linearGradient>
+    <pattern id="temple" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 40 L20 6 L40 40" stroke="#f5d17d" stroke-width="1.2" fill="#e5b352" fill-opacity=".18"/>
+      <path d="M12 40 L20 22 L28 40" stroke="#ffe7a8" stroke-width=".8"/>
+      <circle cx="20" cy="4" r="1.6" fill="#ffe7a8"/>
+    </pattern>
+    <pattern id="jaal" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M30 4 C44 18 44 42 30 56 C16 42 16 18 30 4Z" stroke="#f0c76f" stroke-opacity=".42" stroke-width=".9"/>
+      <path d="M4 30 C18 16 42 16 56 30 C42 44 18 44 4 30Z" stroke="#f0c76f" stroke-opacity=".42" stroke-width=".9"/>
+      <circle cx="30" cy="30" r="3" fill="#ffd983" fill-opacity=".55"/>
+    </pattern>
+    <filter id="weave"><feTurbulence type="fractalNoise" baseFrequency=".04 .85" numOctaves="2"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#silk)"/>
+  <rect y="110" width="800" height="380" fill="url(#jaal)"/>
+  <!-- Kanchipuram Top & Bottom Korvai Zari Borders -->
+  <rect width="800" height="106" fill="url(#zari)" fill-opacity=".2"/>
+  <rect y="494" width="800" height="106" fill="url(#zari)" fill-opacity=".2"/>
+  <rect y="64" width="800" height="40" fill="url(#temple)"/>
+  <rect y="496" width="800" height="40" fill="url(#temple)" transform="scale(1 -1) translate(0 -1032)"/>
+  <line x1="0" y1="22" x2="800" y2="22" stroke="#fbe4a4" stroke-width="2"/>
+  <line x1="0" y1="34" x2="800" y2="34" stroke="#fbe4a4" stroke-width=".8" stroke-dasharray="4 4"/>
+  <line x1="0" y1="108" x2="800" y2="108" stroke="#fbe4a4" stroke-width="1.6"/>
+  <line x1="0" y1="492" x2="800" y2="492" stroke="#fbe4a4" stroke-width="1.6"/>
+  <line x1="0" y1="566" x2="800" y2="566" stroke="#fbe4a4" stroke-width=".8" stroke-dasharray="4 4"/>
+  <line x1="0" y1="578" x2="800" y2="578" stroke="#fbe4a4" stroke-width="2"/>
+  <!-- Central Woven Lotus Medallion -->
+  <g transform="translate(400 300)">
+    <circle r="118" fill="#541010" fill-opacity=".68" stroke="url(#zari)" stroke-width="2.2"/>
+    <circle r="102" fill="none" stroke="#fbe4a4" stroke-opacity=".55" stroke-dasharray="2 5"/>
+    <circle r="86" fill="none" stroke="url(#zari)" stroke-width="1.2"/>
+    <g stroke="#fae2a2" stroke-width="1.2" fill="#e5b352" fill-opacity=".2">
+      <path d="M0-78C20-48 20-18 0 0-20-18-20-48 0-78Z"/>
+      <path d="M0-78C20-48 20-18 0 0-20-18-20-48 0-78Z" transform="rotate(45)"/>
+      <path d="M0-78C20-48 20-18 0 0-20-18-20-48 0-78Z" transform="rotate(90)"/>
+      <path d="M0-78C20-48 20-18 0 0-20-18-20-48 0-78Z" transform="rotate(135)"/>
+      <path d="M0-78C20-48 20-18 0 0-20-18-20-48 0-78Z" transform="rotate(180)"/>
+      <path d="M0-78C20-48 20-18 0 0-20-18-20-48 0-78Z" transform="rotate(225)"/>
+      <path d="M0-78C20-48 20-18 0 0-20-18-20-48 0-78Z" transform="rotate(270)"/>
+      <path d="M0-78C20-48 20-18 0 0-20-18-20-48 0-78Z" transform="rotate(315)"/>
+    </g>
+    <circle r="18" fill="url(#zari)"/>
+    <circle r="9" fill="#6b1414"/>
+  </g>
+  <rect width="800" height="600" filter="url(#weave)" opacity=".11" style="mix-blend-mode:soft-light"/>
+</svg>

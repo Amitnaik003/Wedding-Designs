@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eff6ef">
+  <meta name="description" content="Join Ananya and Arjun for a garden wedding in Bengaluru, 12–14 February 2027.">
+  <title>Ananya &amp; Arjun — A Wedding in the Garden</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../smooth-ui.css">
+  <script src="../smooth-ui.js" defer></script>
+  <script src="assets/three.min.js" defer></script>
+  <script src="garden.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-flower" viewBox="0 0 32 32">
+      <path d="M16 3c1.5 6.5 6.5 11.5 13 13-6.5 1.5-11.5 6.5-13 13C14.5 22.5 9.5 17.5 3 16 9.5 14.5 14.5 9.5 16 3Z"/>
+      <path d="M16 10c.6 3 3 5.4 6 6-3 .6-5.4 3-6 6-.6-3-3-5.4-6-6 3-.6 5.4-3 6-6ZM7 7l1.5 1.5M25 7l-1.5 1.5M25 25l-1.5-1.5M7 25l1.5-1.5"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6m-9 0h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.3 5.3l1.4 1.4m10.6 10.6 1.4 1.4m0-13.4-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.7 14.9A8.7 8.7 0 0 1 9.1 3.3a8.8 8.8 0 1 0 11.6 11.6ZM17 4v4m-2-2h4"/></symbol>
+    <symbol id="i-courtyard" viewBox="0 0 24 24"><path d="M3 19h18M5 19V8m14 11V8M3 8h18M5 6c4 0 5.5-2.5 7-4 1.5 1.5 3 4 7 4m-9 13v-4a2 2 0 0 1 4 0v4"/></symbol>
+    <symbol id="i-drag" viewBox="0 0 24 24"><path d="M4 12h16m-3-3 3 3-3 3m-10-6-3 3 3 3M12 5v2m0 10v2"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Zm8 4.5L12 12 4 7.5M12 12v9"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></symbol>
+    <symbol id="i-rain" viewBox="0 0 32 32"><path d="M3 18a13 13 0 0 1 26 0H3ZM16 5v-2m0 15v8a3 3 0 0 0 6 0M4 25l-1 2m7-5-1 2m17-2-1 2"/><path d="M16 5c-4 2-6.5 6-6.5 13M16 5c4 2 6.5 6 6.5 13"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 32 32"><path d="M7 14h16v6a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7v-6Zm16 1h2a3 3 0 1 1 0 6h-2M4 29h24M12 11c-4-2 4-4 0-6m6 6c-4-2 4-4 0-6"/></symbol>
+    <symbol id="i-hills" viewBox="0 0 32 32"><path d="M3 26h26M3 23l7-8 6 7 4-4 9 5M16 14a5 5 0 1 1 10 0m-5-12v2m8 0-2 2M11 4l2 2m17 7h-2"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M8 3v6m8-6v6M4 11h16m-8 2.5v5m-2.5-2.5h5"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to invitation</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="The Garden Wedding, back to top">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-flower"/></svg></span>
+        <span><strong>The Garden Wedding</strong><small>Ananya &amp; Arjun</small></span>
+      </a>
+      <button type="button" class="menu-button round-button" aria-controls="page-nav" aria-expanded="false" aria-label="Open menu" hidden><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      <nav class="page-nav" id="page-nav" aria-label="Wedding invitation">
+        <a href="#weekend">The weekend</a><a href="#story">Our story</a><a href="#venue">The venue</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="overline hero-kicker"><span class="kicker-dot"></span> 12–14 February 2027 <span class="kicker-divider"></span> Bengaluru</p>
+        <h1 id="hero-title"><span>Ananya</span><span><b>&amp;</b> <em>Arjun</em></span></h1>
+        <p class="hero-invite" id="greeting" hidden></p>
+        <p class="hero-description">Three days, two families, and a garden full of people we love. Come celebrate with us.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#weekend">Explore the weekend <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+          <a class="plain-link" href="#venue">View the venue <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="ceremony-note">
+          <span class="ceremony-icon"><svg class="icon" aria-hidden="true"><use href="#i-courtyard"/></svg></span>
+          <div><p>The wedding ceremony</p><time id="ceremony" datetime="2027-02-14T10:12:00+05:30">Sunday, 14 February · 10:12 AM IST</time></div>
+        </div>
+      </div>
+
+      <figure class="viewer" id="garden-model" aria-labelledby="model-name">
+        <div class="viewer-pattern" aria-hidden="true"></div>
+        <div class="viewer-night" aria-hidden="true"><span></span></div>
+        <div class="viewer-head">
+          <div class="viewer-title"><p class="overline" id="model-kicker">A wedding miniature</p><h2 id="model-name">The garden mandap</h2></div>
+          <div class="model-badge" id="model-badge"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg><span>Preview</span></div>
+        </div>
+        <div class="viewer-viewport" id="viewer-viewport" aria-describedby="model-help">
+          <img id="poster" class="viewer-poster" src="assets/mandap-poster.webp" alt="" width="1122" height="674">
+          <canvas id="garden-canvas" aria-hidden="true"></canvas>
+        </div>
+        <figcaption class="sr-only">A miniature wedding pavilion with carved ivory arches, a jade roof, lavender flowers, and a reflecting pool.</figcaption>
+        <div class="viewer-controls" id="viewer-controls" hidden>
+          <div class="view-presets" aria-label="Choose a view" role="group">
+            <button type="button" data-view="garden" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg><span>Garden</span></button>
+            <button type="button" data-view="court" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-courtyard"/></svg><span>Courtyard</span></button>
+            <button type="button" data-view="night" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><span>After dark</span></button>
+          </div>
+          <div class="orbit-buttons" role="group" aria-label="Rotate the 3D model">
+            <button type="button" class="round-button" id="spin-left" aria-label="Rotate left"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+            <button type="button" class="round-button" id="spin-right" aria-label="Rotate right"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+        <p class="viewer-help" id="model-help"><svg class="icon" aria-hidden="true"><use href="#i-drag"/></svg><span>Garden mandap preview</span></p>
+        <span class="sr-only" id="model-status" role="status"></span>
+      </figure>
+    </section>
+
+    <section class="shell countdown" aria-labelledby="count-title">
+      <div class="count-intro">
+        <span class="count-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+        <div><p class="overline" id="count-label">The countdown</p><h2 id="count-title">See you in the garden.</h2></div>
+      </div>
+      <div class="count-values" role="timer" aria-label="Time until the wedding ceremony" hidden>
+        <div><span id="days">00</span><small>Days</small></div>
+        <div><span id="hours">00</span><small>Hours</small></div>
+        <div><span id="minutes">00</span><small>Min</small></div>
+        <div><span id="seconds">00</span><small>Sec</small></div>
+      </div>
+      <p class="count-fallback">Sunday, 14 February 2027 · 10:12 AM IST</p>
+    </section>
+
+    <section class="weekend section" id="weekend" aria-labelledby="weekend-title">
+      <div class="shell weekend-grid">
+        <div class="section-intro">
+          <p class="overline section-kicker"><span>01</span> The weekend</p>
+          <h2 class="section-title" id="weekend-title">A whole weekend<br>to <em>celebrate.</em></h2>
+          <p class="section-text">Come for the turmeric and the music. Stay for the vows, dinner, and one last dance.</p>
+          <p class="time-note"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> All times in Indian Standard Time</p>
+        </div>
+        <ol class="agenda">
+          <li class="agenda-row">
+            <div class="agenda-date"><span>12</span><small>Feb · Fri</small></div>
+            <div class="event-main"><h3>Haldi</h3><p>Bride’s home <span>·</span> Wear yellow</p></div>
+            <time datetime="2027-02-12T10:00:00+05:30">10:00 AM</time>
+            <a class="round-button calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ananya+%26+Arjun%3A+Haldi&amp;dates=20270212T043000Z%2F20270212T073000Z&amp;ctz=Asia%2FKolkata&amp;location=Bride%27s+home" target="_blank" rel="noopener noreferrer" aria-label="Add Haldi to Google Calendar (new tab)" title="Add Haldi to calendar"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></a>
+          </li>
+          <li class="agenda-row">
+            <div class="agenda-date"><span>13</span><small>Feb · Sat</small></div>
+            <div class="event-main"><h3>Sangeet</h3><p>Mallige Lawns <span>·</span> Festive attire</p></div>
+            <time datetime="2027-02-13T18:00:00+05:30">6:00 PM</time>
+            <a class="round-button calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ananya+%26+Arjun%3A+Sangeet&amp;dates=20270213T123000Z%2F20270213T173000Z&amp;ctz=Asia%2FKolkata&amp;location=Mallige+Lawns%2C+Palace+Road%2C+Bengaluru" target="_blank" rel="noopener noreferrer" aria-label="Add Sangeet to Google Calendar (new tab)" title="Add Sangeet to calendar"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></a>
+          </li>
+          <li class="agenda-row ceremony-row">
+            <div class="agenda-date"><span>14</span><small>Feb · Sun</small></div>
+            <div class="event-main"><h3>Muhurtham</h3><p>Main Mantap <span>·</span> Traditional wear</p></div>
+            <time datetime="2027-02-14T10:12:00+05:30">10:12 AM</time>
+            <a class="round-button calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ananya+%26+Arjun%3A+Muhurtham&amp;dates=20270214T044200Z%2F20270214T073000Z&amp;ctz=Asia%2FKolkata&amp;location=Main+Mantap%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru" target="_blank" rel="noopener noreferrer" aria-label="Add Muhurtham to Google Calendar (new tab)" title="Add Muhurtham to calendar"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></a>
+          </li>
+          <li class="agenda-row">
+            <div class="agenda-date"><span>14</span><small>Feb · Sun</small></div>
+            <div class="event-main"><h3>Reception</h3><p>Grand Ballroom <span>·</span> Formal or Indo-western</p></div>
+            <time datetime="2027-02-14T19:00:00+05:30">7:00 PM</time>
+            <a class="round-button calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ananya+%26+Arjun%3A+Reception&amp;dates=20270214T133000Z%2F20270214T170000Z&amp;ctz=Asia%2FKolkata&amp;location=Grand+Ballroom%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru" target="_blank" rel="noopener noreferrer" aria-label="Add Reception to Google Calendar (new tab)" title="Add Reception to calendar"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="story section" id="story" aria-labelledby="story-title">
+      <div class="shell">
+        <div class="section-intro story-intro">
+          <p class="overline section-kicker"><span>02</span> Our story</p>
+          <h2 class="section-title" id="story-title">How we <em>got here.</em></h2>
+          <p class="section-text">It started with a rainy ride and a very long traffic jam.</p>
+        </div>
+        <ol class="chapters">
+          <li><div class="chapter-top"><span>2021</span><svg class="icon" aria-hidden="true"><use href="#i-rain"/></svg></div><h3>One shared umbrella.</h3><p>We were strangers in an auto on Outer Ring Road. By the time the rain stopped, we’d made plans to meet again.</p></li>
+          <li><div class="chapter-top"><span>2023</span><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg></div><h3>Sunday filter coffee.</h3><p>One coffee in Basavanagudi turned into a Sunday ritual neither of us wanted to miss.</p></li>
+          <li><div class="chapter-top"><span>2026</span><svg class="icon" aria-hidden="true"><use href="#i-hills"/></svg></div><h3>A hilltop yes.</h3><p>He asked at sunrise on Nandi Hills. She answered before he’d finished the question.</p></li>
+        </ol>
+        <div class="blessing">
+          <svg class="icon" aria-hidden="true"><use href="#i-flower"/></svg>
+          <div><p class="overline">With the blessings of our families</p><p>Smt. Lakshmi &amp; Sri Ramesh Rao <span aria-hidden="true">·</span> Smt. Meera &amp; Sri Suresh Sharma</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="venue section" id="venue" aria-labelledby="venue-title">
+      <div class="shell venue-grid">
+        <div class="section-intro">
+          <p class="overline section-kicker"><span>03</span> The venue</p>
+          <h2 class="section-title" id="venue-title">Meet us in<br><em>Bengaluru.</em></h2>
+          <address><strong>Mallige Gardens Convention Hall</strong><br>Palace Road, Bengaluru 560052</address>
+          <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige%20Gardens%20Convention%20Hall%2C%20Palace%20Road%2C%20Bengaluru%20560052" target="_blank" rel="noopener noreferrer">Get directions <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <figure class="atlas">
+          <img src="assets/atlas.svg" alt="" width="700" height="430" loading="lazy">
+          <div class="atlas-pin"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Mallige Gardens</span></div>
+          <figcaption><span>Bengaluru, Karnataka</span><span>Illustrated map · Not to scale</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#top" aria-label="The Garden Wedding, back to top"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-flower"/></svg></span><span><strong>The Garden Wedding</strong><small>Ananya &amp; Arjun</small></span></a>
+      <p>#AnanyaWedsArjun</p>
+      <a class="plain-link" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

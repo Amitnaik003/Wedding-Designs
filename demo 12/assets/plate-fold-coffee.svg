@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#f3efe6"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#2d5446" stroke-width="1" stroke-opacity="0.5"/>
+  <circle cx="400" cy="296" r="174" fill="none" stroke="#c49a45" stroke-width="1"/>
+  <circle cx="400" cy="296" r="156" fill="none" stroke="#171918" stroke-width="0.6" stroke-dasharray="3 6"/>
+  <!-- Minimal blind-debossed tumblers -->
+  <g transform="translate(324 300)">
+    <polygon points="-42,60 42,60 32,88 -32,88" fill="#faf8f4" stroke="#171918" stroke-width="1.3"/>
+    <polygon points="-28,0 28,0 22,62 -22,62" fill="#d49a95" fill-opacity="0.28" stroke="#171918" stroke-width="1.3"/>
+    <path d="M-4 -14 C-14 -40 12 -58 0 -84" fill="none" stroke="#c49a45" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(476 300)">
+    <polygon points="-42,60 42,60 32,88 -32,88" fill="#faf8f4" stroke="#171918" stroke-width="1.3"/>
+    <polygon points="-28,0 28,0 22,62 -22,62" fill="#2d5446" fill-opacity="0.16" stroke="#171918" stroke-width="1.3"/>
+    <path d="M4 -14 C14 -40 -12 -58 0 -84" fill="none" stroke="#2d5446" stroke-width="1.5"/>
+  </g>
+  <text x="58" y="72" fill="#2d5446" font-family="Georgia, serif" font-size="13" letter-spacing="3.5">FIG. 02 · BASAVANAGUDI</text>
+  <text x="742" y="542" text-anchor="end" fill="#5f645e" font-family="Georgia, serif" font-size="12" letter-spacing="3">SUNDAY COFFEE · 2023</text>
+</svg>

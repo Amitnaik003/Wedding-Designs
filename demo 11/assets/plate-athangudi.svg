@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#efe3cf"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#1d5a52" stroke-width="1.4" stroke-opacity="0.55"/>
+  <!-- Athangudi geometric floral medallion -->
+  <g transform="translate(400 300)">
+    <rect x="-188" y="-188" width="376" height="376" fill="#faf3e6" stroke="#b84a32" stroke-width="3"/>
+    <rect x="-168" y="-168" width="336" height="336" fill="none" stroke="#1d5a52" stroke-width="1.8"/>
+    <circle r="154" fill="none" stroke="#c69236" stroke-width="2" stroke-dasharray="6 6"/>
+    <polygon points="0,-168 48,-48 168,0 48,48 0,168 -48,48 -168,0 -48,-48" fill="#1d5a52" fill-opacity="0.16" stroke="#1d5a52" stroke-width="2"/>
+    <polygon points="0,-122 36,-36 122,0 36,36 0,122 -36,36 -122,0 -36,-36" fill="#b84a32" fill-opacity="0.22" stroke="#b84a32" stroke-width="1.8"/>
+    <!-- Twin brass coffee tumblers -->
+    <g transform="translate(-58 26)">
+      <path d="M-32 42 H32 L25 70 C14 76 -14 76 -25 70 Z" fill="#c69236" stroke="#221814" stroke-width="1.4"/>
+      <path d="M-21 -12 H21 L17 44 H-17 Z" fill="#e7c278" stroke="#221814" stroke-width="1.4"/>
+      <path d="M-4 -26 C-12 -46 10 -60 0 -82" fill="none" stroke="#933622" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(58 26)">
+      <path d="M-32 42 H32 L25 70 C14 76 -14 76 -25 70 Z" fill="#c69236" stroke="#221814" stroke-width="1.4"/>
+      <path d="M-21 -12 H21 L17 44 H-17 Z" fill="#e7c278" stroke="#221814" stroke-width="1.4"/>
+      <path d="M4 -26 C12 -46 -10 -60 0 -82" fill="none" stroke="#1d5a52" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="58" y="72" fill="#933622" font-family="Georgia, serif" font-size="14" letter-spacing="3.5">PLATE II · BASAVANAGUDI</text>
+  <text x="742" y="544" text-anchor="end" fill="#1d5a52" font-family="Georgia, serif" font-size="13" letter-spacing="3">FILTER COFFEE · 2023</text>
+</svg>

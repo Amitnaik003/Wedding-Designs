@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#181e1c"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#c49a45" stroke-width="1" stroke-opacity="0.65"/>
+  <circle cx="400" cy="272" r="76" fill="#ecd496"/>
+  <circle cx="400" cy="272" r="134" fill="none" stroke="#c49a45" stroke-width="0.9" stroke-dasharray="3 7"/>
+  <!-- Origami faceted mountain silhouettes -->
+  <polygon points="28,448 220,308 386,422 28,490" fill="#25332d" stroke="#c49a45" stroke-width="0.8"/>
+  <polygon points="220,308 424,380 568,268 772,412 772,572 28,572 28,448" fill="#1f2926" stroke="#c49a45" stroke-width="0.9"/>
+  <polygon points="28,510 310,418 518,480 772,422 772,572 28,572" fill="#131615" stroke="#d49a95" stroke-width="0.8" stroke-opacity="0.5"/>
+  <text x="58" y="72" fill="#ecd496" font-family="Georgia, serif" font-size="13" letter-spacing="3.5">FIG. 03 · NANDI HILLS</text>
+  <text x="742" y="542" text-anchor="end" fill="#d49a95" font-family="Georgia, serif" font-size="12" letter-spacing="3">FIRST LIGHT · 2026</text>
+</svg>

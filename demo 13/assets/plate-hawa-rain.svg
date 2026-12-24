@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#ecdcc5"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#6e1f27" stroke-width="1.4" stroke-opacity="0.6"/>
+  <g fill="none" stroke="#174d56" stroke-width="1.2" stroke-opacity="0.3" stroke-dasharray="12 16">
+    <line x1="150" y1="70" x2="80" y2="440"/><line x1="270" y1="70" x2="200" y2="440"/>
+    <line x1="390" y1="70" x2="320" y2="440"/><line x1="510" y1="70" x2="440" y2="440"/>
+    <line x1="630" y1="70" x2="560" y2="440"/>
+  </g>
+  <path d="M168 468 V228 C168 158, 400 100, 400 100 C400 100, 632 158, 632 228 V468 Z" fill="#c96f63" fill-opacity="0.24" stroke="#a2463d" stroke-width="3"/>
+  <circle cx="400" cy="296" r="106" fill="#f7e9d4"/>
+  <path d="M244 334 C272 206, 528 206, 556 334 Q504 312 452 334 Q400 310 348 334 Q296 312 244 334 Z" fill="#6e1f27" stroke="#f3d284" stroke-width="2.4"/>
+  <path d="M400 220 L400 426 Q400 444 382 444" fill="none" stroke="#d69b3a" stroke-width="3" stroke-linecap="round"/>
+  <g fill="none" stroke="#174d56" stroke-width="1.2" stroke-opacity="0.5">
+    <ellipse cx="326" cy="492" rx="84" ry="12"/><ellipse cx="476" cy="502" rx="108" ry="14"/>
+  </g>
+  <text x="58" y="72" fill="#6e1f27" font-family="Georgia, serif" font-size="13" letter-spacing="3">PLATE I · MONSOON AT THE POL</text>
+  <text x="742" y="544" text-anchor="end" fill="#174d56" font-family="Georgia, serif" font-size="12" letter-spacing="3">2021</text>
+</svg>

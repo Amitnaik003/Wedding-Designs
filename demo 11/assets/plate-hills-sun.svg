@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="dawnSun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9edd8"/>
+      <stop offset="56%" stop-color="#f0c89d"/>
+      <stop offset="100%" stop-color="#cc7954"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#dawnSun)"/>
+  <circle cx="400" cy="306" r="108" fill="#fff4d6" fill-opacity="0.9"/>
+  <g fill="none" stroke="#b84a32" stroke-width="1.1" stroke-opacity="0.32">
+    <circle cx="400" cy="306" r="146"/><circle cx="400" cy="306" r="196" stroke-dasharray="5 8"/>
+  </g>
+  <path d="M24 424 C160 326, 270 364, 386 384 C500 404, 620 296, 776 346 V576 H24 Z" fill="#b84a32" fill-opacity="0.72"/>
+  <path d="M24 474 C170 400, 310 462, 460 416 C590 376, 680 434, 776 440 V576 H24 Z" fill="#1d5a52"/>
+  <path d="M24 522 C200 478, 390 544, 590 494 C670 474, 728 498, 776 512 V576 H24 Z" fill="#123832"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#221814" stroke-width="1.2" stroke-opacity="0.4"/>
+  <text x="58" y="72" fill="#933622" font-family="Georgia, serif" font-size="14" letter-spacing="3.5">PLATE III · NANDI HILLS</text>
+  <text x="742" y="544" text-anchor="end" fill="#f7eedd" font-family="Georgia, serif" font-size="13" letter-spacing="3">SUNRISE · 2026</text>
+</svg>

@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16203a">
+  <meta name="description" content="Ananya & Arjun — The Royal Courtyard & Floating Diya Wedding Invitation · 12–14 February 2027 · Bengaluru.">
+  <title>Ananya &amp; Arjun — The Courtyard &amp; Floating Diyas</title>
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../smooth-ui.css">
+  <script src="../smooth-ui.js" defer></script>
+  <script src="assets/three.min.js" defer></script>
+  <script src="lake3d.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-diya" viewBox="0 0 32 32">
+      <path d="M16 4c2.4 3.5 3.6 6 3.6 8.2a3.6 3.6 0 1 1-7.2 0C12.4 10 13.6 7.5 16 4Z"/>
+      <path d="M4 18h24c-1.8 5.2-6.4 8-12 8s-10.2-2.8-12-8Z"/>
+      <path d="M9 27h14"/>
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.3 5.3l1.4 1.4m10.6 10.6 1.4 1.4m0-13.4-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+    <symbol id="i-dusk" viewBox="0 0 24 24"><path d="M4 17h16M7 20h10M8 17a4 4 0 0 1 8 0M12 5v4m-5.5 2.5 2.2 2.2m8.6-2.2-2.2 2.2"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.8A8.5 8.5 0 0 1 9.2 3.5a8.8 8.8 0 1 0 11.3 11.3Z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-north" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6m-9 0h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17V6l11-2v11"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="15.5" r="2.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M8 3v6m8-6v6M4 11h16"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5.5-7 11-7 11s-7-5.5-7-11a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4m0-11-6.8 4"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to invitation</a>
+
+  <div class="twilight-wrap">
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="#top" aria-label="Ananya and Arjun, back to top">
+          <span class="mark-circle"><svg class="icon" aria-hidden="true"><use href="#i-diya"/></svg></span>
+          <span><strong>Ananya <i>&amp;</i> Arjun</strong><small>12–14 February 2027 · Bengaluru</small></span>
+        </a>
+
+        <div class="header-tools">
+          <button type="button" class="chime-pill" id="chime-btn" aria-pressed="false" title="Toggle Jal Tarang water-bowl chimes">
+            <svg class="icon" aria-hidden="true"><use href="#i-music"/></svg>
+            <span id="chime-label">Jal Tarang</span>
+          </button>
+          <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" hidden>
+            <span>Menu</span><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+          </button>
+        </div>
+
+        <nav class="main-nav" id="main-nav" aria-label="Wedding sections">
+          <a href="#courtyard">Courtyard</a>
+          <a href="#itinerary">Itinerary</a>
+          <a href="#story">Our Story</a>
+          <a href="#venue">Venue</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO: Twilight Sandstone Courtyard + Live 3D Floating Diya Pond -->
+      <section class="hero shell" id="courtyard" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker"><span></span> The Monsoon Palace Edition</p>
+          <p class="guest-greet" id="guest-greet" hidden></p>
+          <h1 id="hero-title">
+            <span>Ananya</span>
+            <span><em>&amp;</em> Arjun</span>
+          </h1>
+          <p class="hero-lead" id="hero-lead">
+            With the blessings of our families, we invite you to three candlelit days of turmeric, music, and sacred vows at Mallige Gardens, Bengaluru.
+          </p>
+          <div class="hero-meta">
+            <div><span class="eyebrow">Muhurtham</span><time id="ceremony-time" datetime="2027-02-14T10:12:00+05:30">Sun, 14 Feb 2027 · 10:12 AM IST</time></div>
+            <div><span class="eyebrow">Venue</span><span>Mallige Gardens, Palace Road</span></div>
+          </div>
+          <div class="hero-actions">
+            <button type="button" class="button button-brass" id="light-diya-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-diya"/></svg>
+              Light a blessing diya
+            </button>
+            <a class="button button-outline-light" href="#itinerary">
+              Explore itinerary <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <figure class="pond-stage" id="pond-stage" aria-labelledby="pond-title">
+          <div class="pond-head">
+            <div>
+              <p class="eyebrow" id="pond-kicker">Interactive Lotus Courtyard</p>
+              <h2 id="pond-title">Tap the water to float a lamp</h2>
+            </div>
+            <div class="diya-counter" aria-live="polite">
+              <svg class="icon" aria-hidden="true"><use href="#i-diya"/></svg>
+              <span><strong id="diya-count">12</strong> diyas floating</span>
+            </div>
+          </div>
+
+          <div class="pond-viewport" id="pond-viewport">
+            <img id="pond-fallback" class="pond-fallback" src="assets/palace-dusk.jpg" alt="Twilight sandstone palace courtyard and lotus pond lit by floating brass diyas" width="1280" height="720">
+            <canvas id="pond-canvas" aria-hidden="true"></canvas>
+          </div>
+
+          <div class="pond-bar" id="pond-bar">
+            <div class="light-presets" role="group" aria-label="Courtyard lighting mode">
+              <button type="button" data-light="golden" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg><span>Golden Hour</span></button>
+              <button type="button" data-light="dusk" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-dusk"/></svg><span>Monsoon Dusk</span></button>
+              <button type="button" data-light="night" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><span>Lamp-Lit Night</span></button>
+            </div>
+            <div class="pond-orbit" id="pond-orbit" role="group" aria-label="Rotate courtyard">
+              <button type="button" id="pond-left" aria-label="Rotate left"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+              <button type="button" id="pond-right" aria-label="Rotate right"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+            </div>
+          </div>
+          <figcaption class="sr-only">An interactive 3D sandstone palace courtyard overlooking a lotus pond where guests can click to launch glowing brass diyas.</figcaption>
+          <span class="sr-only" id="pond-status" role="status"></span>
+        </figure>
+      </section>
+
+      <!-- COUNTDOWN BAR -->
+      <section class="countdown" aria-labelledby="count-title">
+        <div class="shell count-grid">
+          <div>
+            <p class="eyebrow" id="count-eyebrow">Counting down to the Muhurtham</p>
+            <h2 id="count-title">Until the bells ring at dawn.</h2>
+          </div>
+          <div class="count-slots" id="count-slots" role="timer" aria-label="Time remaining until the wedding ceremony" hidden>
+            <div><span id="days">00</span><small>Days</small></div>
+            <div><span id="hours">00</span><small>Hours</small></div>
+            <div><span id="minutes">00</span><small>Minutes</small></div>
+            <div><span id="seconds">00</span><small>Seconds</small></div>
+          </div>
+          <p class="count-fallback" id="count-fallback">Sunday, 14 February 2027 · 10:12 AM IST</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ITINERARY & WARDROBE SWATCHES (Sandstone Paper) -->
+    <section class="itinerary section-sandstone" id="itinerary" aria-labelledby="itinerary-title">
+      <div class="shell">
+        <div class="itinerary-top">
+          <div>
+            <p class="eyebrow section-kicker"><span>01</span> The Three-Day Royal Folio</p>
+            <h2 class="section-title" id="itinerary-title">Celebrations &amp; <em>attire.</em></h2>
+            <p class="section-sub">Filter by day, explore curated colour palettes for your wardrobe, or save the full weekend to your calendar.</p>
+          </div>
+          <div class="itinerary-controls">
+            <div class="day-tabs" id="day-tabs" role="group" aria-label="Filter ceremonies by day">
+              <button type="button" data-day="all" aria-pressed="true">All Days</button>
+              <button type="button" data-day="fri" aria-pressed="false">Day I · Fri 12</button>
+              <button type="button" data-day="sat" aria-pressed="false">Day II · Sat 13</button>
+              <button type="button" data-day="sun" aria-pressed="false">Day III · Sun 14</button>
+            </div>
+            <button type="button" class="button button-sandstone" id="save-weekend-ics">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Save All (.ics)
+            </button>
+          </div>
+        </div>
+        <span class="sr-only" id="day-status" role="status"></span>
+
+        <div class="folio-cards" id="folio-cards"></div>
+      </div>
+    </section>
+
+    <!-- ILLUSTRATED ROYAL PLATES & STORY -->
+    <section class="story section-terracotta" id="story" aria-labelledby="story-title">
+      <div class="shell">
+        <div class="story-header">
+          <p class="eyebrow section-kicker"><span>02</span> Pages of Us</p>
+          <h2 class="section-title" id="story-title">From monsoon rain <em>to vows.</em></h2>
+        </div>
+
+        <div class="story-spread">
+          <article class="story-card">
+            <span class="story-num">I · 2021</span>
+            <h3>A shared auto in the rain.</h3>
+            <p>Two strangers, one umbrella, and a very long evening jam on Outer Ring Road. By the time the rain stopped, we had made plans to meet again.</p>
+          </article>
+          <article class="story-card">
+            <span class="story-num">II · 2023</span>
+            <h3>Sunday filter coffee.</h3>
+            <p>One brass tumbler in Basavanagudi became a Sunday morning ritual neither of us ever wanted to break.</p>
+          </article>
+          <article class="story-card">
+            <span class="story-num">III · 2026</span>
+            <h3>Sunrise on Nandi Hills.</h3>
+            <p>He asked as dawn broke above the mist. She said yes before he could finish the question.</p>
+          </article>
+        </div>
+
+        <div class="blessings-strip">
+          <svg class="icon" aria-hidden="true"><use href="#i-diya"/></svg>
+          <p class="eyebrow">With the blessings of both families</p>
+          <div class="blessings-names">
+            <span>Smt. Lakshmi &amp; Sri Ramesh Rao</span>
+            <span class="diamond" aria-hidden="true"></span>
+            <span>Smt. Meera &amp; Sri Suresh Sharma</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENUE & TRAVEL FOLIO -->
+    <section class="venue section-sandstone" id="venue" aria-labelledby="venue-title">
+      <div class="shell venue-grid">
+        <div class="venue-copy">
+          <p class="eyebrow section-kicker"><span>03</span> Venue &amp; Keepsake</p>
+          <h2 class="section-title" id="venue-title">Mallige <em>Gardens.</em></h2>
+          <div class="address-box">
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+            <div>
+              <h3>Mallige Gardens Convention Hall</h3>
+              <address>Palace Road, Bengaluru 560052</address>
+            </div>
+          </div>
+          <div class="venue-actions">
+            <a class="button button-crimson" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige%20Gardens%20Convention%20Hall%2C%20Palace%20Road%2C%20Bengaluru%20560052" target="_blank" rel="noopener noreferrer">
+              Google Maps <svg class="icon" aria-hidden="true"><use href="#i-north"/></svg>
+            </a>
+            <button type="button" class="button button-sandstone" id="copy-addr">
+              <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+              <span id="copy-addr-label">Copy address</span>
+            </button>
+            <button type="button" class="button button-sandstone" id="open-folio-card">
+              View printed pass
+            </button>
+          </div>
+          <dl class="travel-notes">
+            <div><dt>Arrivals</dt><dd>35 min from Kempegowda International Airport (BLR); 12 min from Bengaluru City Railway Junction.</dd></div>
+            <div><dt>February Climate</dt><dd>Crisp 17°C–28°C evenings. Light pashmina or shawl recommended for Sangeet lawns.</dd></div>
+          </dl>
+        </div>
+
+        <figure class="venue-art">
+          <img src="assets/pavilion.svg" width="620" height="410" alt="Architectural line drawing of the Mallige Gardens sandstone pavilion" loading="lazy">
+          <figcaption><span>Plate IV</span><span></span><span>Palace Road Pavilion · Bengaluru</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#top" aria-label="Back to top">
+        <span class="mark-circle"><svg class="icon" aria-hidden="true"><use href="#i-diya"/></svg></span>
+        <span><strong>Ananya <i>&amp;</i> Arjun</strong></span>
+      </a>
+      <p>#AnanyaWedsArjun</p>
+      <div class="footer-links">
+        <button type="button" class="text-link" id="open-share">
+          <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg> Personalize invite link
+        </button>
+        <a class="text-link" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Printed Pass Dialog -->
+  <dialog id="pass-dialog" class="pass-dialog" aria-labelledby="pass-title">
+    <div class="pass-inner">
+      <button type="button" class="dialog-close" id="close-pass" aria-label="Close printed pass" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div class="pass-art"><img src="assets/courtyard.svg" width="410" height="560" alt=""></div>
+      <div class="pass-copy">
+        <p class="eyebrow" id="pass-greeting">Together with our families</p>
+        <h2 id="pass-title">Ananya <em>&amp; Arjun</em></h2>
+        <p class="pass-sub">Invite you to celebrate their wedding weekend in Bengaluru</p>
+        <p class="pass-when">Sunday, 14 February 2027 · 10:12 AM IST<br>Mallige Gardens Convention Hall</p>
+        <a class="button button-crimson" href="#itinerary" id="pass-itinerary">View itinerary <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Share Personalize Dialog -->
+  <dialog id="share-dialog" class="share-dialog" aria-labelledby="share-title">
+    <div class="share-inner">
+      <button type="button" class="dialog-close" id="close-share" aria-label="Close link builder"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <p class="eyebrow">Host Utility</p>
+      <h2 id="share-title">Personalize an invite link</h2>
+      <p class="share-desc">Generate a bespoke link welcoming your guest by name at the top of the courtyard page and printed pass.</p>
+      <label class="share-label" for="share-name">Guest name</label>
+      <input id="share-name" type="text" placeholder="e.g. Priya Sharma" maxlength="70">
+      <div class="share-box">
+        <code id="share-preview">#to-Priya-Sharma</code>
+        <button type="button" class="button button-crimson" id="copy-share">Copy link</button>
+      </div>
+      <p class="share-status" id="share-status" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>

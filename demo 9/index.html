@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7b4a32">
+  <title>Kavya &amp; Arun — Madras Malligai</title>
+  <meta name="description" content="The wedding of Kavya and Arun at The Madras Heritage House, Chennai.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../smooth-ui.css">
+  <script src="../smooth-ui.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="opening" id="opening" role="dialog" aria-label="Open wedding invitation">
+    <div class="opening-pattern" aria-hidden="true"></div>
+    <article class="envelope">
+      <div class="seal">K <span>&amp;</span> A</div>
+      <p>WITH THE BLESSINGS OF OUR FAMILIES</p>
+      <h1>Kavya <span>&amp;</span> Arun</h1>
+      <div class="flourish" aria-hidden="true"></div>
+      <button type="button" id="open-invitation">TAP TO OPEN <b aria-hidden="true">↔</b></button>
+    </article>
+  </div>
+
+  <header class="topbar">
+    <a class="monogram" href="#home" aria-label="Kavya and Arun, back to top">K <i>&amp;</i> A</a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav aria-label="Main navigation">
+      <a href="#story">Our Story</a>
+      <a href="#celebration">Celebration</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#venue">Venue</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="couple-name">
+      <div class="hero-shade"></div>
+      <div class="hero-card">
+        <p>WITH THE BLESSINGS OF OUR FAMILIES</p>
+        <h1 id="couple-name">Kavya <span>&amp;</span> Arun</h1>
+        <div class="hero-rule"></div>
+        <h2>The date waits in the courtyard</h2>
+        <p class="location">The Madras Heritage House · Chennai</p>
+      </div>
+      <a class="scroll-cue" href="#story">SCROLL THROUGH THE COURTYARD <span>↓</span></a>
+    </section>
+
+    <section class="story reveal" id="story">
+      <div class="story-image" role="img" aria-label="Kolam threshold at a traditional Tamil heritage house"></div>
+      <article class="story-card">
+        <p class="eyebrow">CHAPTER ONE · THE PROMISE</p>
+        <h2>In a house of jasmine,<br><em>one story begins.</em></h2>
+        <p>From the first shared cup of filter coffee to evenings beneath the old neem trees, our lives found a quiet rhythm in Chennai.</p>
+        <p>And now, we invite you to celebrate the moment that brings both our families together.</p>
+      </article>
+    </section>
+
+    <section class="ceremony reveal" id="celebration" aria-labelledby="celebration-title">
+      <div class="section-heading">
+        <p class="eyebrow">THE CELEBRATION</p>
+        <h2 id="celebration-title">Three moments,<br><em>one golden day.</em></h2>
+      </div>
+      <div class="event-grid">
+        <article>
+          <time datetime="2027-01-29T17:30">29 JAN · 5:30 PM</time>
+          <h3>Vratham</h3>
+          <p>An evening of blessings, lamps and the first rituals of our families.</p>
+        </article>
+        <article>
+          <time datetime="2027-01-30T09:30">30 JAN · 9:30 AM</time>
+          <h3>Muhurtham</h3>
+          <p>Sacred vows beneath the mandap, in the light of the courtyard.</p>
+        </article>
+        <article>
+          <time datetime="2027-01-30T19:00">30 JAN · 7:00 PM</time>
+          <h3>Reception</h3>
+          <p>Dinner, music and an evening to remember with everyone we love.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery reveal" id="gallery" aria-label="Wedding venue gallery">
+      <figure>
+        <img src="assets/chennai-env-03-open-courtyard.webp" alt="Open courtyard of the heritage house">
+        <figcaption><span>01</span> The Courtyard</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/chennai-env-05-jasmine-courtyard.webp" alt="Jasmine courtyard decorated for a ceremony">
+        <figcaption><span>02</span> The Jasmine</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/chennai-trans-03-garden-to-ceremony.webp" alt="Garden ceremony pavilion">
+        <figcaption><span>03</span> The Mandap</figcaption>
+      </figure>
+    </section>
+
+    <section class="venue reveal" id="venue">
+      <div class="venue-image" role="img" aria-label="Entrance to the Madras Heritage House"></div>
+      <article>
+        <p class="eyebrow">THE VENUE</p>
+        <h2>The Madras<br><em>Heritage House</em></h2>
+        <p>30, Cathedral Road<br>Chennai, Tamil Nadu 600086</p>
+        <a href="https://maps.google.com/?q=Madras+Heritage+House+Chennai" target="_blank" rel="noreferrer">GET DIRECTIONS <span>↗</span></a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Kavya <span>&amp;</span> Arun</p>
+    <small>30 JANUARY 2027 · CHENNAI</small>
+  </footer>
+</body>
+</html>

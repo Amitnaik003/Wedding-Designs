@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="640" cy="400" r="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3c1a12"/>
+      <stop offset=".42" stop-color="#1f110d"/>
+      <stop offset="1" stop-color="#0d0807"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="640" cy="365" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffde8a" stop-opacity=".85"/>
+      <stop offset=".35" stop-color="#ee7c22" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#a6261d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fae2a2"/>
+      <stop offset=".5" stop-color="#d79b3e"/>
+      <stop offset="1" stop-color="#9e6722"/>
+    </linearGradient>
+    <linearGradient id="flameOut" x1="640" y1="390" x2="640" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff4bd"/>
+      <stop offset=".42" stop-color="#f79622"/>
+      <stop offset="1" stop-color="#a82218" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="flameIn" x1="640" y1="395" x2="640" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffbe0"/>
+      <stop offset=".65" stop-color="#ffca58"/>
+      <stop offset="1" stop-color="#f0721d" stop-opacity=".5"/>
+    </linearGradient>
+    <g id="lotus-stone">
+      <circle r="34" fill="#1e1511" stroke="url(#gold)" stroke-width="1.5"/>
+      <circle r="24" fill="none" stroke="#e8b95b" stroke-opacity=".55" stroke-dasharray="2 4"/>
+      <path d="M0-18c6 7 6 12 0 18-6-6-6-11 0-18ZM18 0c-7 6-12 6-18 0 6-6 11-6 18 0ZM0 18c-6-7-6-12 0-18 6 6 6 11 0 18ZM-18 0c7-6 12-6 18 0-6 6-11 6-18 0Z" fill="#e8b95b" fill-opacity=".28" stroke="#f7d588" stroke-width=".9"/>
+      <circle r="4" fill="#ffda82"/>
+    </g>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="640" cy="365" r="260" fill="url(#aura)"/>
+  <g stroke="#e8b95b" stroke-opacity=".2">
+    <ellipse cx="640" cy="445" rx="440" ry="150"/>
+    <ellipse cx="640" cy="445" rx="355" ry="120" stroke-dasharray="3 7"/>
+    <ellipse cx="640" cy="445" rx="260" ry="88"/>
+    <ellipse cx="640" cy="445" rx="190" ry="64" stroke-opacity=".35"/>
+  </g>
+  <!-- 7 Lotus Vow Stones -->
+  <use href="#lotus-stone" transform="translate(640 595)"/>
+  <use href="#lotus-stone" transform="translate(360 558) scale(.92)"/>
+  <use href="#lotus-stone" transform="translate(920 558) scale(.92)"/>
+  <use href="#lotus-stone" transform="translate(220 462) scale(.84)"/>
+  <use href="#lotus-stone" transform="translate(1060 462) scale(.84)"/>
+  <use href="#lotus-stone" transform="translate(330 356) scale(.76)"/>
+  <use href="#lotus-stone" transform="translate(950 356) scale(.76)"/>
+  <!-- Stepped Havan Kund -->
+  <g stroke="url(#gold)" stroke-width="1.6" stroke-linejoin="round">
+    <polygon points="485,468 795,468 835,498 445,498" fill="#1e1613"/>
+    <polygon points="518,434 762,434 795,464 485,464" fill="#2c1d17"/>
+    <polygon points="548,396 732,396 762,430 518,430" fill="#3f2718"/>
+    <rect x="562" y="388" width="156" height="10" fill="#d94311" fill-opacity=".65" stroke="#f7cf7d"/>
+  </g>
+  <!-- Flames -->
+  <path d="M640 160c28 58 76 92 78 156 2 48-34 78-78 78s-80-30-78-78c2-64 50-98 78-156Z" fill="url(#flameOut)"/>
+  <path d="M640 232c19 42 48 64 48 112 0 32-21 50-48 50s-48-18-48-50c0-48 29-70 48-112Z" fill="url(#flameIn)"/>
+  <!-- Rising golden embers -->
+  <g fill="#ffe29c">
+    <circle cx="602" cy="182" r="2.2" opacity=".8"/><circle cx="688" cy="150" r="1.8" opacity=".75"/>
+    <circle cx="645" cy="112" r="2.6" opacity=".65"/><circle cx="570" cy="240" r="1.5" opacity=".7"/>
+    <circle cx="722" cy="228" r="2" opacity=".8"/><circle cx="618" cy="96" r="1.4" opacity=".55"/>
+    <circle cx="672" cy="78" r="1.9" opacity=".5"/><circle cx="540" cy="176" r="1.6" opacity=".45"/>
+    <circle cx="754" cy="168" r="1.7" opacity=".45"/>
+  </g>
+  <rect x="28" y="28" width="1224" height="664" stroke="#e8b95b" stroke-opacity=".42" stroke-width="1"/>
+  <rect x="40" y="40" width="1200" height="640" stroke="#e8b95b" stroke-opacity=".2" stroke-dasharray="2 6"/>
+  <rect width="1280" height="720" filter="url(#grain)" opacity=".08" style="mix-blend-mode:soft-light"/>
+</svg>

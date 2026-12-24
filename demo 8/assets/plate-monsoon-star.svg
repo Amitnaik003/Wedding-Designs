@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1730"/>
+      <stop offset="65%" stop-color="#132545"/>
+      <stop offset="100%" stop-color="#091122"/>
+    </linearGradient>
+    <linearGradient id="brass1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7e3b3"/>
+      <stop offset="100%" stop-color="#b8904a"/>
+    </linearGradient>
+    <radialGradient id="lamp1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5e0ad" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f5e0ad" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="url(#brass1)" stroke-width="1" stroke-opacity="0.55"/>
+  <rect x="34" y="34" width="732" height="532" fill="none" stroke="#9fd6e6" stroke-width="0.6" stroke-opacity="0.3"/>
+  <!-- Astrolabe coordinate grid -->
+  <circle cx="400" cy="300" r="218" fill="none" stroke="url(#brass1)" stroke-width="0.8" stroke-opacity="0.32" stroke-dasharray="3 6"/>
+  <circle cx="400" cy="300" r="168" fill="none" stroke="#9fd6e6" stroke-width="0.6" stroke-opacity="0.24"/>
+  <line x1="80" y1="454" x2="720" y2="454" stroke="url(#brass1)" stroke-width="1" stroke-opacity="0.45"/>
+  <!-- Diagonal engraved monsoon rain lines -->
+  <g stroke="#9fd6e6" stroke-width="1.1" stroke-opacity="0.32" stroke-dasharray="14 16">
+    <line x1="150" y1="60" x2="60" y2="454"/>
+    <line x1="230" y1="60" x2="140" y2="454"/>
+    <line x1="310" y1="60" x2="220" y2="454"/>
+    <line x1="390" y1="60" x2="300" y2="454"/>
+    <line x1="470" y1="60" x2="380" y2="454"/>
+    <line x1="550" y1="60" x2="460" y2="454"/>
+    <line x1="630" y1="60" x2="540" y2="454"/>
+    <line x1="710" y1="60" x2="620" y2="454"/>
+  </g>
+  <!-- Warm streetlight halo behind shared umbrella -->
+  <circle cx="400" cy="316" r="158" fill="url(#lamp1)"/>
+  <!-- Shared arched brass umbrella canopy -->
+  <path d="M236 334 C 266 206, 534 206, 564 334 Q 510 310 456 334 Q 400 308 344 334 Q 290 310 236 334 Z" fill="#182f57" stroke="url(#brass1)" stroke-width="2.4"/>
+  <path d="M400 238 Q 350 286 344 334" fill="none" stroke="url(#brass1)" stroke-width="1.1" stroke-opacity="0.65"/>
+  <path d="M400 238 Q 450 286 456 334" fill="none" stroke="url(#brass1)" stroke-width="1.1" stroke-opacity="0.65"/>
+  <path d="M400 220 L 400 426 Q 400 444 382 444 Q 368 444 368 430" fill="none" stroke="url(#brass1)" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Wet asphalt reflection concentric ripples -->
+  <ellipse cx="320" cy="488" rx="92" ry="12" fill="none" stroke="#9fd6e6" stroke-width="1" stroke-opacity="0.48"/>
+  <ellipse cx="486" cy="496" rx="112" ry="14" fill="none" stroke="url(#brass1)" stroke-width="1" stroke-opacity="0.45"/>
+  <ellipse cx="400" cy="516" rx="176" ry="18" fill="none" stroke="#9fd6e6" stroke-width="0.7" stroke-opacity="0.28"/>
+  <!-- Orion constellation trace overhead -->
+  <g stroke="#f5e0ad" stroke-width="0.9" stroke-opacity="0.72" fill="none">
+    <polyline points="214,126 266,112 246,164 268,168 292,172 316,120 266,112"/>
+    <line x1="246" y1="164" x2="210" y2="210"/>
+    <line x1="292" y1="172" x2="322" y2="216"/>
+  </g>
+  <g fill="#f7e3b3">
+    <circle cx="214" cy="126" r="3"/><circle cx="316" cy="120" r="2.8"/>
+    <circle cx="246" cy="164" r="2.2"/><circle cx="268" cy="168" r="2.2"/><circle cx="292" cy="172" r="2.2"/>
+    <circle cx="210" cy="210" r="2.4"/><circle cx="322" cy="216" r="3.1"/>
+  </g>
+  <text x="64" y="78" fill="#dfc07e" font-family="Georgia, serif" font-size="14" letter-spacing="4">PLATE I · 12°58′ N, 77°35′ E</text>
+  <text x="736" y="538" text-anchor="end" fill="#9fd6e6" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill-opacity="0.8">MONSOON TRANSIT · 2021</text>
+</svg>

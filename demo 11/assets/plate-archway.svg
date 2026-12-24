@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="p1bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfe8e4"/>
+      <stop offset="65%" stop-color="#f3e8d6"/>
+      <stop offset="100%" stop-color="#e3cbb0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p1bg)"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#b84a32" stroke-width="1.2" stroke-opacity="0.5"/>
+  <!-- Soft rain arcs -->
+  <g fill="none" stroke="#1d5a52" stroke-width="1.2" stroke-opacity="0.28" stroke-dasharray="14 18">
+    <line x1="140" y1="70" x2="80" y2="440"/><line x1="250" y1="70" x2="190" y2="440"/>
+    <line x1="360" y1="70" x2="300" y2="440"/><line x1="470" y1="70" x2="410" y2="440"/>
+    <line x1="580" y1="70" x2="520" y2="440"/><line x1="690" y1="70" x2="630" y2="440"/>
+  </g>
+  <!-- Terracotta arched verandah silhouette -->
+  <path d="M120 460 V210 C120 110, 400 76, 400 76 C400 76, 680 110, 680 210 V460" fill="none" stroke="#b84a32" stroke-width="4" stroke-opacity="0.72"/>
+  <circle cx="400" cy="296" r="118" fill="#f7eedd" fill-opacity="0.82"/>
+  <!-- Shared jade-and-brass umbrella -->
+  <path d="M244 334 C272 206, 528 206, 556 334 Q504 312 452 334 Q400 310 348 334 Q296 312 244 334 Z" fill="#1d5a52" stroke="#c69236" stroke-width="2.4"/>
+  <path d="M400 220 L400 426 Q400 444 382 444" fill="none" stroke="#c69236" stroke-width="3" stroke-linecap="round"/>
+  <line x1="80" y1="460" x2="720" y2="460" stroke="#933622" stroke-width="1.5" stroke-opacity="0.6"/>
+  <g fill="none" stroke="#1d5a52" stroke-width="1.2" stroke-opacity="0.45">
+    <ellipse cx="326" cy="492" rx="84" ry="12"/><ellipse cx="476" cy="502" rx="108" ry="14"/>
+  </g>
+  <text x="58" y="72" fill="#933622" font-family="Georgia, serif" font-size="14" letter-spacing="3.5">PLATE I · OUTER RING ROAD</text>
+  <text x="742" y="544" text-anchor="end" fill="#1d5a52" font-family="Georgia, serif" font-size="13" letter-spacing="3">MONSOON · 2021</text>
+</svg>

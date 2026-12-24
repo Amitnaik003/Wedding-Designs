@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="fortSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9e6c6"/>
+      <stop offset="56%" stop-color="#e8aa82"/>
+      <stop offset="100%" stop-color="#b84b3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#fortSky)"/>
+  <circle cx="400" cy="276" r="88" fill="#fff0c6" fill-opacity="0.92"/>
+  <g fill="none" stroke="#6e1f27" stroke-width="1.1" stroke-opacity="0.3">
+    <circle cx="400" cy="276" r="126"/><circle cx="400" cy="276" r="168" stroke-dasharray="5 9"/>
+  </g>
+  <path d="M24 416 C168 320, 290 364, 412 372 C536 382, 646 286, 776 340 V576 H24 Z" fill="#a2463d"/>
+  <!-- Small hill-top fort chhatri silhouette -->
+  <g fill="#6e1f27">
+    <rect x="588" y="294" width="64" height="36"/>
+    <path d="M594 294 Q620 264 646 294 Z"/>
+    <circle cx="620" cy="264" r="4" fill="#f3d284"/>
+  </g>
+  <path d="M24 470 C180 398, 340 462, 500 416 C610 384, 700 434, 776 440 V576 H24 Z" fill="#6e1f27"/>
+  <path d="M24 522 C220 486, 400 544, 620 498 C700 482, 740 502, 776 514 V576 H24 Z" fill="#174d56"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#f3d284" stroke-width="1.2" stroke-opacity="0.6"/>
+  <text x="58" y="72" fill="#6e1f27" font-family="Georgia, serif" font-size="13" letter-spacing="3">PLATE III · SUNRISE AT THE RIDGE</text>
+  <text x="742" y="544" text-anchor="end" fill="#f3d284" font-family="Georgia, serif" font-size="12" letter-spacing="3">2026</text>
+</svg>

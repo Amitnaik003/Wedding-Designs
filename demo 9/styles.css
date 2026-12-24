@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Raleway:wght@400;500;600&display=swap');
+
+:root {
+  --paper: #f4ead4;
+  --cream: #fffaf0;
+  --ink: #4a3528;
+  --brown: #6f4936;
+  --clay: #9a2f20;
+  --gold: #c7a86d;
+  --green: #2f5141;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Raleway, sans-serif; }
+body.locked { overflow: hidden; }
+a { color: inherit; text-decoration: none; }
+img { display: block; width: 100%; }
+
+.opening {
+  position: fixed; inset: 0; z-index: 100;
+  display: grid; place-items: center;
+  background: url("assets/chennai-env-01-heritage-entrance.webp") center/cover no-repeat;
+  transition: opacity 1s ease, visibility 1s ease;
+}
+.opening::before { content: ""; position: absolute; inset: 0; background: rgba(61, 38, 24, .22); }
+.opening.is-open { opacity: 0; visibility: hidden; pointer-events: none; }
+.opening-pattern {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(circle at 50% 0, rgba(255,255,255,.5), transparent 28%),
+    repeating-linear-gradient(90deg, rgba(88,91,61,.09) 0 3px, transparent 3px 64px);
+  mix-blend-mode: soft-light;
+}
+.envelope {
+  position: relative; width: min(610px, calc(100vw - 44px)); min-height: 330px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  margin-top: 18px; padding: 72px 40px 42px;
+  background: rgba(255, 250, 241, .94); border: 1px solid rgba(156, 91, 54, .24);
+  box-shadow: 0 30px 80px rgba(49, 31, 17, .28), inset 0 0 0 14px rgba(255,255,255,.38);
+  text-align: center;
+}
+.seal {
+  position: absolute; top: -58px; width: 112px; height: 112px; border-radius: 50%;
+  display: grid; place-items: center; background: #fffdf7; border: 1px solid #a7825a;
+  color: var(--brown); font: 500 43px/1 "Cormorant Garamond", serif;
+  box-shadow: 0 8px 25px rgba(54,38,20,.12);
+}
+.seal span { color: var(--clay); font-size: 26px; font-style: italic; }
+.envelope > p { margin: 0 0 13px; color: #9b5229; font-size: 12px; letter-spacing: 4px; }
+.envelope h1 { margin: 0; color: #4b3528; font: 500 78px/.82 "Cormorant Garamond", serif; letter-spacing: -4px; }
+.envelope h1 span { display: block; height: 52px; color: #ba8b56; font-size: 53px; font-style: italic; }
+.flourish { width: 180px; height: 1px; margin: 20px 0; background: linear-gradient(90deg, transparent, #b7a07e, transparent); }
+.envelope button {
+  min-width: 218px; height: 70px; border: 1px solid #b49765; border-radius: 40px;
+  background: rgba(255,255,255,.7); color: #5d4938; letter-spacing: 3px; font-size: 13px;
+  cursor: pointer;
+}
+.envelope button b { display: inline-grid; place-items: center; width: 44px; height: 44px; margin-left: 16px; border-radius: 50%; background: var(--clay); color: white; font: 400 18px sans-serif; }
+
+.topbar {
+  position: fixed; z-index: 20; top: 18px; left: 18px; right: 18px; height: 58px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 18px; color: white; border: 1px solid rgba(255,255,255,.22);
+  background: rgba(71,49,31,.20); backdrop-filter: blur(10px); opacity: 0; transform: translateY(-20px);
+  transition: .6s ease;
+}
+body.loaded .topbar { opacity: 1; transform: none; }
+.monogram { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.65); border-radius: 50%; display: flex; align-items: center; justify-content: center; gap: 2px; font: 500 13px "Cormorant Garamond", serif; }
+.monogram i { color: #dfc69d; font-size: 11px; }
+.topbar nav { display: flex; gap: 28px; }
+.topbar nav a { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; }
+.menu-button { display: none; border: 0; background: none; }
+
+.hero {
+  position: relative; min-height: 100svh;
+  display: grid; place-items: center;
+  background: url("assets/chennai-trans-01-entrance-to-courtyard.webp") center/cover no-repeat;
+  color: white; overflow: hidden;
+}
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(41,26,18,.08), rgba(41,26,18,.12) 55%, rgba(39,24,16,.42)); }
+.hero-card {
+  position: relative; width: min(560px, calc(100% - 40px)); padding: 58px 50px 52px;
+  text-align: center; background: rgba(42,28,20,.58); border: 1px solid rgba(255,255,255,.18);
+  backdrop-filter: blur(3px); box-shadow: 0 25px 70px rgba(43,25,14,.22);
+}
+.hero-card > p { margin: 0 0 12px; color: #eadab9; font-size: 11px; letter-spacing: 3.5px; }
+.hero-card h1 { margin: 0; font: 500 clamp(72px, 9vw, 116px)/.72 "Cormorant Garamond", serif; letter-spacing: -5px; }
+.hero-card h1 span { display: block; height: 85px; color: #cda870; font-size: .7em; font-style: italic; }
+.hero-rule { width: 82px; height: 1px; margin: 18px auto 20px; background: #bda675; }
+.hero-card h2 { margin: 0 0 8px; font: 500 20px "Cormorant Garamond", serif; letter-spacing: 1px; }
+.hero-card .location { margin: 0; color: #f1dfbc; font-size: 14px; letter-spacing: .5px; }
+.scroll-cue { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); padding: 12px 20px; border: 1px solid rgba(255,255,255,.45); border-radius: 30px; background: rgba(74,44,28,.28); backdrop-filter: blur(8px); white-space: nowrap; font-size: 10px; letter-spacing: 2px; }
+.scroll-cue span { margin-left: 8px; }
+
+.story { min-height: 720px; display: grid; grid-template-columns: 58% 42%; background: #efe4cb; }
+.story-image { min-height: 720px; background: url("assets/chennai-env-02-kolam-threshold.webp") center/cover no-repeat; }
+.story-card { align-self: center; width: calc(100% + 70px); margin-left: -70px; padding: 70px 64px; background: #f9f2df; box-shadow: 0 20px 50px rgba(74,53,40,.12); }
+.eyebrow { margin: 0 0 18px; color: #9c4c32; font-size: 10px; font-weight: 600; letter-spacing: 3.5px; }
+.story-card h2, .section-heading h2, .venue article h2 { margin: 0; font: 500 clamp(48px, 5vw, 72px)/.94 "Cormorant Garamond", serif; letter-spacing: -2px; }
+.story-card h2 em, .section-heading h2 em, .venue article h2 em { color: #8a4d38; font-weight: 400; }
+.story-card > p:not(.eyebrow) { max-width: 430px; color: #66584b; line-height: 1.85; }
+
+.ceremony { padding: 110px 7vw 120px; background: #7a4835; color: #fff7e8; }
+.section-heading { text-align: center; }
+.section-heading .eyebrow { color: #dec994; }
+.section-heading h2 em { color: #edcf9b; }
+.event-grid { display: grid; grid-template-columns: repeat(3,1fr); max-width: 1160px; margin: 65px auto 0; border-top: 1px solid rgba(255,255,255,.25); }
+.event-grid article { min-height: 260px; padding: 42px 38px; border-right: 1px solid rgba(255,255,255,.22); }
+.event-grid article:last-child { border-right: 0; }
+.event-grid time { color: #dec994; font-size: 10px; letter-spacing: 2.5px; }
+.event-grid h3 { margin: 24px 0 12px; font: 500 38px "Cormorant Garamond", serif; }
+.event-grid p { color: #e5d7c2; line-height: 1.7; }
+
+.gallery { display: grid; grid-template-columns: repeat(3,1fr); background: #f2e7d1; }
+.gallery figure { position: relative; margin: 0; overflow: hidden; }
+.gallery img { height: 620px; object-fit: cover; transition: transform .8s ease; }
+.gallery figure:hover img { transform: scale(1.025); }
+.gallery figcaption { position: absolute; left: 28px; bottom: 24px; color: white; font: 500 28px "Cormorant Garamond", serif; text-shadow: 0 2px 15px rgba(0,0,0,.45); }
+.gallery figcaption span { display: block; margin-bottom: 3px; font: 600 9px Raleway, sans-serif; letter-spacing: 2px; }
+
+.venue { min-height: 660px; display: grid; grid-template-columns: 60% 40%; background: #efe4cb; }
+.venue-image { background: url("assets/chennai-env-01-heritage-entrance.webp") center/cover no-repeat; }
+.venue article { align-self: center; padding: 70px 9vw 70px 70px; }
+.venue article h2 { margin-bottom: 28px; }
+.venue article > p:not(.eyebrow) { line-height: 1.8; color: #66584b; }
+.venue article a { display: inline-flex; align-items: center; gap: 16px; margin-top: 20px; padding-bottom: 8px; border-bottom: 1px solid #9c4c32; color: #9c4c32; font-size: 10px; letter-spacing: 2px; }
+
+footer { min-height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #3e3025; color: #f3e8d1; }
+footer p { margin: 0 0 12px; font: 500 54px "Cormorant Garamond", serif; }
+footer p span { color: #caa975; font-style: italic; }
+footer small { font-size: 9px; letter-spacing: 3px; }
+
+.reveal { opacity: 0; transform: translateY(25px); transition: opacity .9s ease, transform .9s ease; }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+@media (max-width: 800px) {
+  .topbar nav {
+    position: fixed; inset: 70px 18px auto; display: none; flex-direction: column; gap: 0;
+    padding: 12px 20px; background: rgba(62,48,37,.96); border: 1px solid rgba(255,255,255,.18);
+  }
+  .topbar nav.is-open { display: flex; }
+  .topbar nav a { padding: 16px 4px; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .menu-button { display: flex; width: 38px; height: 38px; flex-direction: column; align-items: center; justify-content: center; gap: 7px; }
+  .menu-button span { width: 20px; height: 1px; background: white; }
+  .envelope { min-height: 300px; padding-inline: 20px; }
+  .seal { width: 92px; height: 92px; top: -46px; font-size: 35px; }
+  .envelope h1 { font-size: 58px; }
+  .hero-card { padding: 48px 20px 42px; }
+  .hero-card h1 { font-size: 68px; }
+  .hero-card h1 span { height: 64px; }
+  .story { grid-template-columns: 1fr; }
+  .story-image { min-height: 520px; }
+  .story-card { width: calc(100% - 32px); margin: -70px auto 50px; padding: 48px 28px; }
+  .ceremony { padding: 80px 24px; }
+  .event-grid { grid-template-columns: 1fr; }
+  .event-grid article { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.22); }
+  .gallery { grid-template-columns: 1fr; }
+  .gallery img { height: 480px; }
+  .venue { grid-template-columns: 1fr; }
+  .venue-image { min-height: 480px; }
+  .venue article { padding: 64px 28px; }
+  .scroll-cue { font-size: 8px; }
+}

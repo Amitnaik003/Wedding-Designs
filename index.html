@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12110f">
+  <meta name="description" content="Complete gallery showcasing 14 bespoke wedding invitation editions — Flagship and Demos 01 through 13.">
+  <title>The Wedding Collection — Flagship &amp; Demos 01–13</title>
+  <link rel="stylesheet" href="smooth-ui.css">
+  <script src="smooth-ui.js" defer></script>
+  <style>
+    @font-face {
+      font-family: Cormorant;
+      src: url("flagship/assets/cormorant.woff2") format("woff2");
+      font-weight: 400 700;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: Cormorant;
+      src: url("flagship/assets/cormorant-italic.woff2") format("woff2");
+      font-style: italic;
+      font-weight: 400 700;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: Manrope;
+      src: url("demo%207/assets/manrope.woff2") format("woff2");
+      font-weight: 400 800;
+      font-display: swap;
+    }
+
+    :root {
+      --display: Cormorant, Georgia, serif;
+      --body: Manrope, system-ui, Arial, sans-serif;
+      --bg: #11100e;
+      --card: #1a1815;
+      --line: rgba(223, 192, 126, 0.24);
+      --gold: #dfc07e;
+      --gold-bright: #f7e4b6;
+      --cream: #f6efe2;
+      --muted: #b8ae9f;
+      --gutter: clamp(18px, 5vw, 72px);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { overflow-x: clip; scrollbar-color: #7c653a #11100e; scrollbar-width: thin; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 20% 0%, #241c14 0%, var(--bg) 52%, #0a0908 100%);
+      color: var(--cream);
+      font: 400 1rem/1.6 var(--body);
+      overflow-x: clip;
+    }
+    h1, h2, h3, p { margin: 0; }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+
+    .shell { width: min(100% - 2 * var(--gutter), 1340px); margin-inline: auto; }
+
+    header {
+      padding-block: clamp(46px, 7vw, 88px) 34px;
+      border-bottom: 1px solid var(--line);
+    }
+    .kicker {
+      color: var(--gold);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin-top: 12px;
+      font: 500 clamp(3.4rem, 7vw, 6.2rem)/.86 var(--display);
+      letter-spacing: -.03em;
+    }
+    h1 em { color: var(--gold-bright); font-weight: 500; }
+    .sub {
+      margin-top: 16px;
+      max-width: 60ch;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .toolbar {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 24px;
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .filters button {
+      min-height: 38px;
+      padding: 6px 14px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--cream);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .filters button[aria-pressed="true"] {
+      background: var(--gold);
+      color: #11100e;
+      border-color: var(--gold-bright);
+    }
+
+    .guest-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .guest-bar label {
+      font-size: .66rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .guest-bar input {
+      min-height: 38px;
+      padding: 6px 12px;
+      width: min(230px, 70vw);
+      border: 1px solid var(--line);
+      background: #171512;
+      color: var(--cream);
+    }
+
+    main { padding-block: 42px 84px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--line);
+      background: var(--card);
+      transition: transform 220ms ease, border-color 220ms ease;
+      cursor: pointer;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--gold-bright); }
+    .card.is-featured { border-color: rgba(247, 228, 182, 0.52); }
+
+    .thumb {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: #0d0c0a;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+    }
+    .thumb-type {
+      display: grid;
+      place-items: center;
+      height: 100%;
+      padding: 20px;
+      text-align: center;
+      background: radial-gradient(circle at 50% 45%, #34261a, #15110d);
+      font: 500 2.6rem/.92 var(--display);
+      color: var(--gold-bright);
+    }
+    .thumb-type small {
+      display: block;
+      margin-top: 8px;
+      font: 700 .62rem/1 var(--body);
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .edition {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 3px 9px;
+      background: rgba(17, 16, 14, 0.86);
+      border: 1px solid var(--line);
+      color: var(--gold-bright);
+      font-size: .62rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+    .meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .couple {
+      font-size: .66rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .swatches { display: inline-flex; gap: 5px; }
+    .swatches i {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+    .card h2 {
+      font: 500 1.88rem/1.05 var(--display);
+      color: var(--cream);
+    }
+    .card p {
+      color: var(--muted);
+      font-size: .88rem;
+      line-height: 1.54;
+    }
+    .open-btn {
+      margin-top: auto;
+      padding-top: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px dashed var(--line);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+    .open-btn:hover { color: #fff; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding-block: 28px 46px;
+      color: var(--muted);
+      font-size: .82rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell">
+      <p class="kicker">Curated Archive · 14 Playable Editions · Offline-First</p>
+      <h1>The Wedding <em>Collection.</em></h1>
+      <p class="sub">Open any invitation directly from disk or HTTP. Enter an optional guest name below to pre-apply personalized greeting links across supported editions.</p>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter editions">
+          <button type="button" data-cat="all" aria-pressed="true">All (14)</button>
+          <button type="button" data-cat="3d" aria-pressed="false">3D WebGL</button>
+          <button type="button" data-cat="studio" aria-pressed="false">Interactive Studios</button>
+          <button type="button" data-cat="editorial" aria-pressed="false">Classic &amp; Editorial</button>
+        </div>
+
+        <div class="guest-bar">
+          <label for="guest-preview">Preview as guest</label>
+          <input id="guest-preview" type="text" maxlength="40" placeholder="e.g. Priya Sharma">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="shell">
+      <div class="grid" id="collection-grid">
+        <article class="card is-featured" data-cat="studio">
+          <a class="thumb" href="demo%2013/index.html" data-hash-ok="1">
+            <img src="demo%2013/assets/plate-pink-city.svg" alt="Demo 13 Rang Mahal Rajasthani palace preview">
+            <span class="edition">Demo 13</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f6ecdf"></i><i style="background:#6e1f27"></i><i style="background:#174d56"></i></span></div>
+            <h2>Rang Mahal · Royal Procession</h2>
+            <p>3D-perspective palace gate reveal, painted Pink City skyline, animated barat procession canvas, lantern night mode, and 5-function schedule.</p>
+            <a class="open-btn" href="demo%2013/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card is-featured" data-cat="3d">
+          <a class="thumb" href="flagship/index.html" data-hash-ok="1">
+            <img src="flagship/assets/story-hills.jpg" alt="Flagship edition preview">
+            <span class="edition">Flagship</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f6f0e6"></i><i style="background:#b88a44"></i><i style="background:#264538"></i></span></div>
+            <h2>The Unified Flagship</h2>
+            <p>3D folding envelope card, animated garden &amp; mandap backdrop, bespoke story plates, calendar downloads, and full personalization.</p>
+            <a class="open-btn" href="flagship/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card is-featured" data-cat="3d studio">
+          <a class="thumb" href="demo%2012/index.html" data-hash-ok="1">
+            <img src="demo%2012/assets/plate-monograph-poster.svg" alt="Demo 12 Patrika origami lotus preview">
+            <span class="edition">Demo 12</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#faf8f4"></i><i style="background:#c49a45"></i><i style="background:#2d5446"></i></span></div>
+            <h2>Patrika · Origami Monograph</h2>
+            <p>3D kinetic origami lotus with Bud–Bloom slider &amp; Archive teardown view, plus live foil-shimmer letterpress proof press with PNG export.</p>
+            <a class="open-btn" href="demo%2012/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card is-featured" data-cat="3d studio">
+          <a class="thumb" href="demo%2011/index.html" data-hash-ok="1">
+            <img src="demo%2011/assets/plate-courtyard-poster.svg" alt="Demo 11 Torana Chettinad courtyard preview">
+            <span class="edition">Demo 11</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f4ede1"></i><i style="background:#b84a32"></i><i style="background:#1d5a52"></i></span></div>
+            <h2>Torana · Sunlit Courtyard</h2>
+            <p>3D Chettinad colonnade with 4 sunlight hours, ringing brass bell, jade lotus basin, and interactive Athangudi tile studio with PNG export.</p>
+            <a class="open-btn" href="demo%2011/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="3d studio">
+          <a class="thumb" href="demo%208/index.html" data-hash-ok="1">
+            <img src="demo%208/assets/plate-observatory.svg" alt="Demo 8 Arundhati armillary observatory preview">
+            <span class="edition">Demo 08</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#070d1b"></i><i style="background:#9fd6e6"></i><i style="background:#dfc07e"></i></span></div>
+            <h2>Arundhati · Star Observatory</h2>
+            <p>3D Jantar Mantar brass armillary with twin binary stars, meteors, and live Bengaluru rotating planisphere with browser-saved blessing stars.</p>
+            <a class="open-btn" href="demo%208/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="3d studio">
+          <a class="thumb" href="demo%207/index.html" data-hash-ok="1">
+            <img src="demo%207/assets/plate-havan.svg" alt="Demo 7 Saptapadi sacred fire preview">
+            <span class="edition">Demo 07</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#120c09"></i><i style="background:#9b221a"></i><i style="background:#e6b759"></i></span></div>
+            <h2>Saptapadi · Sacred Fire &amp; Loom</h2>
+            <p>Custom GLSL volumetric flame altar, 7 lotus vow steps, petal bursts, and playable spring-damper Kanchipuram gold zari handloom.</p>
+            <a class="open-btn" href="demo%207/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="3d">
+          <a class="thumb" href="demo%206/index.html" data-hash-ok="1">
+            <img src="demo%206/assets/botanical-jasmine.jpg" alt="Demo 6 Sutra & Ivory preview">
+            <span class="edition">Demo 06</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f7f2ea"></i><i style="background:#b9944e"></i><i style="background:#4b5748"></i></span></div>
+            <h2>Sutra &amp; Ivory</h2>
+            <p>Kinetic brass botanical astrolabe sculpture with harmonic dial, expand/align modes, exhibition lightbox, and day rhythm scrubber.</p>
+            <a class="open-btn" href="demo%206/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="3d">
+          <a class="thumb" href="demo%205/index.html" data-hash-ok="1">
+            <img src="demo%205/assets/palace-dusk.jpg" alt="Demo 5 Courtyard & Floating Diyas preview">
+            <span class="edition">Demo 05</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#1c1512"></i><i style="background:#e09a45"></i><i style="background:#7a2e22"></i></span></div>
+            <h2>Courtyard &amp; Floating Diyas</h2>
+            <p>Full-bleed 3D dusk palace reflection pond where guests light and release floating brass diyas with live lighting presets.</p>
+            <a class="open-btn" href="demo%205/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="3d">
+          <a class="thumb" href="demo%204/index.html" data-hash-ok="1">
+            <img src="demo%204/assets/rings.webp" alt="Demo 4 Written in the Stars preview">
+            <span class="edition">Demo 04</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#111726"></i><i style="background:#d9b76d"></i><i style="background:#dbe7f0"></i></span></div>
+            <h2>Written in the Stars</h2>
+            <p>Interlocking wedding rings, moon compass artwork, and nocturnal celebration aesthetic.</p>
+            <a class="open-btn" href="demo%204/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="3d">
+          <a class="thumb" href="demo%203/index.html" data-hash-ok="1">
+            <img src="demo%203/assets/mandap-courtyard.webp" alt="Demo 3 Wedding in the Garden preview">
+            <span class="edition">Demo 03</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f3ede2"></i><i style="background:#2d503c"></i><i style="background:#c4944c"></i></span></div>
+            <h2>A Wedding in the Garden</h2>
+            <p>Garden mandap backdrop, soft editorial Newsreader typography, and daytime-to-evening transitions.</p>
+            <a class="open-btn" href="demo%203/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="3d">
+          <a class="thumb" href="demo%202/index.html" data-hash-ok="1">
+            <img src="demo%202/assets/courtyard.svg" alt="Demo 2 The Folding Card preview">
+            <span class="edition">Demo 02</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f8f3ea"></i><i style="background:#b98f46"></i><i style="background:#5c2c24"></i></span></div>
+            <h2>The Folding Card</h2>
+            <p>Refined Cormorant Garamond folding wedding invitation card with local architectural courtyard diagrams.</p>
+            <a class="open-btn" href="demo%202/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="editorial">
+          <a class="thumb" href="demo%209/index.html">
+            <img src="demo%209/assets/chennai-env-05-jasmine-courtyard.webp" alt="Demo 9 Madras Malligai preview">
+            <span class="edition">Demo 09</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Kavya &amp; Arun</span><span class="swatches"><i style="background:#f7efe2"></i><i style="background:#7b4a32"></i><i style="background:#3e5c45"></i></span></div>
+            <h2>Madras Malligai</h2>
+            <p>Traditional Chennai heritage house photography with envelope opening reveal, Vratham/Muhurtham/Reception schedule, and gallery.</p>
+            <a class="open-btn" href="demo%209/index.html"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="editorial">
+          <a class="thumb" href="demo%2010/index.html">
+            <img src="demo%2010/assets/chennai-trans-02-courtyard-to-jasmine.webp" alt="Demo 10 Mira & Rohan preview">
+            <span class="edition">Demo 10</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Mira &amp; Rohan</span><span class="swatches"><i style="background:#f7f2e8"></i><i style="background:#7d2f28"></i><i style="background:#74806b"></i></span></div>
+            <h2>Warm Ivory, Wine &amp; Sage</h2>
+            <p>Clean editorial photographic invitation with envelope reveal, three-part schedule, and heritage house venue section.</p>
+            <a class="open-btn" href="demo%2010/index.html"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-cat="editorial">
+          <a class="thumb" href="demo%201/Ananya%20&amp;%20Arjun%20Wedding.html">
+            <div class="thumb-type"><span>A <em>&amp;</em> A<small>Single-File Edition</small></span></div>
+            <span class="edition">Demo 01</span>
+          </a>
+          <div class="body">
+            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f6efe4"></i><i style="background:#a67c37"></i><i style="background:#30261e"></i></span></div>
+            <h2>Original Classic Edition</h2>
+            <p>Standalone single-file HTML wedding invitation — the foundation that inspired the entire 13-edition collection.</p>
+            <a class="open-btn" href="demo%201/Ananya%20&amp;%20Arjun%20Wedding.html"><span>Open Edition</span><span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="shell">Zero RSVP sections across all 14 invitation editions · Built for offline <code>file://</code> and HTTP viewing.</div>
+  </footer>
+
+  <script>
+    (() => {
+      const buttons = Array.from(document.querySelectorAll(".filters button"));
+      const cards = Array.from(document.querySelectorAll(".card"));
+      const guestInput = document.getElementById("guest-preview");
+      const hashLinks = Array.from(document.querySelectorAll("[data-hash-ok]"));
+
+      cards.forEach((card) => {
+        card.tabIndex = 0;
+        card.setAttribute("role", "link");
+
+        const open = () => {
+          const link = card.querySelector(".open-btn");
+          if (link) window.location.href = link.href;
+        };
+
+        card.addEventListener("click", (event) => {
+          if (!event.target.closest("a, button, input")) open();
+        });
+        card.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            open();
+          }
+        });
+      });
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const cat = btn.dataset.cat;
+          buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+          cards.forEach((c) => {
+            const tags = (c.dataset.cat || "").split(/\s+/);
+            c.hidden = cat !== "all" && !tags.includes(cat);
+          });
+        });
+      });
+
+      guestInput.addEventListener("input", () => {
+        const clean = guestInput.value.trim().replace(/\s+/g, "-").replace(/[^\p{L}\p{N}-]/gu, "").slice(0, 40);
+        hashLinks.forEach((a) => {
+          const base = a.getAttribute("href").split("#")[0];
+          a.setAttribute("href", clean ? `${base}#to-${clean}` : base);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

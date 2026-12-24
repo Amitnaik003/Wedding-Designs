@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#faf8f4"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#c49a45" stroke-width="1"/>
+  <g fill="none" stroke="#2d5446" stroke-width="0.9" stroke-opacity="0.32" stroke-dasharray="10 14">
+    <line x1="160" y1="70" x2="90" y2="430"/><line x1="280" y1="70" x2="210" y2="430"/>
+    <line x1="400" y1="70" x2="330" y2="430"/><line x1="520" y1="70" x2="450" y2="430"/>
+    <line x1="640" y1="70" x2="570" y2="430"/>
+  </g>
+  <!-- Faceted origami umbrella -->
+  <polygon points="400,168 232,318 336,318" fill="#f0ece3" stroke="#171918" stroke-width="1.4"/>
+  <polygon points="400,168 336,318 400,308" fill="#d49a95" fill-opacity="0.45" stroke="#171918" stroke-width="1.4"/>
+  <polygon points="400,168 400,308 464,318" fill="#fbfaf7" stroke="#171918" stroke-width="1.4"/>
+  <polygon points="400,168 464,318 568,318" fill="#e6dfd2" stroke="#171918" stroke-width="1.4"/>
+  <path d="M400 156 L400 426 Q400 444 382 444" fill="none" stroke="#c49a45" stroke-width="2.4" stroke-linecap="round"/>
+  <g fill="none" stroke="#c49a45" stroke-width="1">
+    <ellipse cx="330" cy="474" rx="90" ry="11"/><ellipse cx="472" cy="482" rx="112" ry="13"/>
+  </g>
+  <text x="58" y="72" fill="#2d5446" font-family="Georgia, serif" font-size="13" letter-spacing="3.5">FIG. 01 · OUTER RING ROAD</text>
+  <text x="742" y="542" text-anchor="end" fill="#5f645e" font-family="Georgia, serif" font-size="12" letter-spacing="3">MONSOON · 2021</text>
+</svg>

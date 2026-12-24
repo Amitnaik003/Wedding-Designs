@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540">
+  <rect width="800" height="540" fill="#f6ecdf"/>
+  <rect x="18" y="18" width="764" height="504" fill="none" stroke="#d69b3a" stroke-width="1.3"/>
+  <!-- Royal Jaipur Pol Palace Gate Elevation -->
+  <rect x="130" y="160" width="540" height="290" fill="#c96f63"/>
+  <rect x="110" y="140" width="580" height="26" fill="#6e1f27"/>
+  <!-- Top Chhatri Domes -->
+  <path d="M168 140 Q218 86 268 140 Z" fill="#6e1f27"/>
+  <path d="M332 140 Q400 72 468 140 Z" fill="#a2463d"/>
+  <path d="M532 140 Q582 86 632 140 Z" fill="#6e1f27"/>
+  <g fill="#f3d284"><circle cx="218" cy="84" r="6"/><circle cx="400" cy="70" r="8"/><circle cx="582" cy="84" r="6"/></g>
+  <!-- Central Cusped Arch Gate -->
+  <path d="M294 450 V268 C294 218, 400 182, 400 182 C400 182, 506 218, 506 268 V450 Z" fill="#174d56" stroke="#f3d284" stroke-width="3"/>
+  <line x1="400" y1="184" x2="400" y2="450" stroke="#f3d284" stroke-width="2"/>
+  <g fill="#f3d284"><circle cx="350" cy="306" r="5"/><circle cx="450" cy="306" r="5"/><circle cx="350" cy="376" r="5"/><circle cx="450" cy="376" r="5"/></g>
+  <!-- Flanking Jharokha Windows -->
+  <path d="M180 340 V252 A28 28 0 0 1 236 252 V340 Z" fill="#174d56" stroke="#f3d284" stroke-width="2"/>
+  <path d="M564 340 V252 A28 28 0 0 1 620 252 V340 Z" fill="#174d56" stroke="#f3d284" stroke-width="2"/>
+  <text x="44" y="54" fill="#6e1f27" font-family="Georgia, serif" font-size="13" letter-spacing="2.8">ELEVATION · ROYAL POL GATE</text>
+  <text x="756" y="500" text-anchor="end" fill="#174d56" font-family="Georgia, serif" font-size="12" letter-spacing="2.5">RANG MAHAL MANTAP</text>
+</svg>

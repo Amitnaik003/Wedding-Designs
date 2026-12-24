@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" width="1440" height="720">
+  <defs>
+    <linearGradient id="skyDay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7e3c6"/>
+      <stop offset="48%" stop-color="#f0c3a4"/>
+      <stop offset="100%" stop-color="#d7876f"/>
+    </linearGradient>
+    <linearGradient id="fortBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c96f63"/>
+      <stop offset="100%" stop-color="#8c3b35"/>
+    </linearGradient>
+    <linearGradient id="fortMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b5574a"/>
+      <stop offset="100%" stop-color="#6e1f27"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="720" fill="url(#skyDay)"/>
+  <!-- Radiant saffron sun -->
+  <circle cx="1020" cy="216" r="96" fill="#fbe7b2" fill-opacity="0.9"/>
+  <g fill="none" stroke="#f3d284" stroke-width="1.2" stroke-opacity="0.55">
+    <circle cx="1020" cy="216" r="134"/><circle cx="1020" cy="216" r="176" stroke-dasharray="5 9"/>
+  </g>
+  <!-- Distant Aravalli hills -->
+  <path d="M0 446 C180 356, 360 398, 560 370 C780 340, 990 420, 1220 356 C1320 330, 1390 364, 1440 380 V720 H0 Z" fill="#d99781" fill-opacity="0.65"/>
+  <!-- Soft stylized clouds -->
+  <g fill="#fdf3e3" fill-opacity="0.62">
+    <ellipse cx="260" cy="156" rx="110" ry="18"/><ellipse cx="320" cy="144" rx="70" ry="16"/>
+    <ellipse cx="760" cy="128" rx="92" ry="14"/><ellipse cx="1280" cy="176" rx="100" ry="16"/>
+  </g>
+  <!-- Birds in flight -->
+  <g fill="none" stroke="#6e1f27" stroke-width="1.8" stroke-linecap="round">
+    <path d="M640 184 Q648 176 656 184 Q664 176 672 184"/>
+    <path d="M688 164 Q695 157 702 164 Q709 157 716 164"/>
+    <path d="M726 196 Q732 190 738 196 Q744 190 750 196"/>
+  </g>
+
+  <!-- Painted Rajasthani Hawa Mahal & Chhatri Skyline -->
+  <g fill="url(#fortBack)">
+    <!-- Left Bastion & Chhatri -->
+    <rect x="64" y="340" width="220" height="240"/>
+    <path d="M98 340 Q174 268 250 340 Z"/>
+    <rect x="166" y="252" width="16" height="26"/>
+    <circle cx="174" cy="248" r="7" fill="#f3d284"/>
+    <!-- Central Palace Facade with layered chhatris -->
+    <rect x="440" y="310" width="520" height="270"/>
+    <rect x="520" y="258" width="360" height="52"/>
+    <rect x="608" y="216" width="184" height="42"/>
+    <path d="M618 216 Q700 132 782 216 Z"/>
+    <circle cx="700" cy="150" r="8" fill="#f3d284"/>
+    <!-- Flanking domes -->
+    <path d="M460 310 Q502 256 544 310 Z"/>
+    <path d="M856 310 Q898 256 940 310 Z"/>
+    <path d="M532 258 Q568 212 604 258 Z"/>
+    <path d="M796 258 Q832 212 868 258 Z"/>
+    <!-- Right Fort Tower -->
+    <rect x="1140" y="328" width="240" height="252"/>
+    <path d="M1176 328 Q1260 250 1344 328 Z"/>
+    <circle cx="1260" cy="244" r="7" fill="#f3d284"/>
+  </g>
+
+  <!-- Scalloped jharokha lattice windows across facade -->
+  <g fill="#174d56">
+    <path d="M486 430 V372 A16 16 0 0 1 518 372 V430 Z"/>
+    <path d="M546 430 V372 A16 16 0 0 1 578 372 V430 Z"/>
+    <path d="M606 430 V372 A16 16 0 0 1 638 372 V430 Z"/>
+    <path d="M676 430 V356 A24 24 0 0 1 724 356 V430 Z"/>
+    <path d="M762 430 V372 A16 16 0 0 1 794 372 V430 Z"/>
+    <path d="M822 430 V372 A16 16 0 0 1 854 372 V430 Z"/>
+    <path d="M882 430 V372 A16 16 0 0 1 914 372 V430 Z"/>
+    <path d="M652 300 V272 A12 12 0 0 1 676 272 V300 Z"/>
+    <path d="M688 300 V272 A12 12 0 0 1 712 272 V300 Z"/>
+    <path d="M724 300 V272 A12 12 0 0 1 748 272 V300 Z"/>
+    <path d="M148 446 V382 A26 26 0 0 1 200 382 V446 Z"/>
+    <path d="M1234 446 V382 A26 26 0 0 1 1286 382 V446 Z"/>
+  </g>
+  <!-- Gold trim arches over facade -->
+  <g fill="none" stroke="#f3d284" stroke-width="2">
+    <line x1="440" y1="310" x2="960" y2="310"/>
+    <line x1="520" y1="258" x2="880" y2="258"/>
+    <line x1="608" y1="216" x2="792" y2="216"/>
+    <line x1="0" y1="538" x2="1440" y2="538"/>
+  </g>
+  <!-- Foreground stepped sandstone rampart terrace (stage for procession!) -->
+  <rect x="0" y="538" width="1440" height="182" fill="url(#fortMid)"/>
+  <g fill="none" stroke="#f3d284" stroke-width="1.2" stroke-opacity="0.45">
+    <line x1="0" y1="556" x2="1440" y2="556"/>
+    <line x1="0" y1="628" x2="1440" y2="628"/>
+  </g>
+  <!-- Scalloped battlement merlons -->
+  <g fill="#f3d284" fill-opacity="0.72">
+    <rect x="30" y="544" width="18" height="6"/><rect x="90" y="544" width="18" height="6"/>
+    <rect x="150" y="544" width="18" height="6"/><rect x="210" y="544" width="18" height="6"/>
+    <rect x="1210" y="544" width="18" height="6"/><rect x="1270" y="544" width="18" height="6"/>
+    <rect x="1330" y="544" width="18" height="6"/><rect x="1390" y="544" width="18" height="6"/>
+  </g>
+</svg>

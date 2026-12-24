@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6e1f27">
+  <meta name="description" content="Rang Mahal — Ananya and Arjun’s Painted Rajasthani Palace Gates &amp; Royal Procession Wedding Invitation · 12–14 February 2027 · Bengaluru.">
+  <title>Ananya &amp; Arjun — Rang Mahal · Edition XIII</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="../smooth-ui.css">
+  <script src="../smooth-ui.js" defer></script>
+  <script src="procession.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-gate" viewBox="0 0 24 24"><path d="M4 21V10a8 8 0 0 1 16 0v11"/><path d="M12 2v19"/><path d="M2 21h20"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17V6l11-2v11"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="15.5" r="2.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5.5v13l11-6.5-11-6.5Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5h3v14H8zm5 0h3v14h-3z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 6.2L20 11l-6.2 1.8L12 19l-1.8-6.2L4 11l6.2-1.8L12 3Z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-north" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6m-9 0h9v9"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5.5-7 11-7 11s-7-5.5-7-11a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4m0-11-6.8 4"/></symbol>
+  </svg>
+
+  <!-- INTERACTIVE PALACE GATE CURTAIN REVEAL -->
+  <div class="palace-gates" id="palace-gates" role="dialog" aria-modal="true" aria-label="Enter Rang Mahal wedding invitation">
+    <div class="gate-leaf gate-left" aria-hidden="true">
+      <div class="gate-arch-trim"></div>
+      <div class="gate-studs"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="gate-leaf gate-right" aria-hidden="true">
+      <div class="gate-arch-trim"></div>
+      <div class="gate-studs"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="gate-seal">
+      <p class="eyebrow">Shubh Vivah · Edition XIII</p>
+      <h2>Rang Mahal</h2>
+      <p class="gate-names">Ananya &amp; Arjun</p>
+      <p class="gate-date">12–14 February 2027 · Bengaluru</p>
+      <button type="button" class="button button-gold" id="enter-gates">
+        Open Palace Gates
+        <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to invitation</a>
+
+  <header class="site-header" id="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Rang Mahal, Ananya and Arjun, back to top">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-gate"/></svg></span>
+        <span><strong>Rang Mahal</strong><small>Ananya &amp; Arjun</small></span>
+      </a>
+
+      <div class="header-tools">
+        <button type="button" class="music-btn" id="audio-btn" aria-pressed="false" title="Toggle festive royal music">
+          <svg class="icon" aria-hidden="true"><use href="#i-music"/></svg>
+          <span id="audio-label">Music</span>
+        </button>
+        <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+          <span>Menu</span><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+
+      <nav class="main-nav" id="main-nav" aria-label="Invitation sections">
+        <a href="#panorama">Procession</a>
+        <a href="#farmaan">Blessings</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#venue">Venue</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ACT I: Painted Rajasthani Pink City & Ceremonial Procession Panorama -->
+    <section class="mahal-hero" id="panorama" data-mood="morning" aria-labelledby="hero-names">
+      <div class="panorama-stage">
+        <img class="city-backdrop" src="assets/plate-pink-city.svg" alt="Painted Rajasthani palace skyline with domes, jharokha windows, and sandstone ramparts" width="1440" height="720">
+        <canvas id="procession-canvas" aria-hidden="true"></canvas>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="shell hero-overlay">
+        <div class="hero-text">
+          <p class="eyebrow hero-kicker"><span>XIII</span> Painted Palace Edition · 12–14 Feb 2027</p>
+          <p class="guest-ribbon" id="guest-ribbon" hidden></p>
+          <h1 id="hero-names">
+            <span>Ananya</span>
+            <span class="name-line"><i>&amp;</i> <em>Arjun</em></span>
+          </h1>
+          <p class="hero-sub" id="hero-sub">
+            Welcome through the carved gates of Rang Mahal — a painted Rajasthani heritage celebration with a royal procession, five festive functions, and blessings in Bengaluru.
+          </p>
+          <p class="hero-meta">
+            <time datetime="2027-02-14T10:12:00+05:30">Sun, 14 February 2027 · 10:12 AM IST</time>
+            <span class="dot" aria-hidden="true"></span>
+            <span>Mallige Gardens · Palace Road</span>
+          </p>
+        </div>
+
+        <aside class="panorama-bar" aria-label="Procession Controls">
+          <div class="mood-tabs" role="group" aria-label="Palace atmosphere">
+            <button type="button" data-mood="morning" aria-pressed="true">Morning</button>
+            <button type="button" data-mood="sunset" aria-pressed="false">Sunset</button>
+            <button type="button" data-mood="night" aria-pressed="false">Lantern Night</button>
+          </div>
+          <div class="proc-actions">
+            <button type="button" class="button button-ghost" id="proc-toggle" aria-pressed="true">
+              <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>
+              <span id="proc-label">Pause</span>
+            </button>
+            <button type="button" class="button button-gold" id="petal-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>
+              Marigolds
+            </button>
+            <button type="button" class="button button-ghost" id="replay-gates">
+              <svg class="icon" aria-hidden="true"><use href="#i-gate"/></svg>
+              Gates
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ACT II: Royal Farmaan Blessing Scroll & Countdown -->
+    <section class="farmaan-section" id="farmaan" aria-labelledby="farmaan-title">
+      <div class="shell">
+        <div class="farmaan-card">
+          <p class="eyebrow farmaan-kicker">Shree Ganeshay Namah · Royal Farmaan</p>
+          <h2 id="farmaan-title">With the blessings of our families</h2>
+          <p class="families-line">
+            <span>Smt. Lakshmi &amp; Sri Ramesh Rao</span>
+            <i class="diamond" aria-hidden="true"></i>
+            <span>Smt. Meera &amp; Sri Suresh Sharma</span>
+          </p>
+          <p class="farmaan-note">Cordially invite you and your family to grace the joyous wedding festivities of their children across three vibrant days filled with tradition, music, and warmth.</p>
+
+          <div class="count-grid" id="count-grid" role="timer" aria-label="Countdown to Wedding Ceremony" hidden>
+            <div><span id="days">00</span><small>Days</small></div>
+            <div><span id="hours">00</span><small>Hours</small></div>
+            <div><span id="minutes">00</span><small>Minutes</small></div>
+            <div><span id="seconds">00</span><small>Seconds</small></div>
+          </div>
+          <p class="count-fallback" id="count-fallback">Sunday, 14 February 2027 · 10:12 AM IST</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT III: Five-Event Multi-Day Royal Programme -->
+    <section class="events-section" id="events" aria-labelledby="events-title">
+      <div class="shell">
+        <div class="events-head">
+          <div>
+            <p class="eyebrow section-kicker"><span>01</span> Royal Celebrations</p>
+            <h2 class="section-title" id="events-title">Five festive <em>functions.</em></h2>
+          </div>
+          <div class="events-tools">
+            <div class="day-filter" role="group" aria-label="Filter functions by day">
+              <button type="button" data-day="all" aria-pressed="true">All 5</button>
+              <button type="button" data-day="fri" aria-pressed="false">Fri 12</button>
+              <button type="button" data-day="sat" aria-pressed="false">Sat 13</button>
+              <button type="button" data-day="sun" aria-pressed="false">Sun 14</button>
+            </div>
+            <button type="button" class="button button-teal" id="save-all-ics">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+              Save all 5 (.ics)
+            </button>
+          </div>
+        </div>
+
+        <div class="events-grid">
+          <article class="ev-card ev-third" data-day="fri">
+            <div class="ev-top"><span>Function 01</span><span>Fri · 12 Feb</span></div>
+            <p class="ev-time">10:00 AM – 1:00 PM IST</p>
+            <h3>Haldi</h3>
+            <p class="ev-place">Bride’s Residence Courtyard</p>
+            <p class="ev-desc">Sunlit turmeric blessings, brass urlis, folk dhol, and morning filter coffee.</p>
+            <div class="swatch-row">
+              <span class="swatch-chip"><i style="background:#e6a325"></i>Marigold</span>
+              <span class="swatch-chip"><i style="background:#f6ecdf"></i>Ivory</span>
+            </div>
+            <div class="ev-links">
+              <a class="text-link" data-gcal="haldi" href="#" target="_blank" rel="noopener">Cal <svg class="icon" aria-hidden="true"><use href="#i-north"/></svg></a>
+              <button type="button" class="text-link" data-ics="haldi">.ics <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+            </div>
+          </article>
+
+          <article class="ev-card ev-third is-teal" data-day="fri">
+            <div class="ev-top"><span>Function 02</span><span>Fri · 12 Feb</span></div>
+            <p class="ev-time">4:00 PM – 7:00 PM IST</p>
+            <h3>Mehndi</h3>
+            <p class="ev-place">Jasmine Terrace · Mallige Gardens</p>
+            <p class="ev-desc">Henna artists, marigold swings, chai bar, and sunset folk melodies.</p>
+            <div class="swatch-row">
+              <span class="swatch-chip"><i style="background:#174d56"></i>Peacock Teal</span>
+              <span class="swatch-chip"><i style="background:#d69b3a"></i>Mustard</span>
+            </div>
+            <div class="ev-links">
+              <a class="text-link" data-gcal="mehndi" href="#" target="_blank" rel="noopener">Cal <svg class="icon" aria-hidden="true"><use href="#i-north"/></svg></a>
+              <button type="button" class="text-link" data-ics="mehndi">.ics <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+            </div>
+          </article>
+
+          <article class="ev-card ev-third" data-day="sat">
+            <div class="ev-top"><span>Function 03</span><span>Sat · 13 Feb</span></div>
+            <p class="ev-time">6:30 PM – 11:00 PM IST</p>
+            <h3>Sangeet</h3>
+            <p class="ev-place">Mallige Lawns · Palace Road</p>
+            <p class="ev-desc">Royal performances, live percussion, fairy-lit lawns, and midnight supper.</p>
+            <div class="swatch-row">
+              <span class="swatch-chip"><i style="background:#6e1f27"></i>Royal Wine</span>
+              <span class="swatch-chip"><i style="background:#f3d284"></i>Antique Gold</span>
+            </div>
+            <div class="ev-links">
+              <a class="text-link" data-gcal="sangeet" href="#" target="_blank" rel="noopener">Cal <svg class="icon" aria-hidden="true"><use href="#i-north"/></svg></a>
+              <button type="button" class="text-link" data-ics="sangeet">.ics <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+            </div>
+          </article>
+
+          <article class="ev-card ev-wide is-royal" data-day="sun">
+            <div class="ev-top"><span>Function 04 · Muhurtham</span><span>Sun · 14 Feb</span></div>
+            <p class="ev-time">10:12 AM IST · Main Mantap</p>
+            <h3>Wedding Ceremony</h3>
+            <p class="ev-place">Mallige Gardens Convention Hall · Palace Road</p>
+            <p class="ev-desc">Ceremonial barat procession, varmala, sacred pheras around the fire, and a grand royal feast beneath painted domes.</p>
+            <div class="swatch-row">
+              <span class="swatch-chip"><i style="background:#a2463d"></i>Sindoor Rose</span>
+              <span class="swatch-chip"><i style="background:#f3d284"></i>Gold Zari</span>
+              <span class="swatch-chip"><i style="background:#f6ecdf"></i>Chanderi</span>
+            </div>
+            <div class="ev-links">
+              <a class="text-link" data-gcal="wedding" href="#" target="_blank" rel="noopener">Google Cal <svg class="icon" aria-hidden="true"><use href="#i-north"/></svg></a>
+              <button type="button" class="text-link" data-ics="wedding">Download .ics <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+            </div>
+          </article>
+
+          <article class="ev-card ev-narrow" data-day="sun">
+            <div class="ev-top"><span>Function 05</span><span>Sun · 14 Feb</span></div>
+            <p class="ev-time">7:00 PM – 10:30 PM IST</p>
+            <h3>Reception</h3>
+            <p class="ev-place">Grand Ballroom · Mallige Gardens</p>
+            <p class="ev-desc">Candlelit toasts, live classical fusion, photography, and celebratory dinner.</p>
+            <div class="swatch-row">
+              <span class="swatch-chip"><i style="background:#174d56"></i>Peacock</span>
+              <span class="swatch-chip"><i style="background:#ecd294"></i>Champagne</span>
+            </div>
+            <div class="ev-links">
+              <a class="text-link" data-gcal="reception" href="#" target="_blank" rel="noopener">Google Cal <svg class="icon" aria-hidden="true"><use href="#i-north"/></svg></a>
+              <button type="button" class="text-link" data-ics="reception">Download .ics <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT IV: Painted Heritage Story Gallery -->
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="shell">
+        <div class="gallery-intro">
+          <p class="eyebrow section-kicker"><span>02</span> Our Story</p>
+          <h2 class="section-title" id="gallery-title">Three painted <em>memories.</em></h2>
+          <p class="section-note">Select any heritage illustration to view it full-screen in the gallery lightbox.</p>
+        </div>
+
+        <ul class="plates-grid">
+          <li class="plate-card">
+            <button type="button" class="plate-btn" data-plate="0" aria-label="Enlarge Plate I: Monsoon at the Pol">
+              <img src="assets/plate-hawa-rain.svg" alt="Painted rose archway and umbrella under monsoon rain" width="800" height="600">
+              <span class="plate-zoom"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+            </button>
+            <div class="plate-body">
+              <p class="plate-meta"><span>Plate I</span><span>2021</span></p>
+              <h3>Monsoon at the Pol</h3>
+              <p>A shared auto and one crimson umbrella during a sudden shower turned strangers into lifelong companions.</p>
+            </div>
+          </li>
+          <li class="plate-card">
+            <button type="button" class="plate-btn" data-plate="1" aria-label="Enlarge Plate II: Jharokha Mornings">
+              <img src="assets/plate-jharokha-tea.svg" alt="Carved scalloped jharokha window framing twin brass tumblers" width="800" height="600">
+              <span class="plate-zoom"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+            </button>
+            <div class="plate-body">
+              <p class="plate-meta"><span>Plate II</span><span>2023</span></p>
+              <h3>Jharokha Mornings</h3>
+              <p>Slow Sunday mornings over frothy filter coffee, planning a home warm with laughter, art, and music.</p>
+            </div>
+          </li>
+          <li class="plate-card">
+            <button type="button" class="plate-btn" data-plate="2" aria-label="Enlarge Plate III: Sunrise at the Ridge">
+              <img src="assets/plate-fort-dawn.svg" alt="Painted sandstone hills crowned with a fort chhatri at sunrise" width="800" height="600">
+              <span class="plate-zoom"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg></span>
+            </button>
+            <div class="plate-body">
+              <p class="plate-meta"><span>Plate III</span><span>2026</span></p>
+              <h3>Sunrise at the Ridge</h3>
+              <p>Beneath golden dawn skies and misty ridge domes came a quiet proposal and the easiest yes of our lives.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ACT V: Venue Map & Directions -->
+    <section class="venue-section" id="venue" aria-labelledby="venue-title">
+      <div class="shell venue-grid">
+        <div class="venue-copy">
+          <p class="eyebrow section-kicker"><span>03</span> Venue &amp; Directions</p>
+          <h2 class="section-title" id="venue-title">Meet at the <em>palace gate.</em></h2>
+
+          <div class="addr-row">
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+            <div>
+              <h3>Mallige Gardens Convention Hall</h3>
+              <address>Palace Road, Vasanth Nagar<br>Bengaluru, Karnataka 560052</address>
+            </div>
+          </div>
+
+          <div class="venue-actions">
+            <a class="button button-royal" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-north"/></svg>
+              Google Maps
+            </a>
+            <button type="button" class="button button-outline" id="copy-address">
+              <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+              <span id="copy-label">Copy address</span>
+            </button>
+            <button type="button" class="button button-outline" id="open-pass">
+              <svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg>
+              Royal Pass
+            </button>
+          </div>
+
+          <dl class="venue-notes">
+            <div><dt>Valet Parking</dt><dd>Complimentary valet parking opens inside Gate 2 along Palace Road from 8:30 AM onward.</dd></div>
+            <div><dt>Nearby</dt><dd>8 min from Vidhana Soudha · 10 min from Mekhri Circle · 45 min from Kempegowda Airport.</dd></div>
+          </dl>
+        </div>
+
+        <div class="venue-visual">
+          <div class="venue-tabs" role="group" aria-label="Venue view">
+            <button type="button" data-view="map" aria-pressed="true">City Map</button>
+            <button type="button" data-view="gate" aria-pressed="false">Pol Gate</button>
+          </div>
+          <div class="venue-frame">
+            <div class="venue-view" id="view-map">
+              <img src="assets/plate-jaipur-map.svg" alt="Painted heritage locator map of Palace Road in Bengaluru" width="800" height="540">
+              <span class="map-pin"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Mallige Gardens</span>
+            </div>
+            <div class="venue-view" id="view-gate" hidden>
+              <img src="assets/plate-gate-arch.svg" alt="Illustrated elevation of the carved royal palace gate" width="800" height="540">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <p class="footer-tag">Ananya &amp; Arjun · 14 February 2027</p>
+        <p class="footer-meta">#AnanyaWedsArjun · Edition XIII · Rang Mahal</p>
+      </div>
+      <div class="footer-actions">
+        <button type="button" class="text-link" id="open-share">
+          <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+          Personalize link
+        </button>
+        <a class="text-link" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Dialog -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <button type="button" class="dialog-close" data-close aria-label="Close lightbox"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="assets/plate-hawa-rain.svg" alt="">
+      <figcaption>
+        <div class="lb-text">
+          <p class="eyebrow" id="lb-meta">Plate I · 2021</p>
+          <h3 id="lb-title">Monsoon at the Pol</h3>
+          <p id="lb-desc"></p>
+        </div>
+        <div class="lb-nav">
+          <button type="button" class="icon-btn" id="lb-prev" aria-label="Previous plate"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button type="button" class="icon-btn" id="lb-next" aria-label="Next plate"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <!-- Royal Pass Dialog -->
+  <dialog class="pass-dialog" id="pass-dialog" aria-labelledby="pass-title">
+    <div class="pass-inner">
+      <button type="button" class="dialog-close" data-close aria-label="Close royal pass"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div class="pass-art">
+        <img src="assets/plate-gate-arch.svg" alt="Royal palace gate illustration" width="800" height="540">
+      </div>
+      <div class="pass-copy">
+        <p class="eyebrow">Rang Mahal · Keepsake Pass</p>
+        <h2 id="pass-title">Ananya &amp; Arjun</h2>
+        <p class="pass-guest" id="pass-guest">Warmly inviting you &amp; your family</p>
+        <p class="pass-when">Sunday, 14 February 2027 · 10:12 AM IST<br>Mallige Gardens Convention Hall, Palace Road</p>
+        <button type="button" class="button button-royal" id="pass-ics-btn">
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+          Save Ceremony (.ics)
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Personalize Share Link Dialog -->
+  <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+    <div class="share-inner">
+      <button type="button" class="dialog-close" data-close aria-label="Close link generator"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <p class="eyebrow">Host Utility</p>
+      <h2 id="share-title">Personalize invite link</h2>
+      <p class="share-desc">Enter a guest name to create a shareable greeting link like <code>#to-Priya-Sharma</code>.</p>
+      <label class="share-label" for="guest-input">Guest or family name</label>
+      <input id="guest-input" type="text" maxlength="48" placeholder="Priya Sharma">
+      <div class="share-box">
+        <code id="share-url">#to-Priya-Sharma</code>
+        <button type="button" class="button button-teal" id="copy-share-btn">
+          <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+          Copy link
+        </button>
+      </div>
+      <p class="share-status" id="share-status" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>
