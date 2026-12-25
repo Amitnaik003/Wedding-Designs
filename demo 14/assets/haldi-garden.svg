@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680">
+  <defs>
+    <linearGradient id="morning" x2="0" y2="1"><stop stop-color="#f4dfb4"/><stop offset="1" stop-color="#d8c99e"/></linearGradient>
+    <g id="flower">
+      <g fill="#e8a949">
+        <ellipse cx="0" cy="-48" rx="15" ry="31"/><ellipse cx="0" cy="-48" rx="15" ry="31" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-48" rx="15" ry="31" transform="rotate(90)"/><ellipse cx="0" cy="-48" rx="15" ry="31" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-48" rx="15" ry="31" transform="rotate(180)"/><ellipse cx="0" cy="-48" rx="15" ry="31" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-48" rx="15" ry="31" transform="rotate(270)"/><ellipse cx="0" cy="-48" rx="15" ry="31" transform="rotate(315)"/>
+      </g>
+      <circle r="23" fill="#bd6d4f"/><circle r="12" fill="#f3c76b"/>
+    </g>
+  </defs>
+  <rect width="900" height="680" fill="url(#morning)"/>
+  <path d="M0 460q148-146 306 0t296 0q154-152 298 0v220H0Z" fill="#839070"/>
+  <path d="M0 538q152-87 304 0t296 0q152-91 300 0v142H0Z" fill="#596d59"/>
+  <path d="M94 680V344q0-104 94-104t94 104v336Z" fill="#f0d6b2"/>
+  <path d="M139 680V348q0-61 49-61t49 61v332Z" fill="#c67c64"/>
+  <path d="M618 680V363q0-89 82-89t82 89v317Z" fill="#f1d7b1"/>
+  <path d="M660 680V366q0-51 40-51t40 51v314Z" fill="#c67c64"/>
+  <g fill="#e9a949">
+    <use href="#flower" transform="translate(163 176) scale(1.12)"/>
+    <use href="#flower" transform="translate(707 184) scale(.9)"/>
+    <use href="#flower" transform="translate(455 557) scale(.62)"/>
+  </g>
+  <g fill="#f4d9ab">
+    <circle cx="358" cy="433" r="12"/><circle cx="387" cy="464" r="9"/><circle cx="542" cy="449" r="12"/>
+    <circle cx="573" cy="481" r="8"/><circle cx="296" cy="596" r="9"/><circle cx="615" cy="610" r="10"/>
+  </g>
+  <g stroke="#596d59" stroke-width="7" fill="none">
+    <path d="M0 522q64-55 106-10M900 520q-65-62-106-8M258 580q48-68 94-12M553 616q42-70 94-12"/>
+  </g>
+</svg>

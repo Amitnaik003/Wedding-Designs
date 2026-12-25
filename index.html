@@ -3,517 +3,372 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#12110f">
-  <meta name="description" content="Complete gallery showcasing 14 bespoke wedding invitation editions — Flagship and Demos 01 through 13.">
-  <title>The Wedding Collection — Flagship &amp; Demos 01–13</title>
-  <link rel="stylesheet" href="smooth-ui.css">
-  <script src="smooth-ui.js" defer></script>
-  <style>
-    @font-face {
-      font-family: Cormorant;
-      src: url("flagship/assets/cormorant.woff2") format("woff2");
-      font-weight: 400 700;
-      font-display: swap;
-    }
-    @font-face {
-      font-family: Cormorant;
-      src: url("flagship/assets/cormorant-italic.woff2") format("woff2");
-      font-style: italic;
-      font-weight: 400 700;
-      font-display: swap;
-    }
-    @font-face {
-      font-family: Manrope;
-      src: url("demo%207/assets/manrope.woff2") format("woff2");
-      font-weight: 400 800;
-      font-display: swap;
-    }
-
-    :root {
-      --display: Cormorant, Georgia, serif;
-      --body: Manrope, system-ui, Arial, sans-serif;
-      --bg: #11100e;
-      --card: #1a1815;
-      --line: rgba(223, 192, 126, 0.24);
-      --gold: #dfc07e;
-      --gold-bright: #f7e4b6;
-      --cream: #f6efe2;
-      --muted: #b8ae9f;
-      --gutter: clamp(18px, 5vw, 72px);
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    [hidden] { display: none !important; }
-    html { overflow-x: clip; scrollbar-color: #7c653a #11100e; scrollbar-width: thin; }
-    body {
-      margin: 0;
-      background: radial-gradient(circle at 20% 0%, #241c14 0%, var(--bg) 52%, #0a0908 100%);
-      color: var(--cream);
-      font: 400 1rem/1.6 var(--body);
-      overflow-x: clip;
-    }
-    h1, h2, h3, p { margin: 0; }
-    img { display: block; width: 100%; height: 100%; object-fit: cover; }
-    a { color: inherit; text-decoration: none; }
-    button, input { font: inherit; }
-
-    .shell { width: min(100% - 2 * var(--gutter), 1340px); margin-inline: auto; }
-
-    header {
-      padding-block: clamp(46px, 7vw, 88px) 34px;
-      border-bottom: 1px solid var(--line);
-    }
-    .kicker {
-      color: var(--gold);
-      font-size: .68rem;
-      font-weight: 700;
-      letter-spacing: .24em;
-      text-transform: uppercase;
-    }
-    h1 {
-      margin-top: 12px;
-      font: 500 clamp(3.4rem, 7vw, 6.2rem)/.86 var(--display);
-      letter-spacing: -.03em;
-    }
-    h1 em { color: var(--gold-bright); font-weight: 500; }
-    .sub {
-      margin-top: 16px;
-      max-width: 60ch;
-      color: var(--muted);
-      font-size: 1rem;
-    }
-
-    .toolbar {
-      margin-top: 32px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px 24px;
-    }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .filters button {
-      min-height: 38px;
-      padding: 6px 14px;
-      border: 1px solid var(--line);
-      background: rgba(255, 255, 255, 0.03);
-      color: var(--cream);
-      font-size: .68rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      cursor: pointer;
-    }
-    .filters button[aria-pressed="true"] {
-      background: var(--gold);
-      color: #11100e;
-      border-color: var(--gold-bright);
-    }
-
-    .guest-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
-    .guest-bar label {
-      font-size: .66rem;
-      font-weight: 700;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-    .guest-bar input {
-      min-height: 38px;
-      padding: 6px 12px;
-      width: min(230px, 70vw);
-      border: 1px solid var(--line);
-      background: #171512;
-      color: var(--cream);
-    }
-
-    main { padding-block: 42px 84px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
-      gap: 24px;
-    }
-
-    .card {
-      display: flex;
-      flex-direction: column;
-      border: 1px solid var(--line);
-      background: var(--card);
-      transition: transform 220ms ease, border-color 220ms ease;
-      cursor: pointer;
-    }
-    .card:hover { transform: translateY(-4px); border-color: var(--gold-bright); }
-    .card.is-featured { border-color: rgba(247, 228, 182, 0.52); }
-
-    .thumb {
-      position: relative;
-      aspect-ratio: 16 / 10;
-      background: #0d0c0a;
-      overflow: hidden;
-      border-bottom: 1px solid var(--line);
-    }
-    .thumb-type {
-      display: grid;
-      place-items: center;
-      height: 100%;
-      padding: 20px;
-      text-align: center;
-      background: radial-gradient(circle at 50% 45%, #34261a, #15110d);
-      font: 500 2.6rem/.92 var(--display);
-      color: var(--gold-bright);
-    }
-    .thumb-type small {
-      display: block;
-      margin-top: 8px;
-      font: 700 .62rem/1 var(--body);
-      letter-spacing: .22em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-    .edition {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      padding: 3px 9px;
-      background: rgba(17, 16, 14, 0.86);
-      border: 1px solid var(--line);
-      color: var(--gold-bright);
-      font-size: .62rem;
-      font-weight: 700;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-
-    .body {
-      padding: 20px 22px 22px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      gap: 10px;
-    }
-    .meta-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .couple {
-      font-size: .66rem;
-      font-weight: 700;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-    .swatches { display: inline-flex; gap: 5px; }
-    .swatches i {
-      width: 11px;
-      height: 11px;
-      border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-    }
-    .card h2 {
-      font: 500 1.88rem/1.05 var(--display);
-      color: var(--cream);
-    }
-    .card p {
-      color: var(--muted);
-      font-size: .88rem;
-      line-height: 1.54;
-    }
-    .open-btn {
-      margin-top: auto;
-      padding-top: 14px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: space-between;
-      border-top: 1px dashed var(--line);
-      font-size: .68rem;
-      font-weight: 700;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--gold-bright);
-    }
-    .open-btn:hover { color: #fff; }
-
-    footer {
-      border-top: 1px solid var(--line);
-      padding-block: 28px 46px;
-      color: var(--muted);
-      font-size: .82rem;
-      text-align: center;
-    }
-  </style>
+  <meta name="theme-color" content="#0d0b09">
+  <meta name="description" content="Atelier Vivah — Interactive showcase featuring all 19 distinct wedding invitation editions (Demos 01–19) with live mobile/desktop preview studio, palette comparison, and guest personalization.">
+  <title>Atelier Vivah — 19-Edition Wedding Invitation Showcase</title>
+  <link rel="icon" href="demo%2019/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="showcase.css">
+  <script src="showcase.js" defer></script>
 </head>
 <body>
-  <header>
-    <div class="shell">
-      <p class="kicker">Curated Archive · 14 Playable Editions · Offline-First</p>
-      <h1>The Wedding <em>Collection.</em></h1>
-      <p class="sub">Open any invitation directly from disk or HTTP. Enter an optional guest name below to pre-apply personalized greeting links across supported editions.</p>
+  <svg class="svg-lib" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-reload" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M11 17.5h2"/></symbol>
+    <symbol id="i-desk" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M8 20h8M12 17v3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5M3 16.5 12 21l9-4.5"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
 
-      <div class="toolbar">
-        <div class="filters" role="group" aria-label="Filter editions">
-          <button type="button" data-cat="all" aria-pressed="true">All (14)</button>
-          <button type="button" data-cat="3d" aria-pressed="false">3D WebGL</button>
-          <button type="button" data-cat="studio" aria-pressed="false">Interactive Studios</button>
-          <button type="button" data-cat="editorial" aria-pressed="false">Classic &amp; Editorial</button>
-        </div>
+  <a class="skip-link" href="#catalog">Skip to catalog</a>
+  <div class="scroll-meter" id="scroll-meter" aria-hidden="true"></div>
 
-        <div class="guest-bar">
-          <label for="guest-preview">Preview as guest</label>
-          <input id="guest-preview" type="text" maxlength="40" placeholder="e.g. Priya Sharma">
-        </div>
-      </div>
+  <!-- MINIMAL STICKY TOP BAR -->
+  <header class="topbar" id="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-copy"><strong>Atelier Vivah</strong><small>19-Edition Archive</small></span>
+      </a>
+
+      <nav class="topnav" aria-label="Showcase sections">
+        <a href="#spotlight">Spotlight</a>
+        <a href="#collections">Collections</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#standards">Craft</a>
+      </nav>
+
+      <button type="button" class="btn-gold-sm" id="nav-studio-btn">
+        <svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg>
+        <span>Preview Studio</span>
+      </button>
     </div>
   </header>
 
-  <main>
-    <div class="shell">
-      <div class="grid" id="collection-grid">
-        <article class="card is-featured" data-cat="studio">
-          <a class="thumb" href="demo%2013/index.html" data-hash-ok="1">
-            <img src="demo%2013/assets/plate-pink-city.svg" alt="Demo 13 Rang Mahal Rajasthani palace preview">
-            <span class="edition">Demo 13</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f6ecdf"></i><i style="background:#6e1f27"></i><i style="background:#174d56"></i></span></div>
-            <h2>Rang Mahal · Royal Procession</h2>
-            <p>3D-perspective palace gate reveal, painted Pink City skyline, animated barat procession canvas, lantern night mode, and 5-function schedule.</p>
-            <a class="open-btn" href="demo%2013/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
+  <main id="top">
+    <!-- 1. HERO SHOWROOM BANNER -->
+    <section class="hero shell" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="kicker">Curated Digital Stationery · Demos 01–19</p>
+        <h1 id="hero-heading">Nineteen Worlds.<br><em>One Celebration.</em></h1>
+        <p class="hero-lead">
+          Explore every wedding invitation in the collection inside one interactive showroom — from watercolor hillside chapels and diya-lit palaces to 3D courtyards, WebGL fire altars, and wax-sealed letterpress keepsakes.
+        </p>
 
-        <article class="card is-featured" data-cat="3d">
-          <a class="thumb" href="flagship/index.html" data-hash-ok="1">
-            <img src="flagship/assets/story-hills.jpg" alt="Flagship edition preview">
-            <span class="edition">Flagship</span>
+        <div class="hero-cta-row">
+          <a class="btn-gold" href="#catalog">
+            <span>Explore All 19</span>
+            <svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>
           </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f6f0e6"></i><i style="background:#b88a44"></i><i style="background:#264538"></i></span></div>
-            <h2>The Unified Flagship</h2>
-            <p>3D folding envelope card, animated garden &amp; mandap backdrop, bespoke story plates, calendar downloads, and full personalization.</p>
-            <a class="open-btn" href="flagship/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
+          <button type="button" class="btn-ghost" id="hero-preview-btn">
+            <svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg>
+            <span>Launch Live Studio</span>
+          </button>
+        </div>
 
-        <article class="card is-featured" data-cat="3d studio">
-          <a class="thumb" href="demo%2012/index.html" data-hash-ok="1">
-            <img src="demo%2012/assets/plate-monograph-poster.svg" alt="Demo 12 Patrika origami lotus preview">
-            <span class="edition">Demo 12</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#faf8f4"></i><i style="background:#c49a45"></i><i style="background:#2d5446"></i></span></div>
-            <h2>Patrika · Origami Monograph</h2>
-            <p>3D kinetic origami lotus with Bud–Bloom slider &amp; Archive teardown view, plus live foil-shimmer letterpress proof press with PNG export.</p>
-            <a class="open-btn" href="demo%2012/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card is-featured" data-cat="3d studio">
-          <a class="thumb" href="demo%2011/index.html" data-hash-ok="1">
-            <img src="demo%2011/assets/plate-courtyard-poster.svg" alt="Demo 11 Torana Chettinad courtyard preview">
-            <span class="edition">Demo 11</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f4ede1"></i><i style="background:#b84a32"></i><i style="background:#1d5a52"></i></span></div>
-            <h2>Torana · Sunlit Courtyard</h2>
-            <p>3D Chettinad colonnade with 4 sunlight hours, ringing brass bell, jade lotus basin, and interactive Athangudi tile studio with PNG export.</p>
-            <a class="open-btn" href="demo%2011/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="3d studio">
-          <a class="thumb" href="demo%208/index.html" data-hash-ok="1">
-            <img src="demo%208/assets/plate-observatory.svg" alt="Demo 8 Arundhati armillary observatory preview">
-            <span class="edition">Demo 08</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#070d1b"></i><i style="background:#9fd6e6"></i><i style="background:#dfc07e"></i></span></div>
-            <h2>Arundhati · Star Observatory</h2>
-            <p>3D Jantar Mantar brass armillary with twin binary stars, meteors, and live Bengaluru rotating planisphere with browser-saved blessing stars.</p>
-            <a class="open-btn" href="demo%208/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="3d studio">
-          <a class="thumb" href="demo%207/index.html" data-hash-ok="1">
-            <img src="demo%207/assets/plate-havan.svg" alt="Demo 7 Saptapadi sacred fire preview">
-            <span class="edition">Demo 07</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#120c09"></i><i style="background:#9b221a"></i><i style="background:#e6b759"></i></span></div>
-            <h2>Saptapadi · Sacred Fire &amp; Loom</h2>
-            <p>Custom GLSL volumetric flame altar, 7 lotus vow steps, petal bursts, and playable spring-damper Kanchipuram gold zari handloom.</p>
-            <a class="open-btn" href="demo%207/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="3d">
-          <a class="thumb" href="demo%206/index.html" data-hash-ok="1">
-            <img src="demo%206/assets/botanical-jasmine.jpg" alt="Demo 6 Sutra & Ivory preview">
-            <span class="edition">Demo 06</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f7f2ea"></i><i style="background:#b9944e"></i><i style="background:#4b5748"></i></span></div>
-            <h2>Sutra &amp; Ivory</h2>
-            <p>Kinetic brass botanical astrolabe sculpture with harmonic dial, expand/align modes, exhibition lightbox, and day rhythm scrubber.</p>
-            <a class="open-btn" href="demo%206/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="3d">
-          <a class="thumb" href="demo%205/index.html" data-hash-ok="1">
-            <img src="demo%205/assets/palace-dusk.jpg" alt="Demo 5 Courtyard & Floating Diyas preview">
-            <span class="edition">Demo 05</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#1c1512"></i><i style="background:#e09a45"></i><i style="background:#7a2e22"></i></span></div>
-            <h2>Courtyard &amp; Floating Diyas</h2>
-            <p>Full-bleed 3D dusk palace reflection pond where guests light and release floating brass diyas with live lighting presets.</p>
-            <a class="open-btn" href="demo%205/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="3d">
-          <a class="thumb" href="demo%204/index.html" data-hash-ok="1">
-            <img src="demo%204/assets/rings.webp" alt="Demo 4 Written in the Stars preview">
-            <span class="edition">Demo 04</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#111726"></i><i style="background:#d9b76d"></i><i style="background:#dbe7f0"></i></span></div>
-            <h2>Written in the Stars</h2>
-            <p>Interlocking wedding rings, moon compass artwork, and nocturnal celebration aesthetic.</p>
-            <a class="open-btn" href="demo%204/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="3d">
-          <a class="thumb" href="demo%203/index.html" data-hash-ok="1">
-            <img src="demo%203/assets/mandap-courtyard.webp" alt="Demo 3 Wedding in the Garden preview">
-            <span class="edition">Demo 03</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f3ede2"></i><i style="background:#2d503c"></i><i style="background:#c4944c"></i></span></div>
-            <h2>A Wedding in the Garden</h2>
-            <p>Garden mandap backdrop, soft editorial Newsreader typography, and daytime-to-evening transitions.</p>
-            <a class="open-btn" href="demo%203/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="3d">
-          <a class="thumb" href="demo%202/index.html" data-hash-ok="1">
-            <img src="demo%202/assets/courtyard.svg" alt="Demo 2 The Folding Card preview">
-            <span class="edition">Demo 02</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f8f3ea"></i><i style="background:#b98f46"></i><i style="background:#5c2c24"></i></span></div>
-            <h2>The Folding Card</h2>
-            <p>Refined Cormorant Garamond folding wedding invitation card with local architectural courtyard diagrams.</p>
-            <a class="open-btn" href="demo%202/index.html" data-hash-ok="1"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="editorial">
-          <a class="thumb" href="demo%209/index.html">
-            <img src="demo%209/assets/chennai-env-05-jasmine-courtyard.webp" alt="Demo 9 Madras Malligai preview">
-            <span class="edition">Demo 09</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Kavya &amp; Arun</span><span class="swatches"><i style="background:#f7efe2"></i><i style="background:#7b4a32"></i><i style="background:#3e5c45"></i></span></div>
-            <h2>Madras Malligai</h2>
-            <p>Traditional Chennai heritage house photography with envelope opening reveal, Vratham/Muhurtham/Reception schedule, and gallery.</p>
-            <a class="open-btn" href="demo%209/index.html"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="editorial">
-          <a class="thumb" href="demo%2010/index.html">
-            <img src="demo%2010/assets/chennai-trans-02-courtyard-to-jasmine.webp" alt="Demo 10 Mira & Rohan preview">
-            <span class="edition">Demo 10</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Mira &amp; Rohan</span><span class="swatches"><i style="background:#f7f2e8"></i><i style="background:#7d2f28"></i><i style="background:#74806b"></i></span></div>
-            <h2>Warm Ivory, Wine &amp; Sage</h2>
-            <p>Clean editorial photographic invitation with envelope reveal, three-part schedule, and heritage house venue section.</p>
-            <a class="open-btn" href="demo%2010/index.html"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="editorial">
-          <a class="thumb" href="demo%201/Ananya%20&amp;%20Arjun%20Wedding.html">
-            <div class="thumb-type"><span>A <em>&amp;</em> A<small>Single-File Edition</small></span></div>
-            <span class="edition">Demo 01</span>
-          </a>
-          <div class="body">
-            <div class="meta-row"><span class="couple">Ananya &amp; Arjun</span><span class="swatches"><i style="background:#f6efe4"></i><i style="background:#a67c37"></i><i style="background:#30261e"></i></span></div>
-            <h2>Original Classic Edition</h2>
-            <p>Standalone single-file HTML wedding invitation — the foundation that inspired the entire 13-edition collection.</p>
-            <a class="open-btn" href="demo%201/Ananya%20&amp;%20Arjun%20Wedding.html"><span>Open Edition</span><span>↗</span></a>
-          </div>
-        </article>
+        <dl class="hero-stats" aria-label="Collection summary">
+          <div><dt>Editions</dt><dd>19</dd></div>
+          <div><dt>Craft Pillars</dt><dd>04</dd></div>
+          <div><dt>Offline-First</dt><dd>100%</dd></div>
+          <div><dt>Build Step</dt><dd>Zero</dd></div>
+        </dl>
       </div>
-    </div>
+
+      <!-- INTERACTIVE FLOATING FAN DECK -->
+      <div class="hero-fan" aria-label="Featured edition preview stack">
+        <button type="button" class="fan-card fan-left" data-preview="15" aria-label="Preview Demo 15 Haveli Royal Jharokha">
+          <img src="demo%2015/assets/haveli-gate.jpg" alt="Demo 15 Haveli sandstone palace and royal elephant procession" width="756" height="1344">
+          <span class="fan-meta"><em>Demo 15</em><strong>Haveli</strong></span>
+        </button>
+
+        <button type="button" class="fan-card fan-center" data-preview="19" aria-label="Preview Demo 19 Capela Hillside Chapel">
+          <img src="demo%2019/assets/capela-hero.jpg" alt="Demo 19 Capela golden-hour hillside stone chapel watercolor" width="756" height="1344">
+          <span class="fan-meta"><em>Demo 19 · Latest</em><strong>Capela</strong></span>
+        </button>
+
+        <button type="button" class="fan-card fan-right" data-preview="18" aria-label="Preview Demo 18 Kankotri Palace and Diyas">
+          <img src="demo%2018/assets/moment-palace.jpg" alt="Demo 18 Kankotri lakeside palace glowing with floating diyas" width="1344" height="756">
+          <span class="fan-meta"><em>Demo 18</em><strong>Kankotri</strong></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. SIGNATURE SPOTLIGHT CAROUSEL -->
+    <section class="section shell" id="spotlight" aria-labelledby="spotlight-heading">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Signature Highlights</p>
+          <h2 id="spotlight-heading">Spotlight <em>Editions</em></h2>
+        </div>
+        <div class="slider-controls">
+          <button type="button" class="icon-btn" id="spot-prev" aria-label="Previous spotlight edition"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <span class="spot-counter" id="spot-counter">01 / 08</span>
+          <button type="button" class="icon-btn" id="spot-next" aria-label="Next spotlight edition"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+
+      <article class="spotlight-stage" id="spotlight-stage" aria-live="polite">
+        <button type="button" class="spot-media" id="spot-media-btn" aria-label="Open current spotlight edition in live preview">
+          <img id="spot-img" src="demo%2019/assets/capela-hero.jpg" alt="">
+          <span class="spot-badge" id="spot-badge">Demo 19 · Flagship</span>
+        </button>
+
+        <div class="spot-body">
+          <p class="spot-kicker" id="spot-meta">Ananya &amp; Arjun · Illustrated Heritage</p>
+          <h3 id="spot-title">Capela · Hillside Chapel</h3>
+          <p class="spot-desc" id="spot-desc"></p>
+
+          <div class="spot-swatches" id="spot-swatches" aria-label="Color palette"></div>
+          <ul class="spot-tags" id="spot-tags" aria-label="Interactive features"></ul>
+
+          <div class="spot-actions">
+            <button type="button" class="btn-gold" id="spot-preview-btn">
+              <svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg>
+              <span>Live Preview</span>
+            </button>
+            <a class="btn-ghost" id="spot-open-link" href="demo%2019/index.html" target="_blank" rel="noopener">
+              <span>Open Fullscreen</span>
+              <svg class="ico" aria-hidden="true"><use href="#i-ext"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <div class="spot-dots" id="spot-dots" role="group" aria-label="Select spotlight edition"></div>
+    </section>
+
+    <!-- 3. CURATED CRAFT COLLECTIONS -->
+    <section class="section shell" id="collections" aria-labelledby="collections-heading">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Browse By Aesthetic</p>
+          <h2 id="collections-heading">Curated <em>Collections</em></h2>
+        </div>
+        <p class="section-note">Select a mood pillar to filter the full 19-edition catalog immediately.</p>
+      </div>
+
+      <div class="mood-grid">
+        <button type="button" class="mood-card" data-jump-cat="heritage">
+          <img src="demo%2017/assets/moment-lakeside.jpg" alt="" loading="lazy">
+          <span class="mood-veil" aria-hidden="true"></span>
+          <span class="mood-copy">
+            <small id="count-heritage">7 Editions</small>
+            <strong>Illustrated Heritage</strong>
+            <span>Painterly stationery, jharokha frames, watercolor flora, and palace ceremonies.</span>
+          </span>
+        </button>
+
+        <button type="button" class="mood-card" data-jump-cat="3d">
+          <img src="demo%208/assets/plate-observatory.svg" alt="" loading="lazy">
+          <span class="mood-veil" aria-hidden="true"></span>
+          <span class="mood-copy">
+            <small id="count-3d">8 Editions</small>
+            <strong>3D &amp; Spatial Worlds</strong>
+            <span>Origami lotuses, Chettinad colonnades, brass armillaries, and WebGL fire altars.</span>
+          </span>
+        </button>
+
+        <button type="button" class="mood-card" data-jump-cat="studio">
+          <img src="demo%2016/assets/chameli-ledge.jpg" alt="" loading="lazy">
+          <span class="mood-veil" aria-hidden="true"></span>
+          <span class="mood-copy">
+            <small id="count-studio">12 Editions</small>
+            <strong>Interactive Studios</strong>
+            <span>Wax seals, pull cords, scratch cards, spin medallions, and live craft tools.</span>
+          </span>
+        </button>
+
+        <button type="button" class="mood-card" data-jump-cat="editorial">
+          <img src="demo%209/assets/chennai-env-05-jasmine-courtyard.webp" alt="" loading="lazy">
+          <span class="mood-veil" aria-hidden="true"></span>
+          <span class="mood-copy">
+            <small id="count-editorial">5 Editions</small>
+            <strong>Classic &amp; Editorial</strong>
+            <span>Heritage house photography, calm serif hierarchy, and timeless single-file elegance.</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 4. MASTER 19-EDITION CATALOG -->
+    <section class="section shell" id="catalog" aria-labelledby="catalog-heading">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Complete Interactive Archive</p>
+          <h2 id="catalog-heading">All Nineteen <em>Editions</em></h2>
+        </div>
+        <p class="catalog-status" id="catalog-status" role="status" aria-live="polite">Showing 19 of 19 editions</p>
+      </div>
+
+      <div class="studio-toolbar" role="region" aria-label="Filter and personalize invitations">
+        <div class="toolbar-top">
+          <label class="search-box">
+            <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+            <input id="search-input" type="search" placeholder="Search style or motif..." aria-label="Search all 19 wedding invitations">
+          </label>
+
+          <label class="guest-box">
+            <span>Guest preview</span>
+            <input id="guest-input" type="text" maxlength="40" autocomplete="name" placeholder="e.g. Priya Sharma">
+          </label>
+
+          <div class="toolbar-right">
+            <label class="sr-only" for="sort-select">Sort editions</label>
+            <select id="sort-select" class="sort-select">
+              <option value="newest">Newest (19 → 01)</option>
+              <option value="oldest">Archive (01 → 19)</option>
+              <option value="az">Title (A → Z)</option>
+            </select>
+
+            <div class="view-toggle" role="group" aria-label="Layout view">
+              <button type="button" id="view-grid" aria-pressed="true" aria-label="Grid view"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg></button>
+              <button type="button" id="view-list" aria-pressed="false" aria-label="List view"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-pills" id="filter-pills" role="group" aria-label="Filter by collection">
+          <button type="button" data-cat="all" aria-pressed="true">All (19)</button>
+          <button type="button" data-cat="heritage" aria-pressed="false">Illustrated Heritage</button>
+          <button type="button" data-cat="3d" aria-pressed="false">3D Experiences</button>
+          <button type="button" data-cat="studio" aria-pressed="false">Interactive Studios</button>
+          <button type="button" data-cat="editorial" aria-pressed="false">Classic &amp; Editorial</button>
+        </div>
+      </div>
+
+      <div class="catalog-grid" id="catalog-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <p>No editions matched your search.</p>
+        <button type="button" class="btn-ghost" id="reset-filters-btn">Reset filters</button>
+      </div>
+    </section>
+
+    <!-- 5. CRAFT & ARCHITECTURE STANDARDS -->
+    <section class="section shell" id="standards" aria-labelledby="standards-heading">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Built Like A Print Atelier</p>
+          <h2 id="standards-heading">Engineering <em>Standards</em></h2>
+        </div>
+      </div>
+
+      <div class="craft-grid">
+        <div class="craft-item">
+          <svg class="ico craft-ico" aria-hidden="true"><use href="#i-layers"/></svg>
+          <h3>100% Offline-First</h3>
+          <p>Every invitation ships its own local fonts, vector ornaments, and raster art — zero external CDNs or broken links.</p>
+        </div>
+        <div class="craft-item">
+          <svg class="ico craft-ico" aria-hidden="true"><use href="#i-phone"/></svg>
+          <h3>Mobile to 1440px</h3>
+          <p>Engineered to feel like heirloom stationery inside a phone hand, tablet spread, or centered widescreen frame.</p>
+        </div>
+        <div class="craft-item">
+          <svg class="ico craft-ico" aria-hidden="true"><use href="#i-spark"/></svg>
+          <h3>Zero Build Step</h3>
+          <p>Pure semantic HTML, modern CSS, and classic scripts deploy straight to Vercel or open locally from disk.</p>
+        </div>
+        <div class="craft-item">
+          <svg class="ico craft-ico" aria-hidden="true"><use href="#i-check"/></svg>
+          <h3>Accessible Motion</h3>
+          <p>Full keyboard navigation, live focus rings, semantic dialogs, and graceful <code>prefers-reduced-motion</code> fallbacks.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <div class="shell">Zero RSVP sections across all 14 invitation editions · Built for offline <code>file://</code> and HTTP viewing.</div>
+  <footer class="footer">
+    <div class="shell footer-grid">
+      <div>
+        <p class="brand-line">Atelier Vivah</p>
+        <p class="footer-sub">Nineteen distinct digital wedding invitation worlds crafted for instant exploration and side-by-side comparison.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Latest Series (15–19)</h3>
+        <div id="footer-latest"></div>
+      </div>
+      <div class="footer-col">
+        <h3>Heritage &amp; 3D (08–14)</h3>
+        <div id="footer-mid"></div>
+      </div>
+      <div class="footer-col">
+        <h3>Originals (01–07)</h3>
+        <div id="footer-early"></div>
+      </div>
+    </div>
+    <p class="shell footer-copy">The Wedding Collection · 19 Editions · Demos 01 through 19</p>
   </footer>
 
-  <script>
-    (() => {
-      const buttons = Array.from(document.querySelectorAll(".filters button"));
-      const cards = Array.from(document.querySelectorAll(".card"));
-      const guestInput = document.getElementById("guest-preview");
-      const hashLinks = Array.from(document.querySelectorAll("[data-hash-ok]"));
+  <!-- FLOATING COMPARISON TRAY -->
+  <div class="compare-tray" id="compare-tray" hidden role="region" aria-label="Pinned editions for comparison">
+    <div class="tray-items" id="tray-items"></div>
+    <div class="tray-actions">
+      <button type="button" class="btn-gold-sm" id="open-compare-btn">Compare (<span id="compare-count">0</span>)</button>
+      <button type="button" class="btn-quiet" id="clear-compare-btn">Clear</button>
+    </div>
+  </div>
 
-      cards.forEach((card) => {
-        card.tabIndex = 0;
-        card.setAttribute("role", "link");
+  <!-- LIVE INTERACTIVE PREVIEW STUDIO DIALOG -->
+  <dialog class="studio-dialog" id="preview-dialog" aria-labelledby="pv-title">
+    <div class="pv-chrome">
+      <div class="pv-id">
+        <span class="pv-num" id="pv-num">Demo 19</span>
+        <div>
+          <h2 id="pv-title">Capela · Hillside Chapel</h2>
+          <p id="pv-sub">Ananya &amp; Arjun · Illustrated Heritage</p>
+        </div>
+      </div>
 
-        const open = () => {
-          const link = card.querySelector(".open-btn");
-          if (link) window.location.href = link.href;
-        };
+      <div class="pv-devices" role="group" aria-label="Viewport size">
+        <button type="button" data-vp="390" aria-pressed="true" aria-label="Mobile 390px"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>390</span></button>
+        <button type="button" data-vp="360" aria-pressed="false" aria-label="Compact 360px"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>360</span></button>
+        <button type="button" data-vp="768" aria-pressed="false" aria-label="Tablet 768px"><svg class="ico" aria-hidden="true"><use href="#i-tablet"/></svg><span>768</span></button>
+        <button type="button" data-vp="full" aria-pressed="false" aria-label="Desktop full width"><svg class="ico" aria-hidden="true"><use href="#i-desk"/></svg><span>Full</span></button>
+      </div>
 
-        card.addEventListener("click", (event) => {
-          if (!event.target.closest("a, button, input")) open();
-        });
-        card.addEventListener("keydown", (event) => {
-          if (event.key === "Enter" || event.key === " ") {
-            event.preventDefault();
-            open();
-          }
-        });
-      });
+      <div class="pv-tools">
+        <button type="button" class="icon-btn" id="pv-prev" aria-label="Previous edition"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <button type="button" class="icon-btn" id="pv-next" aria-label="Next edition"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+        <button type="button" class="icon-btn" id="pv-reload" aria-label="Reload preview"><svg class="ico" aria-hidden="true"><use href="#i-reload"/></svg></button>
+        <button type="button" class="icon-btn" id="pv-copy" aria-label="Copy invitation link"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg></button>
+        <a class="icon-btn" id="pv-open" href="demo%2019/index.html" target="_blank" rel="noopener" aria-label="Open edition fullscreen"><svg class="ico" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <button type="button" class="icon-btn pv-close" id="pv-close" aria-label="Close preview studio"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+    </div>
 
-      buttons.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const cat = btn.dataset.cat;
-          buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-          cards.forEach((c) => {
-            const tags = (c.dataset.cat || "").split(/\s+/);
-            c.hidden = cat !== "all" && !tags.includes(cat);
-          });
-        });
-      });
+    <div class="pv-stage" id="pv-stage">
+      <div class="pv-bezel" id="pv-bezel" data-vp="390">
+        <iframe id="pv-iframe" title="Live invitation preview" src="about:blank"></iframe>
+      </div>
+    </div>
 
-      guestInput.addEventListener("input", () => {
-        const clean = guestInput.value.trim().replace(/\s+/g, "-").replace(/[^\p{L}\p{N}-]/gu, "").slice(0, 40);
-        hashLinks.forEach((a) => {
-          const base = a.getAttribute("href").split("#")[0];
-          a.setAttribute("href", clean ? `${base}#to-${clean}` : base);
-        });
-      });
-    })();
-  </script>
+    <div class="pv-foot">
+      <span id="pv-status" role="status" aria-live="polite">Use ← / → to browse editions, Esc to close.</span>
+      <div class="pv-swatches" id="pv-swatches"></div>
+    </div>
+  </dialog>
+
+  <!-- SIDE-BY-SIDE COMPARISON DIALOG -->
+  <dialog class="compare-dialog" id="compare-dialog" aria-labelledby="cmp-title">
+    <div class="cmp-head">
+      <div>
+        <p class="kicker">Atelier Comparison</p>
+        <h2 id="cmp-title">Side-by-Side Matrix</h2>
+      </div>
+      <button type="button" class="icon-btn" id="cmp-close" aria-label="Close comparison"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="cmp-grid" id="cmp-grid"></div>
+  </dialog>
 </body>
 </html>

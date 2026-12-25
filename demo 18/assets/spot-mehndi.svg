@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <radialGradient id="mh-bg" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#f6ebd6"/>
+    </radialGradient>
+    <linearGradient id="velvet" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#842035"/><stop offset="1" stop-color="#5a1322"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e5b892"/><stop offset=".6" stop-color="#d49d73"/><stop offset="1" stop-color="#be865c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="90" cy="90" r="80" fill="url(#mh-bg)" stroke="#a8812f" stroke-width="1.35"/>
+  <circle cx="90" cy="90" r="73" fill="none" stroke="#1f5e46" stroke-width=".95" stroke-dasharray="2.5 4"/>
+
+  <!-- Ornate scalloped mehndi cushion -->
+  <ellipse cx="90" cy="120" rx="58" ry="20" fill="url(#velvet)" stroke="#c99e3e" stroke-width="1.8"/>
+  <ellipse cx="90" cy="117" rx="50" ry="14" fill="none" stroke="#efd07a" stroke-width="1" stroke-dasharray="3 3.5"/>
+
+  <!-- Elegant single graceful open bridal palm + wrist slightly tilted -->
+  <g transform="translate(88, 92) rotate(-8)">
+    <!-- Wrist & delicate crimson/gold bangles -->
+    <path d="M-12 24L-14 3c0-6 2-12 5-16L-15-26c-2-5 4-9 8-4l5 12V-36c0-5 7-5 7 0v14l2-18c1-5 8-5 7 1l-2 19 4-15c2-5 8-3 6 2l-4 17 5-10c2-4 7-1 5 3l-6 15c-2 7-5 14-8 20L10 24Z" fill="url(#skin)" stroke="#6e2e1c" stroke-width="1.15" stroke-linejoin="round"/>
+    <!-- Intricate henna mandala inside palm -->
+    <circle cx="0" cy="-1" r="6.5" fill="none" stroke="#5a1e16" stroke-width="1.1"/>
+    <circle cx="0" cy="-1" r="3" fill="#5a1e16"/>
+    <circle cx="0" cy="-1" r="1.2" fill="#d49d73"/>
+    <path d="M0-10c-2 3-2 4 0 5c2-1 2-2 0-5ZM9-1c-3-2-4-2-5 0c1 2 2 2 5 0ZM0 8c2-3 2-4 0-5c-2 1-2 2 0 5ZM-9-1c3 2 4 2 5 0c-1-2-2-2-5 0Z" fill="#6b2518"/>
+    <!-- Delicate fingertip henna caps -->
+    <path d="M-14-24l5-2 1 3-5 2Z" fill="#5a1e16"/>
+    <path d="M-2-36h7v4h-7Z" fill="#5a1e16"/>
+    <path d="M8-38h6l-1 4h-5Z" fill="#5a1e16"/>
+    <path d="M16-32l5 2-2 4-4-2Z" fill="#5a1e16"/>
+    <!-- Wrist lacework & bangles -->
+    <path d="M-10 10c4 3 16 3 20 0" fill="none" stroke="#5a1e16" stroke-width="1" stroke-dasharray="1.5 2"/>
+    <rect x="-13" y="13" width="26" height="4" rx="2" fill="#8e2038" stroke="#efd07a" stroke-width=".85"/>
+    <rect x="-13" y="18" width="26" height="3.2" rx="1.6" fill="#1f5e46" stroke="#efd07a" stroke-width=".75"/>
+    <rect x="-13" y="22" width="26" height="4" rx="2" fill="#8e2038" stroke="#efd07a" stroke-width=".85"/>
+  </g>
+
+  <!-- Emerald henna katori dish -->
+  <ellipse cx="52" cy="118" rx="15" ry="6.5" fill="#b88b2e" stroke="#6e4e14" stroke-width="1"/>
+  <ellipse cx="52" cy="116" rx="11.5" ry="4.2" fill="#1f5e46"/>
+  <ellipse cx="50" cy="115.5" rx="4" ry="1.4" fill="#3b8364" opacity=".6"/>
+
+  <!-- Slanted mehndi cone with gold tip -->
+  <path d="M114 114l26-10c3 1 4 4 2 6l-25 8Z" fill="#1f5e46" stroke="#a8812f" stroke-width=".95"/>
+  <path d="M114 114l-6 4 9 0Z" fill="#e8b04a"/>
+
+  <!-- Marigold accents & tiny leaves -->
+  <circle cx="42" cy="128" r="7.5" fill="#f09222"/><circle cx="42" cy="128" r="3.8" fill="#ffd15c"/>
+  <circle cx="136" cy="127" r="7" fill="#f09222"/><circle cx="136" cy="127" r="3.4" fill="#ffd15c"/>
+  <circle cx="122" cy="132" r="5" fill="#e99aa8"/><circle cx="122" cy="132" r="2" fill="#ffd15c"/>
+</svg>

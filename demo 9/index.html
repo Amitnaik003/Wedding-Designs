@@ -12,7 +12,7 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="opening" id="opening" role="dialog" aria-label="Open wedding invitation">
+  <div class="opening" id="opening" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
     <div class="opening-pattern" aria-hidden="true"></div>
     <article class="envelope">
       <div class="seal">K <span>&amp;</span> A</div>
@@ -23,7 +23,7 @@
     </article>
   </div>
 
-  <header class="topbar">
+  <header class="topbar" inert>
     <a class="monogram" href="#home" aria-label="Kavya and Arun, back to top">K <i>&amp;</i> A</a>
     <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span>
@@ -36,12 +36,12 @@
     </nav>
   </header>
 
-  <main id="home">
+  <main id="home" inert>
     <section class="hero" aria-labelledby="couple-name">
       <div class="hero-shade"></div>
       <div class="hero-card">
         <p>WITH THE BLESSINGS OF OUR FAMILIES</p>
-        <h1 id="couple-name">Kavya <span>&amp;</span> Arun</h1>
+        <h1 id="couple-name" tabindex="-1">Kavya <span>&amp;</span> Arun</h1>
         <div class="hero-rule"></div>
         <h2>The date waits in the courtyard</h2>
         <p class="location">The Madras Heritage House · Chennai</p>
@@ -109,7 +109,7 @@
     </section>
   </main>
 
-  <footer>
+  <footer inert>
     <p>Kavya <span>&amp;</span> Arun</p>
     <small>30 JANUARY 2027 · CHENNAI</small>
   </footer>

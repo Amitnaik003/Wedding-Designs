@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1540">
+  <meta name="description" content="Kankotri — Ananya &amp; Arjun’s Starlit Palace Garden &amp; Diya-Lighting Wedding Invitation · 12–14 February 2027 · Udaipur &amp; Bengaluru.">
+  <title>Ananya &amp; Arjun — Kankotri · Wedding Invitation</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="gate-locked">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5.5-7 11-7 11s-7-5.5-7-11a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-spin" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 16 16"><path d="M8 1 10.2 5.8 15 8l-4.8 2.2L8 15l-2.2-4.8L1 8l4.8-2.2Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#families">Skip to invitation</a>
+
+  <div class="kankotri-shell" id="kankotri-shell">
+    <!-- FIXED 3-PART MARBLE PAVILION, TORAN & PINK JALI FRAME (ZERO DISTORTION) -->
+    <div class="pavilion-frame" aria-hidden="true">
+      <img class="frame-top" src="assets/frame-top.svg" alt="" width="480" height="148">
+      <span class="frame-pillar pillar-l"></span>
+      <span class="frame-pillar pillar-r"></span>
+      <img class="frame-bottom" src="assets/frame-bottom.svg" alt="" width="480" height="94">
+    </div>
+
+    <!-- FLOATING BOTTOM-RIGHT EQUALIZER -->
+    <button type="button" class="audio-fab" id="audio-btn" aria-pressed="false" aria-label="Play music">
+      <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+
+    <!-- CELEBRATORY CONFETTI LAYER -->
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+    <!-- 1. NIGHT → DAWN → DAYLIGHT PALACE HERO / GATE -->
+    <section class="hero-stage" id="top" aria-label="Opening palace garden">
+      <div class="hero-sky sky-day" aria-hidden="true"></div>
+      <div class="hero-sky sky-dawn" aria-hidden="true"></div>
+      <div class="hero-sky sky-night" aria-hidden="true">
+        <span class="stars-field"></span>
+        <svg class="night-moon" viewBox="0 0 48 48" aria-hidden="true"><path d="M31 6a17 17 0 1 0 11 29A14 14 0 1 1 31 6Z" fill="#fdeca8"/></svg>
+      </div>
+      <div class="sun-halo" aria-hidden="true"></div>
+
+      <!-- Layered Architectural Udaipur Palace SVG -->
+      <div class="palace-art" aria-hidden="true">
+        <img src="assets/palace-scene.svg" alt="" width="480" height="854">
+        <span class="lamp-halo halo-a"></span>
+        <span class="lamp-halo halo-b"></span>
+        <span class="lamp-halo halo-c"></span>
+      </div>
+
+      <!-- Couple Title (Gold at Night -> Royal Maroon at Day) -->
+      <div class="hero-copy">
+        <h1 id="hero-title">
+          <span>Ananya</span>
+          <em class="hero-amp">&amp;</em>
+          <span>Arjun</span>
+        </h1>
+        <p class="hero-subline" id="hero-subline">14 FEBRUARY 2027 · BENGALURU</p>
+      </div>
+
+      <!-- Gate Button (shown at night) / Scroll Cue (shown after diyas lit) -->
+      <div class="hero-cta-slot">
+        <button type="button" class="dark-pill" id="light-diyas">
+          <span aria-hidden="true">🪔</span> Tap to light the diyas
+        </button>
+        <a class="dark-pill scroll-cue" id="scroll-cue" href="#families" hidden>
+          Scroll to walk in <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- CREAM PARCHMENT INVITATION BODY -->
+    <main id="invitation" class="kk-body">
+      <!-- 2. GANESHA & FAMILIES -->
+      <section class="panel reveal" id="families" aria-labelledby="families-heading">
+        <p class="guest-ribbon" id="guest-ribbon" hidden></p>
+        <img class="ganesha-spot" src="assets/spot-ganesha.svg" alt="Sacred lotus blessing inside scalloped ivory marble arch" width="160" height="160">
+        <p class="eyebrow emerald">SHREE GANESHAY NAMAH</p>
+        <p class="italic-sub">With the blessings of Lord Ganesha</p>
+
+        <div class="pearl-rule pearl-sm" aria-hidden="true"><span></span><b class="pearl"></b><span></span></div>
+
+        <p class="eyebrow maroon" id="families-heading">THE RAO &amp; SHARMA FAMILIES</p>
+        <p class="invite-copy">
+          joyfully invite you to celebrate the wedding of their children at the palace
+        </p>
+
+        <div class="lineage">
+          <p class="script-person">Ananya Rao</p>
+          <p class="parent-line">Daughter of Smt. Lakshmi &amp; Sri Ramesh Rao</p>
+
+          <div class="amp-rule" aria-hidden="true"><span></span><em>&amp;</em><span></span></div>
+
+          <p class="script-person">Arjun Sharma</p>
+          <p class="parent-line">Son of Smt. Meera &amp; Sri Suresh Sharma</p>
+        </div>
+
+        <div class="pearl-rule" aria-hidden="true"><span></span><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><span></span></div>
+      </section>
+
+      <!-- 3. SPIN-TO-REVEAL FLORAL MARBLE MEDALLION -->
+      <section class="panel reveal" id="big-day" aria-labelledby="spin-heading">
+        <p class="eyebrow emerald">A LITTLE SURPRISE</p>
+        <h2 id="spin-heading">The big day</h2>
+
+        <div class="spin-stage" id="spin-stage">
+          <button type="button" class="spin-disc-btn" id="spin-btn" aria-label="Spin to reveal the date">
+            <img class="disc-art" src="assets/kankotri-disc.svg" alt="" width="240" height="240">
+            <span class="spin-hub" aria-hidden="true"><svg class="icon"><use href="#i-spin"/></svg></span>
+          </button>
+
+          <div class="spin-revealed" id="spin-revealed" hidden aria-live="polite">
+            <div class="revealed-ring">
+              <span class="rev-day">SATURDAY · 14?</span>
+              <strong class="rev-num">14</strong>
+              <span class="rev-month">FEBRUARY 2027</span>
+            </div>
+            <p class="rev-time">10:12 am</p>
+            <p class="rev-city">Bengaluru</p>
+          </div>
+        </div>
+
+        <p class="spin-label" id="spin-label">SPIN TO REVEAL THE DATE</p>
+        <button type="button" class="reveal-fallback" id="reveal-fallback">Tap here to reveal instead</button>
+      </section>
+
+      <!-- 4. CUSPED JHAROKHA ARCH COUNTDOWN -->
+      <section class="panel reveal" id="countdown" aria-labelledby="count-heading">
+        <p class="eyebrow emerald">COUNTING THE DAYS</p>
+        <h2 id="count-heading">Until the big day</h2>
+
+        <div class="jharokha-count" role="timer" aria-label="Countdown to wedding ceremony">
+          <div class="j-tile"><span id="c-days">00</span><small>DAYS</small></div>
+          <div class="j-tile"><span id="c-hours">00</span><small>HOURS</small></div>
+          <div class="j-tile"><span id="c-mins">00</span><small>MINUTES</small></div>
+          <div class="j-tile"><span id="c-secs">00</span><small>SECONDS</small></div>
+        </div>
+        <div class="count-base" aria-hidden="true"></div>
+        <p class="count-date">SUNDAY, 14 FEBRUARY 2027 · BENGALURU</p>
+
+        <div class="pearl-rule" aria-hidden="true"><span></span><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><span></span></div>
+      </section>
+
+      <!-- 5. ALTERNATING 2-COLUMN ILLUSTRATED CELEBRATION TIMELINE -->
+      <section class="panel reveal" id="celebrations" aria-labelledby="events-heading">
+        <p class="eyebrow emerald">JOIN US FOR</p>
+        <h2 id="events-heading">The celebrations</h2>
+        <div class="pearl-rule" aria-hidden="true"><span></span><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><span></span></div>
+
+        <ol class="timeline">
+          <li class="tl-cap tl-top" aria-hidden="true"><svg class="d-ico"><use href="#i-diamond"/></svg></li>
+
+          <li class="tl-row is-left reveal">
+            <div class="tl-media"><img src="assets/spot-mehndi.svg" alt="Illustrated hennaed bridal palm with bangles, katori, and cone" width="150" height="150"></div>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-copy">
+              <p class="tl-date">FRIDAY, 12 FEBRUARY 2027</p>
+              <p class="tl-time">11:00 am onwards</p>
+              <h3>Mehndi</h3>
+              <p class="tl-note">Henna, music and a long lunch</p>
+              <p class="tl-venue">The Courtyard, Mallige Gardens</p>
+              <p class="tl-city">Palace Road, Bengaluru</p>
+              <p class="tl-dress">Dress: Shades of green</p>
+              <div class="tl-links">
+                <a class="link-maroon" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions</a>
+                <a class="link-emerald" data-gcal="mehndi" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mehndi+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270212T053000Z/20270212T083000Z&amp;location=The+Courtyard%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Shades+of+green+%C2%B7+Henna%2C+music+and+lunch." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="tl-row is-right reveal">
+            <div class="tl-copy">
+              <p class="tl-date">FRIDAY, 12 FEBRUARY 2027</p>
+              <p class="tl-time">4:00 pm onwards</p>
+              <h3>Pithi</h3>
+              <p class="tl-venue">The Poolside Lawns</p>
+              <p class="tl-city">Palace Road, Bengaluru</p>
+              <p class="tl-dress">Dress: Yellow and white</p>
+              <div class="tl-links">
+                <a class="link-maroon" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions</a>
+                <a class="link-emerald" data-gcal="pithi" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pithi+%26+Haldi+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270212T103000Z/20270212T130000Z&amp;location=The+Poolside+Lawns%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Yellow+and+white+%C2%B7+Turmeric+blessings." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date</a>
+              </div>
+            </div>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-media"><img src="assets/spot-pithi.svg" alt="Illustrated brass urli filled with marigolds and lamps" width="150" height="150"></div>
+          </li>
+
+          <li class="tl-row is-left reveal">
+            <div class="tl-media"><img src="assets/spot-garba.svg" alt="Illustrated painted garbo pot over crossed dandiya sticks" width="150" height="150"></div>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-copy">
+              <p class="tl-date">SATURDAY, 13 FEBRUARY 2027</p>
+              <p class="tl-time">7:30 pm onwards</p>
+              <h3>Garba Night</h3>
+              <p class="tl-note">Bring your dandiya</p>
+              <p class="tl-venue">The Lake Terrace</p>
+              <p class="tl-city">Palace Road, Bengaluru</p>
+              <p class="tl-dress">Dress: Festive colours</p>
+              <div class="tl-links">
+                <a class="link-maroon" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions</a>
+                <a class="link-emerald" data-gcal="garba" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Garba+Night+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270213T140000Z/20270213T173000Z&amp;location=The+Lake+Terrace%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Festive+colours+%C2%B7+Bring+your+dandiya." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="tl-row is-right reveal">
+            <div class="tl-copy">
+              <p class="tl-date">SUNDAY, 14 FEBRUARY 2027</p>
+              <p class="tl-time">10:12 am</p>
+              <h3>Wedding</h3>
+              <p class="tl-note">Hast Melap at the auspicious hour</p>
+              <p class="tl-venue">The Palace Courtyard</p>
+              <p class="tl-city">Palace Road, Bengaluru</p>
+              <p class="tl-dress">Dress: Traditional silk</p>
+              <div class="tl-links">
+                <a class="link-maroon" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions</a>
+                <a class="link-emerald" data-gcal="wedding" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270214T044200Z/20270214T084200Z&amp;location=The+Palace+Courtyard%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Hast+Melap+at+the+auspicious+hour." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date</a>
+              </div>
+            </div>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-media"><img src="assets/spot-wedding.svg" alt="Illustrated floral wedding mandap with sacred fire" width="150" height="150"></div>
+          </li>
+
+          <li class="tl-row is-left reveal">
+            <div class="tl-media"><img src="assets/spot-reception.svg" alt="Illustrated golden reception stage with chandelier and velvet sofa" width="150" height="150"></div>
+            <span class="tl-node" aria-hidden="true"></span>
+            <div class="tl-copy">
+              <p class="tl-date">SUNDAY, 14 FEBRUARY 2027</p>
+              <p class="tl-time">8:00 pm onwards</p>
+              <h3>Reception</h3>
+              <p class="tl-venue">The Grand Durbar Hall</p>
+              <p class="tl-city">Palace Road, Bengaluru</p>
+              <p class="tl-dress">Dress: Black tie, Indian</p>
+              <div class="tl-links">
+                <a class="link-maroon" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions</a>
+                <a class="link-emerald" data-gcal="reception" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reception+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270214T143000Z/20270214T180000Z&amp;location=The+Grand+Durbar+Hall%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Black+tie%2C+Indian+%C2%B7+Dinner+and+toast." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="tl-cap tl-bottom" aria-hidden="true"><svg class="d-ico"><use href="#i-diamond"/></svg></li>
+        </ol>
+
+        <button type="button" class="ics-link" id="save-all-ics">
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download all events (.ics)
+        </button>
+      </section>
+
+      <!-- 6. OUR MOMENTS — POLAROID GALLERY -->
+      <section class="panel reveal" id="moments" aria-labelledby="moments-heading">
+        <p class="eyebrow emerald">OUR MOMENTS</p>
+        <h2 id="moments-heading">Before the big day</h2>
+        <div class="pearl-rule" aria-hidden="true"><span></span><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><span></span></div>
+
+        <div class="polaroid-track" id="polaroid-track" role="region" aria-label="Story moments carousel">
+          <button type="button" class="polaroid tilt-1" data-idx="0" aria-label="View photo 1 of 4: Palace Dusk Reflection">
+            <img src="assets/moment-palace.jpg" alt="Heritage sandstone palace glowing beside reflecting water at dusk" width="1344" height="756">
+            <span>By the Lake</span>
+          </button>
+          <button type="button" class="polaroid tilt-2" data-idx="1" aria-label="View photo 2 of 4: Sangeet Terrace">
+            <img src="assets/moment-sangeet.jpg" alt="Festive lantern-lit palace terrace prepared for Sangeet evening" width="1152" height="864">
+            <span>Lantern Evenings</span>
+          </button>
+          <button type="button" class="polaroid tilt-3" data-idx="2" aria-label="View photo 3 of 4: Haldi Urli">
+            <img src="assets/moment-haldi.jpg" alt="Brass urli bowl filled with golden marigolds and turmeric" width="1152" height="864">
+            <span>Marigold Morning</span>
+          </button>
+          <button type="button" class="polaroid tilt-4" data-idx="3" aria-label="View photo 4 of 4: Dawn Over the Hills">
+            <img src="assets/moment-hills.jpg" alt="Soft pastel sunrise above misty hills" width="1152" height="864">
+            <span>Dawn Promise</span>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots" role="group" aria-label="Choose moment">
+          <button type="button" data-slide="0" aria-pressed="true" aria-label="Moment 1"></button>
+          <button type="button" data-slide="1" aria-pressed="false" aria-label="Moment 2"></button>
+          <button type="button" data-slide="2" aria-pressed="false" aria-label="Moment 3"></button>
+          <button type="button" data-slide="3" aria-pressed="false" aria-label="Moment 4"></button>
+        </div>
+      </section>
+
+      <!-- 7. CLOSING & FOOTER WITH PALACE GARDEN (NO RSVP) -->
+      <footer class="panel closing reveal">
+        <p class="closing-quote">Two families, one celebration by the water. Come, bless the beginning of forever.</p>
+        <p class="closing-names">
+          <span>Ananya</span>
+          <em class="hero-amp">&amp;</em>
+          <span>Arjun</span>
+        </p>
+        <p class="closing-tag">#AnanyaKoArjunMila</p>
+        <div class="pearl-rule" aria-hidden="true"><span></span><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><i class="dot"></i><b class="pearl"></b><span></span></div>
+        <div class="footer-links">
+          <button type="button" class="text-btn" id="replay-night">Dim the diyas again</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" class="text-btn" id="open-share">Personalize link</button>
+        </div>
+        <p class="credit">KANKOTRI EDITION · 2027</p>
+
+        <div class="footer-garden" aria-hidden="true">
+          <div class="footer-sky-fade"></div>
+          <img src="assets/palace-scene.svg" alt="" width="480" height="854">
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- DARK LIGHTBOX -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-caption">
+    <button type="button" class="lb-close" data-close aria-label="Close gallery"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <figure class="lb-fig">
+      <img id="lb-img" src="assets/moment-palace.jpg" alt="">
+      <figcaption id="lb-caption">1 / 4 · By the Lake</figcaption>
+    </figure>
+    <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </dialog>
+
+  <!-- PERSONALIZE LINK DIALOG -->
+  <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+    <div class="share-inner">
+      <button type="button" class="dlg-close" data-close aria-label="Close link generator"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <p class="eyebrow emerald">HOST UTILITY</p>
+      <h2 id="share-title">Personalize link</h2>
+      <p class="share-note">Add a guest name to create a personalized link like <code>#to-Priya-Sharma</code>.</p>
+      <label for="guest-input">Guest or family name</label>
+      <input id="guest-input" type="text" maxlength="48" placeholder="Priya Sharma">
+      <div class="share-box">
+        <code id="share-url">#to-Priya-Sharma</code>
+        <button type="button" class="pill-maroon" id="copy-share-btn"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Copy</button>
+      </div>
+      <p class="share-status" id="share-status" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>

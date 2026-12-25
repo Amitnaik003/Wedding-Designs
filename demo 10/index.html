@@ -12,7 +12,7 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="opening" id="opening" role="dialog" aria-label="Open wedding invitation">
+  <div class="opening" id="opening" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
     <div class="opening-pattern" aria-hidden="true"></div>
     <article class="envelope">
       <div class="opening-seal">M <span>&amp;</span> R</div>
@@ -23,7 +23,7 @@
     </article>
   </div>
 
-  <header class="topbar">
+  <header class="topbar" inert>
     <a class="brand" href="#top" aria-label="Mira and Rohan, back to top">M <span>&amp;</span> R</a>
     <nav aria-label="Main navigation">
       <a href="#story">Our story</a>
@@ -35,12 +35,12 @@
     </button>
   </header>
 
-  <main id="top">
+  <main id="top" inert>
     <section class="hero" aria-labelledby="couple-name">
       <div class="hero-photo" role="img" aria-label="A jasmine courtyard at the wedding venue"></div>
       <div class="hero-content">
         <p class="kicker">TOGETHER WITH OUR FAMILIES</p>
-        <h1 id="couple-name">Mira <span>&amp;</span> Rohan</h1>
+        <h1 id="couple-name" tabindex="-1">Mira <span>&amp;</span> Rohan</h1>
         <p class="date">14 FEBRUARY 2027 · CHENNAI</p>
       </div>
       <a class="hero-link" href="#story">Discover our celebration <b aria-hidden="true">↓</b></a>
@@ -95,7 +95,7 @@
     </section>
   </main>
 
-  <footer>
+  <footer inert>
     <p class="footer-kicker">WE CAN'T WAIT TO CELEBRATE WITH YOU</p>
     <h2>Mira <span>&amp;</span> Rohan</h2>
     <p class="footer-date">14 FEBRUARY 2027 · CHENNAI</p>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 12" width="60" height="12">
+  <defs>
+    <linearGradient id="strand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2d68a"/>
+      <stop offset=".45" stop-color="#c4943e"/>
+      <stop offset="1" stop-color="#7c5718"/>
+    </linearGradient>
+    <linearGradient id="twist" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe7a6"/>
+      <stop offset=".5" stop-color="#b88732"/>
+      <stop offset="1" stop-color="#6e4a12"/>
+    </linearGradient>
+  </defs>
+  <rect y="2" width="60" height="8" rx="4" fill="url(#strand)"/>
+  <g fill="url(#twist)" opacity=".86">
+    <path d="M-2 10 8 2h8L6 10Z"/>
+    <path d="M13 10 23 2h8L21 10Z"/>
+    <path d="M28 10 38 2h8L36 10Z"/>
+    <path d="M43 10 53 2h8L51 10Z"/>
+  </g>
+  <line x1="0" y1="3.4" x2="60" y2="3.4" stroke="#fff4cc" stroke-width=".6" stroke-opacity=".55"/>
+  <line x1="0" y1="8.8" x2="60" y2="8.8" stroke="#5b3d0e" stroke-width=".7" stroke-opacity=".48"/>
+</svg>

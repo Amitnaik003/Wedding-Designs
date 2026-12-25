@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 148" preserveAspectRatio="xMidYMin meet">
+  <defs>
+    <linearGradient id="toran-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4e101e"/><stop offset=".6" stop-color="#6e1a2c"/><stop offset="1" stop-color="#581423"/>
+    </linearGradient>
+    <linearGradient id="mirror" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#cddae2"/><stop offset=".8" stop-color="#eef4f7"/><stop offset="1" stop-color="#a7b7c2"/>
+    </linearGradient>
+    <linearGradient id="gold-trim" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#efd07a"/><stop offset=".5" stop-color="#b98f32"/><stop offset="1" stop-color="#8b661d"/>
+    </linearGradient>
+    <linearGradient id="spandrel-marble" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f3e7d0"/><stop offset="1" stop-color="#fbf4e6"/>
+    </linearGradient>
+    <linearGradient id="cap-l" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#dfd0b3"/><stop offset=".5" stop-color="#fbf4e6"/><stop offset="1" stop-color="#d5c19e"/>
+    </linearGradient>
+    <g id="toran-bell">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#c89e3c" stroke-width="1"/>
+      <path d="M-2.6 8c0-2.6 1.2-3.8 2.6-3.8S2.6 5.4 2.6 8l1 1.6h-7.2Z" fill="url(#gold-trim)"/>
+      <circle cx="0" cy="10.4" r="1.2" fill="#efd07a"/>
+    </g>
+    <g id="spandrel-rose">
+      <circle cx="0" cy="0" r="4.6" fill="#6e1a2c"/>
+      <circle cx="0" cy="-2.2" r="2.2" fill="#8f2940"/><circle cx="2" cy="1.2" r="2.2" fill="#8f2940"/><circle cx="-2" cy="1.2" r="2.2" fill="#8f2940"/>
+      <circle cx="0" cy="0" r="1.6" fill="#efd07a"/>
+    </g>
+  </defs>
+
+  <!-- CUSPED OGEE ARCH SPANDRELS (TRANSPARENT CENTER) -->
+  <path d="M0 36H480V146C469 124 456 116 442 115C430 114 422 106 410 102C398 98 386 106 373 96C357 83 341 90 325 79C307 67 286 75 266 63C254 56 244 50 240 42C236 50 226 56 214 63C194 75 173 67 155 79C139 90 123 83 107 96C94 106 82 98 70 102C58 106 50 114 38 115C24 116 11 124 0 146Z" fill="url(#spandrel-marble)" stroke="#a8812f" stroke-width="1.6"/>
+  <!-- Double gold inner molding tracing cusps -->
+  <path d="M38 120C51 119 59 111 71 107C83 103 95 111 108 100C124 88 140 94 157 83C175 72 197 79 217 67C228 60 237 55 240 48C243 55 252 60 263 67C283 79 305 72 323 83C340 94 356 88 372 100C385 111 397 103 409 107C421 111 429 119 442 120" fill="none" stroke="#b98f32" stroke-width="1.05" stroke-opacity=".8"/>
+
+  <!-- Pietra-dura corner floral vines -->
+  <g fill="none" stroke="#1f5e46" stroke-width="1.35" stroke-linecap="round">
+    <path d="M22 96c18-17 34-28 64-34M46 80c12-13 24-18 39-20M28 84c4-8 10-14 16-17"/>
+    <path d="M458 96c-18-17-34-28-64-34M434 80c-12-13-24-18-39-20M452 84c-4-8-10-14-16-17"/>
+  </g>
+  <!-- Tiny emerald leaves -->
+  <g fill="#1f5e46" opacity=".88">
+    <ellipse cx="42" cy="70" rx="2.5" ry="5.5" transform="rotate(-38 42 70)"/>
+    <ellipse cx="64" cy="60" rx="2.2" ry="5" transform="rotate(-64 64 60)"/>
+    <ellipse cx="438" cy="70" rx="2.5" ry="5.5" transform="rotate(38 438 70)"/>
+    <ellipse cx="416" cy="60" rx="2.2" ry="5" transform="rotate(64 416 60)"/>
+  </g>
+  <use href="#spandrel-rose" transform="translate(52,77)"/>
+  <use href="#spandrel-rose" transform="translate(80,62) scale(.76)"/>
+  <use href="#spandrel-rose" transform="translate(30,90) scale(.68)"/>
+  <use href="#spandrel-rose" transform="translate(428,77)"/>
+  <use href="#spandrel-rose" transform="translate(400,62) scale(.76)"/>
+  <use href="#spandrel-rose" transform="translate(450,90) scale(.68)"/>
+
+  <!-- Pillar Top Capitals & Base Connectors -->
+  <path d="M0 112h44v10l-6 7v19H0Z" fill="url(#cap-l)" stroke="#a8812f" stroke-width="1.2"/>
+  <line x1="0" y1="122" x2="44" y2="122" stroke="#a8812f" stroke-width=".9"/>
+  <line x1="36" y1="129" x2="36" y2="148" stroke="#a8812f" stroke-width="1.4"/>
+  <path d="M436 112h44v36h-38v-19l-6-7Z" fill="url(#cap-l)" stroke="#a8812f" stroke-width="1.2"/>
+  <line x1="436" y1="122" x2="480" y2="122" stroke="#a8812f" stroke-width=".9"/>
+  <line x1="444" y1="129" x2="444" y2="148" stroke="#a8812f" stroke-width="1.4"/>
+
+  <!-- MIRROR-WORK EMERALD, RUBY & GOLD TORAN VALANCE -->
+  <rect x="0" y="0" width="480" height="34" fill="url(#toran-bg)"/>
+  <line x1="0" y1="3.5" x2="480" y2="3.5" stroke="#d5ab4e" stroke-width=".8" stroke-dasharray="3 4"/>
+  <line x1="0" y1="33.5" x2="480" y2="33.5" stroke="url(#gold-trim)" stroke-width="2"/>
+  <!-- 8 Scalloped toran bays with circular mirrors & brass bells -->
+  <g>
+    <g transform="translate(0,0)"><path d="M0 34c18 19 42 19 60 0" fill="#1b5941" stroke="#d5ab4e" stroke-width="1.2"/><circle cx="30" cy="17" r="8.2" fill="url(#mirror)" stroke="#d5ab4e" stroke-width="1.5"/><use href="#toran-bell" transform="translate(30,48)"/></g>
+    <g transform="translate(60,0)"><path d="M0 34c18 19 42 19 60 0" fill="#6e1a2c" stroke="#d5ab4e" stroke-width="1.2"/><circle cx="30" cy="17" r="8.2" fill="url(#mirror)" stroke="#d5ab4e" stroke-width="1.5"/><use href="#toran-bell" transform="translate(30,48)"/></g>
+    <g transform="translate(120,0)"><path d="M0 34c18 19 42 19 60 0" fill="#1b5941" stroke="#d5ab4e" stroke-width="1.2"/><circle cx="30" cy="17" r="8.2" fill="url(#mirror)" stroke="#d5ab4e" stroke-width="1.5"/><use href="#toran-bell" transform="translate(30,48)"/></g>
+    <g transform="translate(180,0)"><path d="M0 34c18 19 42 19 60 0" fill="#6e1a2c" stroke="#d5ab4e" stroke-width="1.2"/><circle cx="30" cy="17" r="8.2" fill="url(#mirror)" stroke="#d5ab4e" stroke-width="1.5"/><use href="#toran-bell" transform="translate(30,48)"/></g>
+    <g transform="translate(240,0)"><path d="M0 34c18 19 42 19 60 0" fill="#1b5941" stroke="#d5ab4e" stroke-width="1.2"/><circle cx="30" cy="17" r="8.2" fill="url(#mirror)" stroke="#d5ab4e" stroke-width="1.5"/><use href="#toran-bell" transform="translate(30,48)"/></g>
+    <g transform="translate(300,0)"><path d="M0 34c18 19 42 19 60 0" fill="#6e1a2c" stroke="#d5ab4e" stroke-width="1.2"/><circle cx="30" cy="17" r="8.2" fill="url(#mirror)" stroke="#d5ab4e" stroke-width="1.5"/><use href="#toran-bell" transform="translate(30,48)"/></g>
+    <g transform="translate(360,0)"><path d="M0 34c18 19 42 19 60 0" fill="#1b5941" stroke="#d5ab4e" stroke-width="1.2"/><circle cx="30" cy="17" r="8.2" fill="url(#mirror)" stroke="#d5ab4e" stroke-width="1.5"/><use href="#toran-bell" transform="translate(30,48)"/></g>
+    <g transform="translate(420,0)"><path d="M0 34c18 19 42 19 60 0" fill="#6e1a2c" stroke="#d5ab4e" stroke-width="1.2"/><circle cx="30" cy="17" r="8.2" fill="url(#mirror)" stroke="#d5ab4e" stroke-width="1.5"/><use href="#toran-bell" transform="translate(30,48)"/></g>
+  </g>
+  <!-- Tiny diamond sequins between mirrors -->
+  <g fill="#efd07a">
+    <polygon points="60,14 63,17 60,20 57,17"/>
+    <polygon points="120,14 123,17 120,20 117,17"/>
+    <polygon points="180,14 183,17 180,20 177,17"/>
+    <polygon points="240,14 243,17 240,20 237,17"/>
+    <polygon points="300,14 303,17 300,20 297,17"/>
+    <polygon points="360,14 363,17 360,20 357,17"/>
+    <polygon points="420,14 423,17 420,20 417,17"/>
+  </g>
+</svg>

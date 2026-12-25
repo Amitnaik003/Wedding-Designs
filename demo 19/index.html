@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="description" content="Capela — Ananya &amp; Arjun’s Golden-Hour Hillside Courtyard &amp; Wax-Seal Wedding Invitation · 12–14 February 2027 · Mallige Gardens, Bengaluru.">
+  <title>Ananya &amp; Arjun — Capela · Wedding Invitation</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="gate-locked">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5.5-7 11-7 11s-7-5.5-7-11a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-sprig" viewBox="0 0 28 18"><path d="M4 14C10 10 16 7 24 4" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><ellipse cx="10" cy="8" rx="2.4" ry="4.5" transform="rotate(-38 10 8)" fill="currentColor" opacity=".8"/><ellipse cx="17" cy="11" rx="2.4" ry="4.5" transform="rotate(28 17 11)" fill="currentColor" opacity=".8"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#families">Skip to invitation</a>
+
+  <div class="capela-shell" id="capela-shell">
+    <!-- FIXED SOFT SANCTUARY BACKDROP (VISIBLE INSIDE INVITATION) -->
+    <div class="sanctuary-bg" aria-hidden="true">
+      <img src="assets/capela-sanctuary.jpg" alt="" width="864" height="1152">
+    </div>
+
+    <!-- FLOATING BOTTOM-RIGHT AUDIO TOGGLE -->
+    <button type="button" class="audio-fab" id="audio-btn" aria-pressed="false" aria-label="Play music">
+      <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+
+    <!-- PETAL BURST LAYER -->
+    <div class="petal-layer" id="petal-layer" aria-hidden="true"></div>
+
+    <!-- 1. TWIN BOTANICAL GATE FLAPS WITH BRAIDED GOLD CORDS & WAX SEAL -->
+    <section class="gate-overlay" id="gate-overlay" aria-label="Open sealed invitation">
+      <div class="gate-peek" aria-hidden="true">
+        <img src="assets/capela-hero.jpg" alt="" width="756" height="1344">
+      </div>
+
+      <div class="gate-flap flap-left" aria-hidden="true">
+        <img src="assets/gate-peonies.jpg" alt="" width="756" height="1344">
+      </div>
+      <div class="gate-flap flap-right" aria-hidden="true">
+        <img src="assets/gate-peonies.jpg" alt="" width="756" height="1344">
+      </div>
+
+      <div class="gate-cords" aria-hidden="true">
+        <span class="cord-band"></span>
+        <span class="cord-band"></span>
+        <span class="cord-band"></span>
+      </div>
+
+      <div class="gate-seal-wrap">
+        <button type="button" class="seal-btn" id="open-seal" aria-label="Tap the wax seal to open invitation">
+          <img src="assets/wax-seal.svg" alt="" width="120" height="120">
+        </button>
+        <p class="gate-hint" id="gate-hint">Tap the seal to open</p>
+      </div>
+    </section>
+
+    <!-- 2. GOLDEN-HOUR HILLSIDE CHAPEL HERO -->
+    <section class="hero-stage" id="top" aria-label="Wedding opening scene">
+      <img class="hero-art" src="assets/capela-hero.jpg" alt="Ananya and Arjun walking hand in hand up a rose-bordered limestone path toward a sunlit stone chapel pavilion" width="756" height="1344">
+      <div class="hero-sky-veil" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">THE WEDDING OF</p>
+        <h1>Ananya <em>&amp;</em> Arjun</h1>
+        <p class="hero-date">SUNDAY</p>
+        <p class="hero-date-big">14 FEBRUARY 2027</p>
+        <p class="hero-venue">Mallige Gardens · Bengaluru</p>
+      </div>
+
+      <a class="hero-scroll" id="scroll-cue" href="#doorway">
+        Scroll to enter <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+      </a>
+    </section>
+
+    <!-- 3. SCROLL-DRIVEN 3D ARCHED DOORS PORTAL -->
+    <section class="door-portal" id="doorway" aria-label="Entrance to the stone pavilion">
+      <div class="door-sticky">
+        <div class="door-scene" id="door-scene">
+          <img class="door-arch-art" src="assets/capela-arch.jpg" alt="Cream limestone archway draped in blush peonies and olive branches with warm light glowing within" width="756" height="1344">
+          <div class="arch-opening" aria-hidden="true">
+            <div class="sanctuary-glow"></div>
+            <div class="door-leaf door-l">
+              <span class="door-panel"></span>
+              <span class="door-panel low"></span>
+              <span class="door-ring"></span>
+            </div>
+            <div class="door-leaf door-r">
+              <span class="door-panel"></span>
+              <span class="door-panel low"></span>
+              <span class="door-ring"></span>
+            </div>
+            <img class="door-swag" src="assets/rose-swag.svg" alt="" width="180" height="68">
+          </div>
+          <p class="door-caption" id="door-caption">STEP INSIDE</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SANCTUARY BODY -->
+    <main id="invitation" class="capela-body">
+      <!-- 4. QUOTE & DOUBLE-BORDERED FAMILY CARD -->
+      <section class="panel reveal" id="families" aria-labelledby="families-heading">
+        <p class="guest-ribbon" id="guest-ribbon" hidden></p>
+        <svg class="sprig-mark" aria-hidden="true"><use href="#i-sprig"/></svg>
+        <blockquote class="vow-quote">“Two souls with but a single thought, two hearts that beat as one.”</blockquote>
+        <p class="quote-attr">TIMELESS VOW · 2027</p>
+
+        <div class="stationery-card has-seal">
+          <img class="card-seal" src="assets/wax-seal.svg" alt="Embossed copper wax seal" width="66" height="66">
+          <p class="eyebrow copper" id="families-heading">WITH THE BLESSINGS OF</p>
+          <p class="family-line">The Rao &amp; Sharma families</p>
+          <p class="invite-lead">request the pleasure of your company at the wedding celebration of their children</p>
+
+          <div class="thin-rule" aria-hidden="true"></div>
+
+          <div class="lineage">
+            <p class="couple-name">Ananya Rao</p>
+            <p class="parent-line">daughter of Smt. Lakshmi &amp; Sri Ramesh Rao</p>
+            <p class="copper-amp" aria-hidden="true">&amp;</p>
+            <p class="couple-name">Arjun Sharma</p>
+            <p class="parent-line">son of Smt. Meera &amp; Sri Suresh Sharma</p>
+          </div>
+        </div>
+
+        <div class="sprig-divider" aria-hidden="true"><span></span><svg class="sprig-sm"><use href="#i-sprig"/></svg><span></span></div>
+      </section>
+
+      <!-- 5. PULL-THE-CORD INTERACTIVE DATE REVEAL -->
+      <section class="panel reveal" id="big-day" aria-labelledby="date-heading">
+        <p class="eyebrow copper">A LITTLE SURPRISE</p>
+        <h2 id="date-heading">The day we say I do</h2>
+
+        <div class="reveal-stage" id="reveal-stage">
+          <!-- Revealed Date Stationery Card (underneath twin doors) -->
+          <div class="date-card-inner" id="date-revealed" aria-live="polite">
+            <img class="dc-corner tl" src="assets/botanical-corner.svg" alt="" width="64" height="64">
+            <img class="dc-corner tr" src="assets/botanical-corner.svg" alt="" width="64" height="64">
+            <img class="dc-corner bl" src="assets/botanical-corner.svg" alt="" width="64" height="64">
+            <img class="dc-corner br" src="assets/botanical-corner.svg" alt="" width="64" height="64">
+            <p class="dc-day">SUNDAY</p>
+            <p class="dc-num">14</p>
+            <p class="dc-month">FEBRUARY 2027</p>
+            <div class="thin-rule" aria-hidden="true"></div>
+            <p class="dc-time">10:12 am onwards</p>
+            <p class="dc-place">Mallige Gardens, Bengaluru</p>
+          </div>
+
+          <!-- Closed Twin Card Doors with Braided Gold Cords & Tassel -->
+          <div class="cord-doors" id="cord-doors">
+            <div class="cd-leaf cd-l">
+              <img class="cd-c tl" src="assets/botanical-corner.svg" alt="" width="56" height="56">
+              <img class="cd-c bl" src="assets/botanical-corner.svg" alt="" width="56" height="56">
+            </div>
+            <div class="cd-leaf cd-r">
+              <img class="cd-c tr" src="assets/botanical-corner.svg" alt="" width="56" height="56">
+              <img class="cd-c br" src="assets/botanical-corner.svg" alt="" width="56" height="56">
+            </div>
+
+            <div class="cd-cords" aria-hidden="true">
+              <span class="cord-band"></span>
+              <span class="cord-band"></span>
+              <span class="cord-band"></span>
+            </div>
+
+            <button type="button" class="cord-seal-btn" id="pull-cord" aria-label="Pull the gold cord or click the wax seal to reveal the wedding date">
+              <img class="cd-seal-img" src="assets/wax-seal.svg" alt="" width="86" height="86">
+              <img class="cd-tassel-img" id="cord-tassel" src="assets/gold-tassel.svg" alt="" width="34" height="82">
+            </button>
+          </div>
+        </div>
+
+        <p class="eyebrow muted reveal-hint" id="reveal-hint">PULL THE CORD TO OPEN</p>
+        <button type="button" class="reveal-fallback" id="reveal-fallback">Tap here to reveal instead</button>
+      </section>
+
+      <!-- 6. BRAIDED-CORD HANGING-TAG COUNTDOWN -->
+      <section class="panel reveal" id="countdown" aria-labelledby="count-heading">
+        <p class="eyebrow copper">COUNTING THE DAYS</p>
+        <h2 id="count-heading">Until we say I do</h2>
+
+        <div class="hang-countdown" role="timer" aria-label="Countdown to the wedding ceremony">
+          <span class="clothesline" aria-hidden="true"></span>
+          <div class="hang-tags">
+            <div class="tag-wrap tw-1"><span class="tag-thread" aria-hidden="true"></span><div class="hang-tag"><span class="eyelet" aria-hidden="true"></span><strong id="c-days">00</strong><small>DAYS</small></div></div>
+            <div class="tag-wrap tw-2"><span class="tag-thread" aria-hidden="true"></span><div class="hang-tag"><span class="eyelet" aria-hidden="true"></span><strong id="c-hours">00</strong><small>HOURS</small></div></div>
+            <div class="tag-wrap tw-3"><span class="tag-thread" aria-hidden="true"></span><div class="hang-tag"><span class="eyelet" aria-hidden="true"></span><strong id="c-mins">00</strong><small>MINUTES</small></div></div>
+            <div class="tag-wrap tw-4"><span class="tag-thread" aria-hidden="true"></span><div class="hang-tag"><span class="eyelet" aria-hidden="true"></span><strong id="c-secs">00</strong><small>SECONDS</small></div></div>
+          </div>
+        </div>
+
+        <p class="count-meta">SUNDAY, 14 FEBRUARY 2027<br>· MALLIGE GARDENS CONVENTION HALL ·<br>PALACE ROAD, BENGALURU</p>
+      </section>
+
+      <!-- 7. THREE OVAL-VIGNETTE CELEBRATION CARDS -->
+      <section class="panel reveal" id="celebrations" aria-labelledby="events-heading">
+        <p class="eyebrow copper">JOIN US FOR</p>
+        <h2 id="events-heading">The celebrations</h2>
+
+        <div class="event-stack">
+          <article class="event-card reveal">
+            <img class="event-vignette" src="assets/event-welcome.jpg" alt="Watercolor bridal bouquet of blush peonies, ivory garden roses, and olive sprigs" width="864" height="1152">
+            <p class="ev-day">DAY 1 · FRIDAY, 12 FEBRUARY</p>
+            <h3>Welcome &amp; Mehndi</h3>
+            <p class="ev-time">5:00 pm onwards</p>
+            <div class="thin-rule sm" aria-hidden="true"></div>
+            <p class="ev-venue">The Olive Courtyard</p>
+            <p class="ev-addr">Mallige Gardens, Palace Road, Bengaluru</p>
+            <p class="ev-dress">Dress: Ivory &amp; Sage</p>
+            <div class="ev-actions">
+              <a class="pill-copper" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> DIRECTIONS</a>
+              <a class="pill-outline" data-gcal="welcome" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Welcome+%26+Mehndi+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270212T113000Z/20270212T153000Z&amp;location=The+Olive+Courtyard%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Dress%3A+Ivory+%26+Sage" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> SAVE DATE</a>
+            </div>
+          </article>
+
+          <article class="event-card reveal">
+            <img class="event-vignette" src="assets/event-ceremony.jpg" alt="Watercolor stone chapel pavilion doorway framed in blush peonies and white roses" width="864" height="1152">
+            <p class="ev-day">DAY 2 · SUNDAY, 14 FEBRUARY</p>
+            <h3>The Ceremony</h3>
+            <p class="ev-time">10:12 am</p>
+            <div class="thin-rule sm" aria-hidden="true"></div>
+            <p class="ev-venue">The Stone Pavilion</p>
+            <p class="ev-addr">Mallige Gardens, Palace Road, Bengaluru</p>
+            <p class="ev-dress">Dress: Soft Pastels or Traditional Silk</p>
+            <div class="ev-actions">
+              <a class="pill-copper" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> DIRECTIONS</a>
+              <a class="pill-outline" data-gcal="ceremony" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+Ceremony+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270214T044200Z/20270214T074200Z&amp;location=The+Stone+Pavilion%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Morning+vows+and+blessings." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> SAVE DATE</a>
+            </div>
+          </article>
+
+          <article class="event-card reveal">
+            <img class="event-vignette" src="assets/event-reception.jpg" alt="Watercolor candlelit outdoor reception table beneath olive trees at twilight" width="864" height="1152">
+            <p class="ev-day">DAY 2 · SUNDAY, 14 FEBRUARY</p>
+            <h3>Candlelit Reception</h3>
+            <p class="ev-time">7:30 pm onwards</p>
+            <div class="thin-rule sm" aria-hidden="true"></div>
+            <p class="ev-venue">The Garden Terrace</p>
+            <p class="ev-addr">Mallige Gardens, Palace Road, Bengaluru</p>
+            <p class="ev-dress">Dress: Evening Formal</p>
+            <div class="ev-actions">
+              <a class="pill-copper" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> DIRECTIONS</a>
+              <a class="pill-outline" data-gcal="reception" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Candlelit+Reception+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270214T140000Z/20270214T173000Z&amp;location=The+Garden+Terrace%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Dress%3A+Evening+Formal+%C2%B7+Dinner+under+olive+trees." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> SAVE DATE</a>
+            </div>
+          </article>
+        </div>
+
+        <button type="button" class="ics-link" id="save-all-ics">
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download all events (.ics)
+        </button>
+      </section>
+
+      <!-- 8. OUR MOMENTS — TILTED 3:4 POLAROID CAROUSEL -->
+      <section class="panel reveal" id="moments" aria-labelledby="moments-heading">
+        <p class="eyebrow copper">OUR MOMENTS</p>
+        <h2 id="moments-heading">Before the big day</h2>
+
+        <div class="polaroid-track" id="polaroid-track" role="region" aria-label="Story moments carousel">
+          <button type="button" class="polaroid tilt-1" data-idx="0" aria-label="View photo 1 of 4: Golden Lakeside">
+            <img src="assets/moment-1.jpg" alt="Couple walking softly by the lake at golden sunset" width="864" height="1152">
+            <span>Golden Lakeside</span>
+          </button>
+          <button type="button" class="polaroid tilt-2" data-idx="1" aria-label="View photo 2 of 4: Quiet Courtyard">
+            <img src="assets/moment-2.jpg" alt="Couple standing beside a sunlit heritage archway" width="864" height="1152">
+            <span>Quiet Courtyard</span>
+          </button>
+          <button type="button" class="polaroid tilt-3" data-idx="2" aria-label="View photo 3 of 4: Morning Light">
+            <img src="assets/moment-3.jpg" alt="Couple sharing a gentle moment along a columned corridor" width="864" height="1152">
+            <span>Morning Light</span>
+          </button>
+          <button type="button" class="polaroid tilt-4" data-idx="3" aria-label="View photo 4 of 4: Evening Terrace">
+            <img src="assets/moment-4.jpg" alt="Couple looking across a sunlit stone terrace at dusk" width="864" height="1152">
+            <span>Evening Terrace</span>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots" role="group" aria-label="Choose moment">
+          <button type="button" data-slide="0" aria-pressed="true" aria-label="Moment 1"></button>
+          <button type="button" data-slide="1" aria-pressed="false" aria-label="Moment 2"></button>
+          <button type="button" data-slide="2" aria-pressed="false" aria-label="Moment 3"></button>
+          <button type="button" data-slide="3" aria-pressed="false" aria-label="Moment 4"></button>
+        </div>
+      </section>
+
+      <!-- 9. CLOSING BLESSING & FULL-BLEED SUNSET DOORWAY FOOTER (NO RSVP) -->
+      <footer class="closing-wrap reveal">
+        <div class="closing-pre">
+          <svg class="sprig-mark" aria-hidden="true"><use href="#i-sprig"/></svg>
+          <p class="closing-quote">Your presence and warm wishes will make our day complete.</p>
+          <p class="closing-fam">The Rao &amp; Sharma families</p>
+          <div class="footer-links">
+            <button type="button" class="text-btn" id="replay-seal">Close the seal again</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" class="text-btn" id="open-share">Personalize link</button>
+          </div>
+        </div>
+
+        <div class="closing-scene">
+          <img src="assets/capela-closing.jpg" alt="Ananya and Arjun holding hands stepping into a candlelit stone chapel archway at golden sunset" width="756" height="1344">
+          <div class="closing-overlay">
+            <p class="cl-names">Ananya <em>&amp;</em> Arjun</p>
+            <p class="cl-date">14 · FEBRUARY · 2027</p>
+            <p class="cl-tag">#AnanyaAndArjun</p>
+          </div>
+          <p class="cl-credit">CAPELA EDITION · 2027</p>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- DARK CHARCOAL LIGHTBOX -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-caption">
+    <button type="button" class="lb-close" data-close aria-label="Close gallery"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <figure class="lb-fig">
+      <img id="lb-img" src="assets/moment-1.jpg" alt="">
+      <figcaption id="lb-caption">1 / 4 · Golden Lakeside · tap outside to close</figcaption>
+    </figure>
+    <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </dialog>
+
+  <!-- PERSONALIZE LINK DIALOG -->
+  <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+    <div class="share-inner">
+      <button type="button" class="dlg-close" data-close aria-label="Close link generator"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <p class="eyebrow copper">HOST UTILITY</p>
+      <h2 id="share-title">Personalize link</h2>
+      <p class="share-note">Add a guest name to create a personalized link like <code>#to-Priya-Sharma</code>.</p>
+      <label for="guest-input">Guest or family name</label>
+      <input id="guest-input" type="text" maxlength="48" placeholder="Priya Sharma">
+      <div class="share-box">
+        <code id="share-url">#to-Priya-Sharma</code>
+        <button type="button" class="pill-copper" id="copy-share-btn"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Copy</button>
+      </div>
+      <p class="share-status" id="share-status" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>

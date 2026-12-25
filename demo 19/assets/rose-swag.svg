@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 68">
+  <!-- Draped olive-leaf & blush peony swag tied with dusty-blush silk ribbon -->
+  <path d="M12 18c44 28 112 28 156 0" fill="none" stroke="#6f805d" stroke-width="2.4" stroke-linecap="round"/>
+  <g fill="#8c9d78">
+    <ellipse cx="28" cy="24" rx="4" ry="9" transform="rotate(-48 28 24)"/>
+    <ellipse cx="48" cy="34" rx="4" ry="9" transform="rotate(-24 48 34)"/>
+    <ellipse cx="70" cy="40" rx="3.8" ry="8.5" transform="rotate(-10 70 40)"/>
+    <ellipse cx="110" cy="40" rx="3.8" ry="8.5" transform="rotate(10 110 40)"/>
+    <ellipse cx="132" cy="34" rx="4" ry="9" transform="rotate(24 132 34)"/>
+    <ellipse cx="152" cy="24" rx="4" ry="9" transform="rotate(48 152 24)"/>
+  </g>
+  <!-- Center blush ribbon tails & bow -->
+  <path d="M88 30c-6 14-12 24-16 32l6 2 10-22ZM92 30c6 14 12 24 16 32l-6 2-10-22Z" fill="#e6bfb2" stroke="#c89789" stroke-width=".7"/>
+  <path d="M90 28c-12-8-22-4-20 4 2 6 12 4 20-4ZM90 28c12-8 22-4 20 4-2 6-12 4-20-4Z" fill="#efd0c4" stroke="#c89789" stroke-width=".8"/>
+  <!-- Blush peonies & ivory garden roses along swag -->
+  <circle cx="52" cy="28" r="7.5" fill="#f5cfc0"/><circle cx="52" cy="28" r="3" fill="#d9a14e"/>
+  <circle cx="128" cy="28" r="7.5" fill="#f5cfc0"/><circle cx="128" cy="28" r="3" fill="#d9a14e"/>
+  <circle cx="72" cy="33" r="6.5" fill="#fbf5ea" stroke="#dacaba" stroke-width=".7"/>
+  <circle cx="108" cy="33" r="6.5" fill="#fbf5ea" stroke="#dacaba" stroke-width=".7"/>
+  <circle cx="90" cy="26" r="8.5" fill="#f7d7ca"/><circle cx="90" cy="26" r="3.4" fill="#d9a14e"/>
+  <circle cx="32" cy="22" r="5" fill="#fbf5ea" stroke="#dacaba" stroke-width=".6"/>
+  <circle cx="148" cy="22" r="5" fill="#fbf5ea" stroke="#dacaba" stroke-width=".6"/>
+</svg>

@@ -4,22 +4,23 @@
   const EVENT_START = new Date("2027-02-14T10:12:00+05:30");
 
   const EVENTS = {
-    haldi: { title: "Haldi — Ananya & Arjun", start: "20270212T043000Z", end: "20270212T073000Z", location: "Bride's Residence Courtyard, Bengaluru", details: "Turmeric blessings, marigold garlands, and morning filter coffee." },
-    mehndi: { title: "Mehndi — Ananya & Arjun", start: "20270212T103000Z", end: "20270212T133000Z", location: "Jasmine Terrace, Mallige Gardens, Palace Road, Bengaluru 560052", details: "Henna artists, chai bar, and folk melodies." },
-    sangeet: { title: "Sangeet — Ananya & Arjun", start: "20270213T130000Z", end: "20270213T173000Z", location: "Mallige Lawns, Palace Road, Bengaluru 560052", details: "Royal performances, live percussion, and dinner." },
-    wedding: { title: "Wedding Ceremony — Ananya & Arjun", start: "20270214T044200Z", end: "20270214T074200Z", location: "Mallige Gardens Convention Hall, Palace Road, Bengaluru 560052", details: "Barat procession, varmala, sacred pheras, and feast." },
-    reception: { title: "Reception — Ananya & Arjun", start: "20270214T133000Z", end: "20270214T170000Z", location: "Grand Ballroom, Mallige Gardens, Palace Road, Bengaluru 560052", details: "Toasts, classical fusion, and dinner." }
+    mehendi: { title: "Mehendi — Ananya & Arjun", start: "20270212T103000Z", end: "20270212T133000Z", location: "Jasmine Terrace, Mallige Gardens, Palace Road, Bengaluru 560052", details: "Greens & pinks · Mehendi celebration." },
+    haldi: { title: "Haldi — Ananya & Arjun", start: "20270213T043000Z", end: "20270213T073000Z", location: "Rao Residence Courtyard, Basavanagudi, Bengaluru 560004", details: "Shades of yellow · Morning turmeric blessings." },
+    sangeet: { title: "Sangeet — Ananya & Arjun", start: "20270213T133000Z", end: "20270213T173000Z", location: "Mallige Lawns, Palace Road, Bengaluru 560052", details: "Music, dances, and dinner to follow." },
+    wedding: { title: "Wedding — Ananya & Arjun", start: "20270214T044200Z", end: "20270214T084200Z", location: "Main Mantap, Mallige Gardens, Palace Road, Bengaluru 560052", details: "Traditional silk · Sacred temple ceremony." }
   };
 
-  const PLATES = [
-    { src: "assets/plate-hawa-rain.svg", meta: "Plate I · 2021", title: "Monsoon at the Pol", desc: "A shared auto and one crimson umbrella during a sudden shower turned strangers into lifelong companions.", alt: "Painted rose archway and umbrella under monsoon rain" },
-    { src: "assets/plate-jharokha-tea.svg", meta: "Plate II · 2023", title: "Jharokha Mornings", desc: "Slow Sunday mornings over frothy filter coffee, planning a home warm with laughter, art, and music.", alt: "Carved scalloped jharokha window framing twin brass tumblers" },
-    { src: "assets/plate-fort-dawn.svg", meta: "Plate III · 2026", title: "Sunrise at the Ridge", desc: "Beneath golden dawn skies and misty ridge domes came a quiet proposal and the easiest yes of our lives.", alt: "Painted sandstone hills crowned with a fort chhatri at sunrise" }
+  const MOMENTS = [
+    { src: "assets/moment-rain.jpg", title: "Monsoon Evening · 2021", alt: "Shared umbrella in monsoon rain on Outer Ring Road" },
+    { src: "assets/moment-coffee.jpg", title: "Basavanagudi · 2023", alt: "Morning filter coffee in Basavanagudi" },
+    { src: "assets/moment-hills.jpg", title: "Nandi Hills · 2026", alt: "Sunrise above Nandi Hills" },
+    { src: "assets/haldi-urli.jpg", title: "The Courtyard · 2027", alt: "Brass urli bowl filled with marigolds and turmeric" }
   ];
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 
+  // Hash personalization (#to-Priya-Sharma)
   function parseGuest() {
     const m = (window.location.hash || "").match(/^#to-(.+)$/i);
     if (!m) return "";
@@ -28,201 +29,206 @@
   function applyGuest() {
     const g = parseGuest();
     const rib = $("#guest-ribbon");
-    const sub = $("#hero-sub");
-    const pg = $("#pass-guest");
-    if (g) {
-      if (rib) { rib.textContent = `Dear ${g}, welcome to Rang Mahal`; rib.hidden = false; }
-      if (sub) sub.textContent = `Dear ${g}, step through the carved gates of Rang Mahal for a royal procession, five festive functions, and blessings in Bengaluru.`;
-      if (pg) pg.textContent = `Warmly inviting ${g} & family`;
-    } else if (rib) rib.hidden = true;
+    if (g && rib) { rib.textContent = `Dear ${g}, you are warmly invited`; rib.hidden = false; }
+    else if (rib) rib.hidden = true;
   }
   applyGuest();
   window.addEventListener("hashchange", applyGuest);
 
-  // Procession Canvas
-  const proc = typeof window.mountProcession === "function" ? window.mountProcession($("#procession-canvas")) : null;
-
-  // Palace Gate Curtain Reveal
-  const gates = $("#palace-gates");
-  if (gates) {
-    document.body.classList.add("gates-closed");
-    const openGates = () => {
-      gates.classList.add("is-open");
-      document.body.classList.remove("gates-closed");
-      proc?.shower();
-    };
-    $("#enter-gates")?.addEventListener("click", openGates);
-    $("#replay-gates")?.addEventListener("click", () => {
-      gates.classList.remove("is-open");
-      document.body.classList.add("gates-closed");
-    });
-  }
-
-  // Mobile Menu
-  const menuBtn = $(".menu-toggle");
-  const mainNav = $("#main-nav");
-  if (menuBtn && mainNav) {
-    document.body.classList.add("menu-ready");
-    const setOpen = (o) => {
-      mainNav.classList.toggle("is-open", o);
-      menuBtn.setAttribute("aria-expanded", String(o));
-      menuBtn.setAttribute("aria-label", o ? "Close menu" : "Open menu");
-      menuBtn.querySelector("use")?.setAttribute("href", o ? "#i-close" : "#i-menu");
-    };
-    menuBtn.addEventListener("click", () => setOpen(!mainNav.classList.contains("is-open")));
-    $$("a", mainNav).forEach((a) => a.addEventListener("click", () => setOpen(false)));
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") setOpen(false); });
-  }
-
-  // Festive Web Audio (soft Rajasthani pentatonic santoor/drone)
+  // Soft Temple Bell / Drone Web Audio
   let actx = null;
   let audioOn = false;
   let timer = 0;
-  function note(freq) {
+  function playBell(freq = 528, dur = 3.2) {
     if (!actx) return;
     const now = actx.currentTime;
-    const o = actx.createOscillator();
-    const g = actx.createGain();
-    o.type = "triangle";
-    o.frequency.setValueAtTime(freq, now);
-    g.gain.setValueAtTime(0.0001, now);
-    g.gain.exponentialRampToValueAtTime(0.036, now + 0.04);
-    g.gain.exponentialRampToValueAtTime(0.0001, now + 2.2);
-    o.connect(g); g.connect(actx.destination);
-    o.start(now); o.stop(now + 2.3);
+    [1, 2].forEach((m, i) => {
+      const o = actx.createOscillator();
+      const g = actx.createGain();
+      o.type = "sine";
+      o.frequency.setValueAtTime(freq * m, now);
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.exponentialRampToValueAtTime(0.045 / (i + 1), now + 0.03);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + dur - i * 0.6);
+      o.connect(g); g.connect(actx.destination);
+      o.start(now); o.stop(now + dur + 0.05);
+    });
   }
   const audioBtn = $("#audio-btn");
-  const audioLabel = $("#audio-label");
-  audioBtn?.addEventListener("click", () => {
-    audioOn = !audioOn;
-    if (audioOn) {
+  function setAudio(on) {
+    audioOn = on;
+    if (on) {
       const Ctx = window.AudioContext || window.webkitAudioContext;
       if (Ctx) {
         if (!actx) actx = new Ctx();
         if (actx.state === "suspended") actx.resume();
-        const raga = [293.66, 329.63, 392, 440, 523.25, 440, 392];
+        const notes = [392, 440, 523.25, 587.33];
         let i = 0;
-        note(raga[0]);
-        timer = window.setInterval(() => { if (audioOn && !document.hidden) note(raga[i++ % raga.length]); }, 950);
+        playBell(523.25, 3.0);
+        timer = window.setInterval(() => { if (audioOn && !document.hidden) playBell(notes[i++ % notes.length], 2.8); }, 2400);
       }
     } else {
       window.clearInterval(timer); timer = 0;
     }
-    audioBtn.setAttribute("aria-pressed", String(audioOn));
-    if (audioLabel) audioLabel.textContent = audioOn ? "Music On" : "Music";
+    audioBtn?.setAttribute("aria-pressed", String(on));
+    audioBtn?.setAttribute("aria-label", on ? "Pause music" : "Play music");
+  }
+  audioBtn?.addEventListener("click", () => setAudio(!audioOn));
+
+  // Temple Doors Curtain Reveal
+  const overlay = $("#door-overlay");
+  const openDoors = () => {
+    if (overlay) {
+      overlay.classList.add("is-open");
+      overlay.setAttribute("inert", "");
+    }
+    document.body.classList.remove("doors-closed");
+    showerPetals(24);
+    setTimeout(() => $(".walk-cue")?.focus({ preventScroll: true }), 420);
+  };
+  $("#open-doors")?.addEventListener("click", openDoors);
+  $("#replay-doors")?.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (overlay) {
+      overlay.removeAttribute("inert");
+      overlay.classList.remove("is-open");
+    }
+    document.body.classList.add("doors-closed");
+    setTimeout(() => $("#open-doors")?.focus({ preventScroll: true }), 420);
   });
 
-  // Mood Tabs & Procession Controls
-  const hero = $("#panorama");
-  $$(".mood-tabs button").forEach((btn) => btn.addEventListener("click", () => {
-    const mood = btn.dataset.mood || "morning";
-    $$(".mood-tabs button").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-    if (hero) hero.dataset.mood = mood;
-    proc?.setMood(mood);
-  }));
+  // Scroll-driven hero zoom & fixed architectural frame reveal
+  const hero = $("#top");
+  const heroArt = $("#hero-art");
+  const scrollFrame = $("#scroll-frame");
+  function onScroll() {
+    const y = window.scrollY || 0;
+    const h = hero ? hero.offsetHeight : 760;
+    const p = Math.max(0, Math.min(1, y / h));
+    if (heroArt) heroArt.style.transform = `scale(${(1 + p * 0.14).toFixed(3)})`;
+    scrollFrame?.classList.toggle("is-visible", y > h * 0.55);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 
-  let procOn = true;
-  const procToggle = $("#proc-toggle");
-  procToggle?.addEventListener("click", () => {
-    procOn = !procOn;
-    proc?.setPlaying(procOn);
-    procToggle.setAttribute("aria-pressed", String(procOn));
-    $("#proc-label").textContent = procOn ? "Pause" : "Play";
-    procToggle.querySelector("use")?.setAttribute("href", procOn ? "#i-pause" : "#i-play");
-  });
-  $("#petal-btn")?.addEventListener("click", () => proc?.shower());
+  // Reveal sections as they scroll into view
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add("is-in");
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  $$(".reveal").forEach((el) => io.observe(el));
 
-  // Countdown
+  // Celebratory Petal Confetti Shower
+  function showerPetals(count = 34) {
+    const layer = $("#confetti-layer");
+    if (!layer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const cols = ["#f2a124", "#e36c82", "#fffaf0", "#d94f3d", "#f5c85b"];
+    for (let i = 0; i < count; i++) {
+      const el = document.createElement("span");
+      el.className = "petal-drop";
+      const size = 9 + Math.random() * 10;
+      el.style.width = `${size}px`;
+      el.style.height = `${size * 0.65}px`;
+      el.style.left = `${Math.random() * 100}%`;
+      el.style.background = cols[i % cols.length];
+      el.style.animationDuration = `${2.6 + Math.random() * 2.2}s`;
+      el.style.animationDelay = `${Math.random() * 0.6}s`;
+      layer.appendChild(el);
+      setTimeout(() => el.remove(), 5500);
+    }
+  }
+
+  // Interactive Gold-Foil Scratch Card
+  const scratch = typeof window.mountScratchCard === "function"
+    ? window.mountScratchCard($("#scratch-canvas"), () => {
+        const rb = $("#reveal-btn");
+        if (rb) rb.hidden = true;
+        showerPetals(42);
+        if (audioOn) playBell(587.33, 3.2);
+      })
+    : null;
+  $("#reveal-btn")?.addEventListener("click", () => scratch?.reveal());
+
+  // Live Countdown
   function tick() {
     const diff = EVENT_START.getTime() - Date.now();
-    const grid = $("#count-grid");
-    const fb = $("#count-fallback");
     if (diff <= 0) {
-      if (grid) grid.hidden = true;
-      if (fb) { fb.hidden = false; fb.textContent = "Royal celebrations are underway!"; }
+      $("#c-days").textContent = "00"; $("#c-hours").textContent = "00";
+      $("#c-mins").textContent = "00"; $("#c-secs").textContent = "00";
       return;
     }
-    if (grid) grid.hidden = false;
-    if (fb) fb.hidden = true;
     const t = Math.floor(diff / 1000);
-    $("#days").textContent = String(Math.floor(t / 86400)).padStart(2, "0");
-    $("#hours").textContent = String(Math.floor((t % 86400) / 3600)).padStart(2, "0");
-    $("#minutes").textContent = String(Math.floor((t % 3600) / 60)).padStart(2, "0");
-    $("#seconds").textContent = String(t % 60).padStart(2, "0");
+    $("#c-days").textContent = String(Math.floor(t / 86400)).padStart(2, "0");
+    $("#c-hours").textContent = String(Math.floor((t % 86400) / 3600)).padStart(2, "0");
+    $("#c-mins").textContent = String(Math.floor((t % 3600) / 60)).padStart(2, "0");
+    $("#c-secs").textContent = String(t % 60).padStart(2, "0");
   }
   tick();
   window.setInterval(tick, 1000);
 
-  // Day Filter
-  $$(".day-filter button").forEach((btn) => btn.addEventListener("click", () => {
-    const day = btn.dataset.day;
-    $$(".day-filter button").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-    $$(".ev-card").forEach((c) => { c.hidden = day !== "all" && c.dataset.day !== day; });
-  }));
-
-  // Calendar Export
-  function gcal(ev) {
+  // Google Calendar & .ics Export
+  function gcalUrl(ev) {
     const u = new URL("https://calendar.google.com/calendar/render");
     u.searchParams.set("action", "TEMPLATE"); u.searchParams.set("text", ev.title);
     u.searchParams.set("dates", `${ev.start}/${ev.end}`); u.searchParams.set("location", ev.location); u.searchParams.set("details", ev.details);
     return u.toString();
   }
-  function makeIcs(list) {
-    const out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//RangMahal//Ananya and Arjun//EN", "CALSCALE:GREGORIAN"];
-    list.forEach((ev, i) => out.push("BEGIN:VEVENT", `UID:rangmahal-${i}-${ev.start}@aa`, "DTSTAMP:20261224T100000Z", `DTSTART:${ev.start}`, `DTEND:${ev.end}`, `SUMMARY:${ev.title}`, `LOCATION:${ev.location}`, `DESCRIPTION:${ev.details}`, "END:VEVENT"));
-    out.push("END:VCALENDAR");
-    return out.join("\r\n");
-  }
-  function dl(content, name) {
-    const url = URL.createObjectURL(new Blob([content], { type: "text/calendar;charset=utf-8" }));
-    const a = document.createElement("a"); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
-  $$("[data-gcal]").forEach((a) => { if (EVENTS[a.dataset.gcal]) a.href = gcal(EVENTS[a.dataset.gcal]); });
-  $$("[data-ics]").forEach((b) => b.addEventListener("click", () => EVENTS[b.dataset.ics] && dl(makeIcs([EVENTS[b.dataset.ics]]), `ananya-arjun-${b.dataset.ics}.ics`)));
-  $("#save-all-ics")?.addEventListener("click", () => dl(makeIcs(Object.values(EVENTS)), "ananya-arjun-rang-mahal.ics"));
-  $("#pass-ics-btn")?.addEventListener("click", () => dl(makeIcs([EVENTS.wedding]), "ananya-arjun-wedding.ics"));
+  $$("[data-gcal]").forEach((a) => { if (EVENTS[a.dataset.gcal]) a.href = gcalUrl(EVENTS[a.dataset.gcal]); });
 
-  // Venue Tabs & Copy Address
-  $$(".venue-tabs button").forEach((btn) => btn.addEventListener("click", () => {
-    const v = btn.dataset.view;
-    $$(".venue-tabs button").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-    $("#view-map").hidden = v !== "map";
-    $("#view-gate").hidden = v !== "gate";
-  }));
-  $("#copy-address")?.addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText("Mallige Gardens Convention Hall, Palace Road, Vasanth Nagar, Bengaluru, Karnataka 560052"); } catch (_) {}
-    const lbl = $("#copy-label");
-    if (lbl) { lbl.textContent = "Copied"; setTimeout(() => { lbl.textContent = "Copy address"; }, 2200); }
+  $("#save-all-ics")?.addEventListener("click", () => {
+    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Mandir//Ananya and Arjun//EN", "CALSCALE:GREGORIAN"];
+    Object.values(EVENTS).forEach((ev, i) => lines.push("BEGIN:VEVENT", `UID:mandir-${i}-${ev.start}@aa`, "DTSTAMP:20261224T170000Z", `DTSTART:${ev.start}`, `DTEND:${ev.end}`, `SUMMARY:${ev.title}`, `LOCATION:${ev.location}`, `DESCRIPTION:${ev.details}`, "END:VEVENT"));
+    lines.push("END:VCALENDAR");
+    const url = URL.createObjectURL(new Blob([lines.join("\r\n")], { type: "text/calendar;charset=utf-8" }));
+    const a = document.createElement("a"); a.href = url; a.download = "ananya-arjun-mandir.ics"; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   });
 
-  // Dialogs
-  function wire(d) {
+  // Polaroid Carousel Dots & Lightbox
+  const track = $("#polaroid-track");
+  const dots = $$("#carousel-dots button");
+  const cards = $$(".polaroid", track || document);
+  function setDot(i) { dots.forEach((d, idx) => d.setAttribute("aria-pressed", String(idx === i))); }
+  dots.forEach((d) => d.addEventListener("click", () => {
+    const idx = Number(d.dataset.slide) || 0;
+    cards[idx]?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    setDot(idx);
+  }));
+  track?.addEventListener("scroll", () => {
+    const center = track.scrollLeft + track.clientWidth / 2;
+    let best = 0, dist = Infinity;
+    cards.forEach((c, i) => {
+      const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - center);
+      if (d < dist) { dist = d; best = i; }
+    });
+    setDot(best);
+  }, { passive: true });
+
+  function wireDlg(d) {
     if (!d) return;
     d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
     d.addEventListener("close", () => { if (!$$("dialog[open]").length) document.body.classList.remove("dialog-open"); });
     $$("[data-close]", d).forEach((b) => b.addEventListener("click", () => d.close()));
   }
-  function open(d) { d?.showModal?.(); document.body.classList.add("dialog-open"); }
-
   const lb = $("#lightbox");
-  wire(lb);
+  wireDlg(lb);
   let lbIdx = 0;
-  function showPlate(i) {
-    lbIdx = ((i % PLATES.length) + PLATES.length) % PLATES.length;
-    const p = PLATES[lbIdx];
-    $("#lb-img").src = p.src; $("#lb-img").alt = p.alt;
-    $("#lb-meta").textContent = p.meta; $("#lb-title").textContent = p.title; $("#lb-desc").textContent = p.desc;
+  function showMoment(i) {
+    lbIdx = ((i % MOMENTS.length) + MOMENTS.length) % MOMENTS.length;
+    const m = MOMENTS[lbIdx];
+    $("#lb-img").src = m.src; $("#lb-img").alt = m.alt; $("#lb-title").textContent = m.title;
   }
-  $$(".plate-btn").forEach((b) => b.addEventListener("click", () => { showPlate(Number(b.dataset.plate) || 0); open(lb); }));
-  $("#lb-prev")?.addEventListener("click", () => showPlate(lbIdx - 1));
-  $("#lb-next")?.addEventListener("click", () => showPlate(lbIdx + 1));
+  cards.forEach((c) => c.addEventListener("click", () => { showMoment(Number(c.dataset.idx) || 0); lb?.showModal?.(); document.body.classList.add("dialog-open"); }));
+  $("#lb-prev")?.addEventListener("click", () => showMoment(lbIdx - 1));
+  $("#lb-next")?.addEventListener("click", () => showMoment(lbIdx + 1));
 
-  wire($("#pass-dialog"));
-  $("#open-pass")?.addEventListener("click", () => open($("#pass-dialog")));
-
+  // Share Dialog
   const sd = $("#share-dialog");
-  wire(sd);
+  wireDlg(sd);
   function updShare() {
     const clean = ($("#guest-input").value || "Priya Sharma").trim().replace(/\s+/g, "-").replace(/[^\p{L}\p{N}-]/gu, "");
     const hash = clean ? `#to-${clean}` : "#to-Guest";
@@ -230,7 +236,7 @@
     return `${window.location.href.split("#")[0]}${hash}`;
   }
   $("#guest-input")?.addEventListener("input", () => { updShare(); $("#share-status").textContent = ""; });
-  $("#open-share")?.addEventListener("click", () => { if (!$("#guest-input").value) $("#guest-input").value = parseGuest() || "Priya Sharma"; updShare(); open(sd); });
+  $("#open-share")?.addEventListener("click", () => { if (!$("#guest-input").value) $("#guest-input").value = parseGuest() || "Priya Sharma"; updShare(); sd?.showModal?.(); document.body.classList.add("dialog-open"); });
   $("#copy-share-btn")?.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(updShare()); } catch (_) {}
     $("#share-status").textContent = "Personalized invite link copied.";

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <circle cx="90" cy="90" r="80" fill="#fffaf0" stroke="#a8812f" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M36 144V74c0-26 24-38 54-56 30 18 54 30 54 56v70Z" fill="#f7eedd" stroke="#a8812f" stroke-width="1.8"/>
+  <path d="M46 140V78c0-20 18-30 44-46 26 16 44 26 44 46v62Z" fill="#fbf4e6" stroke="#a8812f" stroke-width="1"/>
+  <!-- Minimal Sacred Lotus & Om/Crown motif -->
+  <path d="M90 120c-18 0-32-12-36-26 14 2 24 8 36 18 12-10 22-16 36-18-4 14-18 26-36 26Z" fill="#6e1a2c" opacity=".9"/>
+  <path d="M90 112c-10-14-10-32 0-48 10 16 10 34 0 48Z" fill="#e8b04a"/>
+  <path d="M90 112c-16-8-22-22-18-38 10 8 16 20 18 38ZM90 112c16-8 22-22 18-38-10 8-16 20-18 38Z" fill="#c9733a"/>
+  <circle cx="90" cy="54" r="5" fill="#6e1a2c"/>
+  <line x1="60" y1="128" x2="120" y2="128" stroke="#a8812f" stroke-width="1.8"/>
+</svg>

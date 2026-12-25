@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3e8">
+  <meta name="description" content="Haveli — Ananya &amp; Arjun’s Rajasthani Courtyard &amp; Jharokha Wedding Invitation · 12–14 February 2027 · Bengaluru.">
+  <title>Ananya &amp; Arjun — Haveli · Wedding Invitation</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="scratch.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="doors-closed">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5.5-7 11-7 11s-7-5.5-7-11a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5 14.7 9.3 21.5 12l-6.8 2.7L12 21.5l-2.7-6.8L2.5 12l6.8-2.7Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 4v10m0-10-3 3m3-3 3 3M8 14a4 4 0 0 0 8 0"/><circle cx="12" cy="18" r="2.2"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#families">Skip to invitation</a>
+
+  <div class="haveli-shell" id="haveli-shell">
+    <!-- 1. SYMMETRICAL ELEPHANT PROCESSION GATE -->
+    <div class="gate-overlay" id="gate-overlay" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
+      <div class="gate-half gate-left" aria-hidden="true"></div>
+      <div class="gate-half gate-right" aria-hidden="true"></div>
+
+      <div class="gate-chrome" aria-hidden="true">
+        <p class="gate-script">You’re invited</p>
+        <p class="gate-couple">ANANYA &amp; ARJUN</p>
+      </div>
+
+      <button type="button" class="wax-seal" id="open-doors" aria-label="Open invitation">
+        <span>AA</span>
+      </button>
+
+      <button type="button" class="gate-pill" id="open-doors-pill">
+        <span aria-hidden="true">✦</span> Tap the seal to open the doors
+      </button>
+    </div>
+
+    <!-- LAYER 1: STICKY ATMOSPHERIC POWDER-SKY TO IVORY BACKDROP -->
+    <div class="sticky-sky" aria-hidden="true">
+      <div class="sky-wash"></div>
+    </div>
+
+    <!-- LAYER 3: FIXED TRANSPARENT JHAROKHA ARCH FRAME -->
+    <div class="jharokha-frame" id="jharokha-frame" aria-hidden="true">
+      <img src="assets/haveli-frame.png" alt="" width="756" height="1344">
+    </div>
+
+    <!-- FLOATING BOTTOM-RIGHT AUDIO EQUALIZER -->
+    <button type="button" class="audio-fab" id="audio-btn" aria-pressed="false" aria-label="Play music">
+      <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+
+    <!-- CELEBRATORY MARIGOLD & ROSE PETAL LAYER -->
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+    <!-- LAYER 2: SCROLLABLE INVITATION CONTENT -->
+    <div class="haveli-scroll">
+      <!-- 2. SEPIA COURTYARD & SEATED COUPLE HERO -->
+      <header class="haveli-hero" id="top">
+        <img class="hero-art" id="hero-art" src="assets/haveli-hero.jpg" alt="Sepia-ink Rajasthani haveli courtyard with Ananya and Arjun seated on carved thrones" width="756" height="1344">
+        <div class="hero-melt-top" aria-hidden="true"></div>
+        <div class="hero-melt-bottom" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="shloka">॥ श्री गणेशाय नमः ॥</p>
+          <p class="hero-eyebrow">THE WEDDING OF</p>
+          <h1>
+            <span>Ananya</span>
+            <em class="amp">&amp;</em>
+            <span>Arjun</span>
+          </h1>
+
+          <div class="date-lockup">
+            <span class="date-side">SUNDAY</span>
+            <strong class="date-day">14</strong>
+            <span class="date-side">FEBRUARY 2027</span>
+          </div>
+          <p class="hero-city">Bengaluru, Karnataka</p>
+        </div>
+
+        <a class="scroll-cue" href="#families">
+          Scroll to see more <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+        </a>
+      </header>
+
+      <main id="invitation" class="haveli-body">
+        <!-- 3. INVOCATION & FAMILIES -->
+        <section class="panel reveal" id="families" aria-labelledby="families-heading">
+          <p class="guest-ribbon" id="guest-ribbon" hidden></p>
+          <p class="blessing-line">With the blessings of Lord Ganesha</p>
+          <p class="eyebrow family-eyebrow" id="families-heading">THE RAO &amp; SHARMA FAMILIES</p>
+          <p class="invite-prose">
+            cordially invite you to the wedding of their children and seek your blessings as they begin a new life together.
+          </p>
+
+          <div class="lineage">
+            <div class="lineage-person">
+              <p class="script-name">Ananya Rao</p>
+              <p class="parent-line">Daughter of Smt. Lakshmi &amp; Sri Ramesh Rao</p>
+            </div>
+            <p class="weds-script">weds</p>
+            <div class="lineage-person">
+              <p class="script-name">Arjun Sharma</p>
+              <p class="parent-line">Son of Smt. Meera &amp; Sri Suresh Sharma</p>
+            </div>
+          </div>
+
+          <div class="star-rule" aria-hidden="true">
+            <span class="rule-line rule-left"></span>
+            <svg class="star-glyph"><use href="#i-star"/></svg>
+            <span class="rule-line rule-right"></span>
+          </div>
+        </section>
+
+        <!-- 4. SAVE THE DATE — GOLD-FOIL SCRATCH CARD -->
+        <section class="panel reveal" id="save-date" aria-labelledby="scratch-heading">
+          <p class="eyebrow">A LITTLE SURPRISE</p>
+          <h2 id="scratch-heading">Save the date</h2>
+          <div class="star-rule" aria-hidden="true">
+            <span class="rule-line rule-left"></span>
+            <svg class="star-glyph"><use href="#i-star"/></svg>
+            <span class="rule-line rule-right"></span>
+          </div>
+
+          <div class="scratch-stage">
+            <div class="date-reveal" id="date-reveal" aria-live="polite">
+              <span class="rev-day">SUNDAY</span>
+              <strong class="rev-num">14</strong>
+              <span class="rev-month">FEBRUARY · 2027</span>
+              <em class="rev-city">Bengaluru, Karnataka</em>
+            </div>
+            <canvas id="scratch-canvas" width="380" height="250" aria-label="Scratch gold foil to reveal the wedding date"></canvas>
+          </div>
+          <button type="button" class="reveal-fallback" id="reveal-btn">Tap here to reveal instead</button>
+        </section>
+
+        <!-- 5. COUNTDOWN TIMER -->
+        <section class="panel reveal" id="countdown" aria-labelledby="count-heading">
+          <p class="eyebrow">COUNTING DOWN</p>
+          <h2 id="count-heading">Until we say “I do”</h2>
+          <div class="star-rule" aria-hidden="true">
+            <span class="rule-line rule-left"></span>
+            <svg class="star-glyph"><use href="#i-star"/></svg>
+            <span class="rule-line rule-right"></span>
+          </div>
+
+          <div class="count-tiles" id="count-tiles" role="timer" aria-label="Countdown to wedding ceremony">
+            <div><span id="c-days">00</span><small>DAYS</small></div>
+            <div><span id="c-hours">00</span><small>HOURS</small></div>
+            <div><span id="c-mins">00</span><small>MINUTES</small></div>
+            <div><span id="c-secs">00</span><small>SECONDS</small></div>
+          </div>
+          <p class="count-sub">Sunday, 14 February 2027 · Bengaluru, Karnataka</p>
+        </section>
+
+        <!-- 6. SIX FROSTED CELEBRATION CARDS -->
+        <section class="panel reveal" id="celebrations" aria-labelledby="events-heading">
+          <p class="eyebrow">JOIN US FOR</p>
+          <h2 id="events-heading">The celebrations</h2>
+          <div class="star-rule" aria-hidden="true">
+            <span class="rule-line rule-left"></span>
+            <svg class="star-glyph"><use href="#i-star"/></svg>
+            <span class="rule-line rule-right"></span>
+          </div>
+
+          <div class="events-stack">
+            <article class="event-card reveal">
+              <p class="ev-when">Friday · 12th Feb · 8:30 am</p>
+              <h3>Ganesh Puja</h3>
+              <p class="ev-venue">Rao Residence Courtyard, Basavanagudi</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Basavanagudi+Bengaluru+560004" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="ganesh" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ganesh+Puja+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270212T030000Z/20270212T050000Z&amp;location=Rao+Residence+Courtyard%2C+Basavanagudi%2C+Bengaluru+560004&amp;details=Auspicious+beginning+with+family+blessings." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+
+            <article class="event-card reveal">
+              <p class="ev-when">Friday · 12th Feb · 4:00 pm</p>
+              <h3>Mehendi</h3>
+              <p class="ev-venue">Jasmine Terrace, Mallige Gardens</p>
+              <p class="ev-note">Dress: Sage green &amp; dusty rose</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="mehendi" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mehendi+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270212T103000Z/20270212T133000Z&amp;location=Jasmine+Terrace%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Sage+green+%26+dusty+rose+%C2%B7+Afternoon+henna+and+music." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+
+            <article class="event-card reveal">
+              <p class="ev-when">Saturday · 13th Feb · 10:00 am</p>
+              <h3>Haldi</h3>
+              <p class="ev-venue">Courtyard Lawns, Mallige Gardens</p>
+              <p class="ev-note">Shades of marigold &amp; ivory</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="haldi" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Haldi+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270213T043000Z/20270213T073000Z&amp;location=Courtyard+Lawns%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Shades+of+marigold+%26+ivory+%C2%B7+Morning+turmeric+ritual." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+
+            <article class="event-card reveal">
+              <p class="ev-when">Saturday · 13th Feb · 7:00 pm</p>
+              <h3>Sangeet Sandhya</h3>
+              <p class="ev-venue">Palace Lawns, Mallige Gardens</p>
+              <p class="ev-note">Dinner under the lanterns</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="sangeet" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sangeet+Sandhya+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270213T133000Z/20270213T173000Z&amp;location=Palace+Lawns%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Music%2C+dances%2C+and+dinner+under+the+lanterns." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+
+            <article class="event-card reveal">
+              <p class="ev-when">Sunday · 14th Feb · 9:15 am</p>
+              <h3>Baraat &amp; Nikasi</h3>
+              <p class="ev-venue">East Gate, Mallige Gardens</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="baraat" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Baraat+%26+Nikasi+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270214T034500Z/20270214T044200Z&amp;location=East+Gate%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Ceremonial+wedding+procession+with+dhol+and+brass." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+
+            <article class="event-card reveal">
+              <p class="ev-when">Sunday · 14th Feb · 10:12 am</p>
+              <h3>Panigrahan Sanskar</h3>
+              <p class="ev-venue">Main Mantap, Mallige Gardens</p>
+              <p class="ev-note">Traditional silk · Lunch to follow</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="wedding" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Panigrahan+Sanskar+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270214T044200Z/20270214T084200Z&amp;location=Main+Mantap%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Sacred+wedding+ceremony+followed+by+lunch." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="ics-link" id="save-all-ics">
+            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download all events (.ics)
+          </button>
+        </section>
+
+        <!-- 7. OUR MOMENTS — POLAROID CAROUSEL -->
+        <section class="panel reveal" id="moments" aria-labelledby="moments-heading">
+          <p class="eyebrow">OUR MOMENTS</p>
+          <h2 id="moments-heading">Before the big day</h2>
+          <div class="star-rule" aria-hidden="true">
+            <span class="rule-line rule-left"></span>
+            <svg class="star-glyph"><use href="#i-star"/></svg>
+            <span class="rule-line rule-right"></span>
+          </div>
+
+          <div class="polaroid-track" id="polaroid-track" role="region" aria-label="Story moments carousel">
+            <button type="button" class="polaroid tilt-1" data-idx="0" aria-label="View photo 1 of 4: Sunlit Courtyard Steps">
+              <img src="assets/moment-steps.jpg" alt="Ananya and Arjun laughing together on sunlit sandstone courtyard steps" width="864" height="1152">
+              <span>Courtyard Laughter</span>
+            </button>
+            <button type="button" class="polaroid tilt-2" data-idx="1" aria-label="View photo 2 of 4: Marigold Archway Walk">
+              <img src="assets/moment-corridor.jpg" alt="Ananya and Arjun walking hand in hand beneath marigold garlands" width="864" height="1152">
+              <span>Under the Marigolds</span>
+            </button>
+            <button type="button" class="polaroid tilt-3" data-idx="2" aria-label="View photo 3 of 4: Golden Hour Terrace">
+              <img src="assets/moment-terrace.jpg" alt="Ananya and Arjun on the carved stone haveli terrace at sunset with diyas" width="864" height="1152">
+              <span>Sunset Terrace</span>
+            </button>
+            <button type="button" class="polaroid tilt-4" data-idx="3" aria-label="View photo 4 of 4: Moments Together">
+              <img src="assets/moment-doorway.jpg" alt="Ananya and Arjun celebrating together inside the heritage haveli" width="864" height="1152">
+              <span>Haveli Evenings</span>
+            </button>
+          </div>
+
+          <div class="carousel-dots" id="carousel-dots" role="group" aria-label="Choose moment">
+            <button type="button" data-slide="0" aria-pressed="true" aria-label="Moment 1"></button>
+            <button type="button" data-slide="1" aria-pressed="false" aria-label="Moment 2"></button>
+            <button type="button" data-slide="2" aria-pressed="false" aria-label="Moment 3"></button>
+            <button type="button" data-slide="3" aria-pressed="false" aria-label="Moment 4"></button>
+          </div>
+        </section>
+
+        <!-- 8. CLOSING & FOOTER (NO RSVP) -->
+        <footer class="panel closing reveal">
+          <div class="star-rule" aria-hidden="true">
+            <span class="rule-line rule-left"></span>
+            <svg class="star-glyph"><use href="#i-star"/></svg>
+            <span class="rule-line rule-right"></span>
+          </div>
+          <p class="closing-quote">Your presence and blessings will make our celebration complete.</p>
+          <p class="closing-names">
+            <span>Ananya</span>
+            <em class="amp">&amp;</em>
+            <span>Arjun</span>
+          </p>
+          <p class="closing-tag">#AnanyaWedsArjun</p>
+          <div class="footer-links">
+            <button type="button" class="text-btn" id="replay-doors">Open doors again</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" class="text-btn" id="open-share">Personalize link</button>
+          </div>
+          <p class="credit">HAVELI EDITION · 2027</p>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- FULL-VIEWPORT DARK LIGHTBOX -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-caption">
+    <button type="button" class="lb-close" data-close aria-label="Close gallery"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <figure class="lb-fig">
+      <img id="lb-img" src="assets/moment-steps.jpg" alt="">
+      <figcaption id="lb-caption">1 / 4 · Courtyard Laughter</figcaption>
+    </figure>
+    <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </dialog>
+
+  <!-- PERSONALIZE LINK DIALOG -->
+  <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+    <div class="share-inner">
+      <button type="button" class="dlg-close" data-close aria-label="Close link generator"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <p class="eyebrow">HOST UTILITY</p>
+      <h2 id="share-title">Personalize link</h2>
+      <p class="share-note">Add a guest name to create a personalized link like <code>#to-Priya-Sharma</code>.</p>
+      <label for="guest-input">Guest or family name</label>
+      <input id="guest-input" type="text" maxlength="48" placeholder="Priya Sharma">
+      <div class="share-box">
+        <code id="share-url">#to-Priya-Sharma</code>
+        <button type="button" class="pill-primary" id="copy-share-btn"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Copy</button>
+      </div>
+      <p class="share-status" id="share-status" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>

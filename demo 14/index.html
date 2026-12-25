@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#a94f61">
+  <meta name="description" content="Celebrate Rhea and Arjun in Jaipur on 13 March 2027. Explore the weekend schedule, venue details, gallery, and RSVP.">
+  <title>Rhea &amp; Arjun</title>
+  <link rel="preload" href="../demo%2014/assets/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../demo%2014/styles.css">
+  <script src="../demo%2014/app.js" defer></script>
+</head>
+<body class="is-locked">
+  <div class="invitation-opening" id="invitation-opening" role="dialog" aria-modal="true" aria-labelledby="opening-title" aria-describedby="opening-date">
+    <div class="opening-card">
+      <span class="opening-seal" aria-hidden="true">R <i>&amp;</i> A</span>
+      <p class="eyebrow">A Jaipur celebration</p>
+      <h1 id="opening-title">Rhea <em>&amp;</em> Arjun</h1>
+      <p class="opening-date" id="opening-date">Saturday, 13 March 2027</p>
+      <button class="button button-dark" id="open-invitation" type="button">Open invitation <span aria-hidden="true">↗</span></button>
+      <p class="opening-note">A weekend for family, flowers, and forever</p>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main-content" inert>Skip to invitation</a>
+
+  <header class="site-header" id="site-header" inert>
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Rhea and Arjun, back to the beginning">
+        <span class="brand-mark" aria-hidden="true">R<i>&amp;</i>A</span>
+        <span class="brand-name">Rhea <i>&amp;</i> Arjun</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Invitation sections">
+        <a href="#story">Our story</a>
+        <a href="#celebrations">Celebrations</a>
+        <a href="#moments">Gallery</a>
+        <a href="#rsvp">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" inert>
+    <section class="hero" id="top" aria-labelledby="couple-name">
+      <img class="hero-art" src="../demo%2014/assets/jaipur-sunset.svg" alt="Original illustration of a Jaipur palace arch at sunset, framed by flowers">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-kicker">With the blessings of our families</p>
+        <p class="guest-ribbon" id="guest-ribbon" hidden></p>
+        <h1 id="couple-name" tabindex="-1">Rhea <em>&amp;</em> Arjun</h1>
+        <p class="hero-date"><time datetime="2027-03-13">Saturday, 13 March 2027</time><span aria-hidden="true">·</span> Jaipur, Rajasthan</p>
+        <a class="hero-link" href="#story">Discover the weekend <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="hero-coordinate" aria-hidden="true">26° 55′ N · 75° 49′ E</p>
+    </section>
+
+    <section class="story-section" id="story" aria-labelledby="story-title">
+      <div class="shell story-grid">
+        <div class="story-copy">
+          <p class="eyebrow">Two families, one new chapter</p>
+          <h2 id="story-title">A little Jaipur magic, <em>a lifetime together.</em></h2>
+          <p>We would love to have you with us as our families gather for a joyful weekend in the Pink City. Come for the rituals, stay for the music, and make a memory with us.</p>
+        </div>
+        <div class="family-note">
+          <p class="blessing" lang="hi">॥ श्री गणेशाय नमः ॥</p>
+          <div class="family-pair">
+            <p class="family-name">Rhea Kapoor</p>
+            <p>Daughter of Neelam and Vikas Kapoor</p>
+          </div>
+          <span class="weds-mark" aria-hidden="true">weds</span>
+          <div class="family-pair">
+            <p class="family-name">Arjun Malhotra</p>
+            <p>Son of Ritu and Sanjay Malhotra</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="date-section" id="save-date" aria-labelledby="date-title">
+      <div class="shell date-grid">
+        <div class="date-copy">
+          <p class="eyebrow">Keep this date close</p>
+          <h2 id="date-title">Meet us in <em>Jaipur.</em></h2>
+          <p>Three gatherings, one golden-hour wedding, and a city we cannot wait to share with you.</p>
+          <a class="button button-light" data-calendar="wedding" href="https://calendar.google.com/calendar/render?action=TEMPLATE" target="_blank" rel="noopener noreferrer">Add the ceremony to your calendar</a>
+        </div>
+        <div class="scratch-card">
+          <p class="scratch-label">A small date-night surprise</p>
+          <div class="scratch-window">
+            <div class="revealed-date" id="revealed-date">
+              <span>Saturday</span>
+              <strong>13</strong>
+              <span>March · 2027</span>
+              <small>Jaipur, Rajasthan</small>
+            </div>
+            <canvas id="scratch-canvas" aria-hidden="true"></canvas>
+          </div>
+          <button class="text-button" id="reveal-date" type="button">Reveal the date</button>
+          <p class="scratch-hint">Scratch the panel or use the reveal button.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="countdown-section" aria-labelledby="countdown-title">
+      <div class="shell countdown-inner">
+        <div>
+          <p class="eyebrow">The days are getting closer</p>
+          <h2 id="countdown-title">Until we celebrate</h2>
+        </div>
+        <div class="countdown" id="countdown" role="timer" aria-label="Time remaining until the wedding ceremony">
+          <div><span id="count-days">00</span><small>Days</small></div>
+          <div><span id="count-hours">00</span><small>Hours</small></div>
+          <div><span id="count-minutes">00</span><small>Minutes</small></div>
+          <div><span id="count-seconds">00</span><small>Seconds</small></div>
+        </div>
+        <p class="countdown-done" id="countdown-done" hidden>Today is the day. We cannot wait to see you.</p>
+      </div>
+    </section>
+
+    <section class="celebrations-section" id="celebrations" aria-labelledby="celebrations-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">Friday and Saturday · Jaipur</p>
+          <h2 id="celebrations-title">Come celebrate <em>with us.</em></h2>
+          <p>Choose a celebration below to save its time or find your way there.</p>
+        </div>
+        <div class="event-grid">
+          <article class="event-card event-haldi">
+            <p class="event-date"><time datetime="2027-03-12">Friday · 12 March</time><span>11:00 am · IST</span></p>
+            <span class="event-art" aria-hidden="true">01</span>
+            <h3>Haldi</h3>
+            <p class="event-venue">The Orchard</p>
+            <p class="event-address">Amer Road, Jaipur, Rajasthan 302002</p>
+            <p class="event-note">A morning of turmeric, marigolds, and family blessings.</p>
+            <div class="event-actions">
+              <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Orchard%2C%20Amer%20Road%2C%20Jaipur%2C%20Rajasthan%20302002" target="_blank" rel="noopener noreferrer">Directions <span aria-hidden="true">↗</span></a>
+              <a class="text-link" data-calendar="haldi" href="https://calendar.google.com/calendar/render?action=TEMPLATE" target="_blank" rel="noopener noreferrer">Save date <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="event-card event-sangeet">
+            <p class="event-date"><time datetime="2027-03-12">Friday · 12 March</time><span>7:30 pm · IST</span></p>
+            <span class="event-art" aria-hidden="true">02</span>
+            <h3>Sangeet</h3>
+            <p class="event-venue">Sunset Lawns</p>
+            <p class="event-address">Amer Road, Jaipur, Rajasthan 302002</p>
+            <p class="event-note">An evening of favourite songs, bright colours, and dancing.</p>
+            <div class="event-actions">
+              <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sunset%20Lawns%2C%20Amer%20Road%2C%20Jaipur%2C%20Rajasthan%20302002" target="_blank" rel="noopener noreferrer">Directions <span aria-hidden="true">↗</span></a>
+              <a class="text-link" data-calendar="sangeet" href="https://calendar.google.com/calendar/render?action=TEMPLATE" target="_blank" rel="noopener noreferrer">Save date <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="event-card event-wedding">
+            <p class="event-date"><time datetime="2027-03-13">Saturday · 13 March</time><span>5:30 pm · IST</span></p>
+            <span class="event-art" aria-hidden="true">03</span>
+            <h3>Wedding</h3>
+            <p class="event-venue">The Meadow</p>
+            <p class="event-address">Amer Road, Jaipur, Rajasthan 302002</p>
+            <p class="event-note">Meet us as the light softens over the Aravalli hills.</p>
+            <div class="event-actions">
+              <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Meadow%2C%20Amer%20Road%2C%20Jaipur%2C%20Rajasthan%20302002" target="_blank" rel="noopener noreferrer">Directions <span aria-hidden="true">↗</span></a>
+              <a class="text-link" data-calendar="wedding" href="https://calendar.google.com/calendar/render?action=TEMPLATE" target="_blank" rel="noopener noreferrer">Save date <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="calendar-row">
+          <p>All event times are in Indian Standard Time.</p>
+          <button class="button button-dark" id="download-calendar" type="button">Download all dates (.ics)</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="moments" aria-labelledby="gallery-title">
+      <div class="shell">
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow">A few scenes from our city</p>
+            <h2 id="gallery-title">Jaipur, through <em>our eyes.</em></h2>
+          </div>
+          <p>Original illustrations for the places and colours we love.</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-item-tall" type="button" data-index="0" aria-label="Open Jaipur at golden hour">
+            <img src="../demo%2014/assets/jaipur-terrace.svg" alt="Illustrated Jaipur rooftops below a rose-gold evening sky">
+            <span>Golden hour</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="1" aria-label="Open the marigold garden">
+            <img src="../demo%2014/assets/haldi-garden.svg" alt="Illustrated marigold flowers and leaves for the Haldi celebration">
+            <span>Marigold morning</span>
+          </button>
+          <button class="gallery-item" type="button" data-index="2" aria-label="Open the Sangeet lights">
+            <img src="../demo%2014/assets/sangeet-lanterns.svg" alt="Illustrated lanterns glowing above an evening celebration">
+            <span>Music after sunset</span>
+          </button>
+          <button class="gallery-item gallery-item-wide" type="button" data-index="3" aria-label="Open the wedding meadow">
+            <img src="../demo%2014/assets/ceremony-meadow.svg" alt="Illustrated floral mandap beneath the Aravalli hills">
+            <span>Under the floral arch</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp-section" id="rsvp" aria-labelledby="rsvp-title">
+      <div class="shell rsvp-grid">
+        <div class="rsvp-copy">
+          <p class="eyebrow">Please reply by 25 February 2027</p>
+          <h2 id="rsvp-title">Will you be <em>there?</em></h2>
+          <p>Your reply helps us make room for every hug, every plate, and every dance. Let us know which celebrations you can join.</p>
+          <div class="rsvp-note">
+            <span class="rsvp-note-mark" aria-hidden="true">R<i>&amp;</i>A</span>
+            <p>Your response opens in WhatsApp for you to send. This page does not store RSVP details.</p>
+          </div>
+        </div>
+        <form class="rsvp-form" id="rsvp-form">
+          <fieldset class="attendance-choice">
+            <legend>Can you celebrate with us?</legend>
+            <div class="choice-row" role="group" aria-label="Attendance response">
+              <button type="button" data-attendance="yes" aria-pressed="true">Joyfully, yes</button>
+              <button type="button" data-attendance="no" aria-pressed="false">Sorry to miss it</button>
+            </div>
+          </fieldset>
+          <label class="form-label" for="guest-name">Your name</label>
+          <input class="form-control" id="guest-name" name="guest-name" type="text" maxlength="80" autocomplete="name" placeholder="e.g. The Sharma family" required>
+          <div class="guest-count">
+            <span id="guest-count-label">Number of guests</span>
+            <div class="stepper">
+              <button type="button" id="guest-minus" aria-label="Fewer guests">−</button>
+              <output id="guest-count" for="guest-minus guest-plus" aria-live="polite">2</output>
+              <button type="button" id="guest-plus" aria-label="More guests">+</button>
+            </div>
+          </div>
+          <fieldset class="event-choice" id="event-choice">
+            <legend>Which celebrations will you attend?</legend>
+            <label><input type="checkbox" name="events" value="Haldi"> Haldi · Friday morning</label>
+            <label><input type="checkbox" name="events" value="Sangeet"> Sangeet · Friday evening</label>
+            <label><input type="checkbox" name="events" value="Wedding"> Wedding · Saturday evening</label>
+          </fieldset>
+          <label class="form-label" for="guest-note">A note for the couple <span>(optional)</span></label>
+          <textarea class="form-control" id="guest-note" name="guest-note" maxlength="300" rows="3" placeholder="Send us a little note"></textarea>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <button class="button button-dark submit-button" type="submit">Prepare RSVP for WhatsApp <span aria-hidden="true">↗</span></button>
+          <a class="button button-light whatsapp-link" id="whatsapp-link" href="https://wa.me/" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp to send your RSVP</a>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="gallery-dialog" id="gallery-dialog" aria-labelledby="gallery-caption">
+    <div class="dialog-inner">
+      <button class="dialog-close" id="gallery-close" type="button" aria-label="Close gallery">×</button>
+      <button class="gallery-arrow gallery-prev" id="gallery-prev" type="button" aria-label="Previous image">‹</button>
+      <figure>
+        <img id="gallery-large" src="../demo%2014/assets/jaipur-terrace.svg" alt="">
+        <figcaption id="gallery-caption"></figcaption>
+      </figure>
+      <button class="gallery-arrow gallery-next" id="gallery-next" type="button" aria-label="Next image">›</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer" id="site-footer" inert>
+    <div class="footer-mark" aria-hidden="true">R <i>&amp;</i> A</div>
+    <p class="eyebrow">With love from our families</p>
+    <p class="footer-names">Rhea &amp; Arjun</p>
+    <p>13 March 2027 · Jaipur, Rajasthan</p>
+    <a href="#top">Back to the beginning ↑</a>
+  </footer>
+</body>
+</html>

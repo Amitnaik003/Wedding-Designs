@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3ece0">
+  <meta name="description" content="Chameli — Ananya &amp; Arjun’s Jasmine Terrace &amp; Misty Hills Wedding Invitation · 12–14 February 2027 · Nandi Hills, Bengaluru.">
+  <title>Ananya &amp; Arjun — Chameli · Wedding Invitation</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="scratch.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="doors-closed">
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5.5-7 11-7 11s-7-5.5-7-11a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#families">Skip to invitation</a>
+
+  <div class="chameli-shell" id="chameli-shell">
+    <!-- 1. EMBOSSED JASMINE ENVELOPE GATE -->
+    <div class="envelope-overlay" id="gate-overlay" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
+      <img class="env-bg" src="assets/chameli-envelope.jpg" alt="" width="756" height="1344">
+      <div class="env-chrome" aria-hidden="true">
+        <p class="env-kicker">A special invitation awaits</p>
+        <p class="env-names">Ananya <em class="gold-amp">&amp;</em> Arjun</p>
+      </div>
+
+      <button type="button" class="wax-seal" id="open-doors" aria-label="Open invitation">
+        <span>AA</span>
+      </button>
+
+      <button type="button" class="gate-pill" id="open-doors-pill">
+        <span aria-hidden="true">✦</span> Tap the seal to open
+      </button>
+    </div>
+
+    <!-- LAYER 1: STICKY HANDMADE COTTON PAPER -->
+    <div class="sticky-paper" aria-hidden="true">
+      <div class="paper-sheet"></div>
+    </div>
+
+    <!-- LAYER 3: FIXED FOREGROUND FRAME (DOUBLE GOLD RULES, LANTERN CORNER, BALUSTRADE & MISTY PEAKS) -->
+    <div class="chameli-frame" aria-hidden="true">
+      <span class="frame-line frame-outer"></span>
+      <span class="frame-line frame-inner"></span>
+
+      <div class="corner-cluster">
+        <img src="assets/chameli-corner.jpg" alt="" width="864" height="1152">
+        <span class="lantern-glow"></span>
+      </div>
+
+      <div class="falling-petals">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <div class="bottom-ledge">
+        <span class="hill-mist"></span>
+        <img src="assets/chameli-ledge.jpg" alt="" width="1344" height="756">
+      </div>
+    </div>
+
+    <!-- FLOATING BOTTOM-RIGHT EQUALIZER -->
+    <button type="button" class="audio-fab" id="audio-btn" aria-pressed="false" aria-label="Play music">
+      <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+
+    <!-- CELEBRATORY PETAL CONFETTI LAYER -->
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+    <!-- LAYER 2: SCROLLABLE STATIONERY COLUMN -->
+    <div class="chameli-scroll">
+      <!-- 2. HERO -->
+      <header class="chameli-hero" id="top">
+        <div class="hero-content">
+          <p class="shloka">॥ श्री गणेशाय नमः ॥</p>
+          <p class="hero-caps hero-the">The</p>
+          <h1>
+            <span class="hero-script">Wedding</span>
+            <span class="hero-caps hero-sub">Celebrations</span>
+          </h1>
+
+          <div class="diamond-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+
+          <div class="couple-lockup">
+            <span class="name-caps">ANANYA</span>
+            <em class="word-and">and</em>
+            <span class="name-caps">ARJUN</span>
+          </div>
+
+          <p class="hero-date">SUNDAY, 14TH FEBRUARY 2027</p>
+          <p class="hero-place">Nandi Hills, Bengaluru</p>
+        </div>
+
+        <a class="scroll-cue" href="#families">
+          Scroll to see more <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+        </a>
+      </header>
+
+      <main id="invitation" class="chameli-body">
+        <!-- 3. BLESSINGS & FAMILIES -->
+        <section class="panel reveal" id="families" aria-labelledby="families-heading">
+          <p class="guest-ribbon" id="guest-ribbon" hidden></p>
+          <p class="micro-caps">WITH THE BLESSINGS OF LORD GANESHA</p>
+          <p class="families-title" id="families-heading">The Rao &amp; Sharma families</p>
+          <p class="invite-prose">
+            request the pleasure of your company as their children exchange vows in the company of those they hold dear.
+          </p>
+
+          <div class="lineage">
+            <div class="lineage-person">
+              <p class="lineage-name">ANANYA RAO</p>
+              <p class="parent-line">Daughter of Smt. Lakshmi &amp; Sri Ramesh Rao</p>
+            </div>
+            <p class="word-and lineage-and">and</p>
+            <div class="lineage-person">
+              <p class="lineage-name">ARJUN SHARMA</p>
+              <p class="parent-line">Son of Smt. Meera &amp; Sri Suresh Sharma</p>
+            </div>
+          </div>
+
+          <div class="diamond-rule section-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+        </section>
+
+        <!-- 4. SAVE THE DATE — GOLD-FOIL SCRATCH CARD -->
+        <section class="panel reveal" id="save-date" aria-labelledby="scratch-heading">
+          <p class="micro-caps">A LITTLE SURPRISE</p>
+          <h2 id="scratch-heading">SAVE THE DATE</h2>
+          <div class="diamond-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+
+          <div class="scratch-stage">
+            <div class="date-reveal" id="date-reveal" aria-live="polite">
+              <span class="rev-day">SUNDAY</span>
+              <strong class="rev-num">14</strong>
+              <span class="rev-month">FEBRUARY · 2027</span>
+              <em class="rev-city">Nandi Hills, Bengaluru</em>
+            </div>
+            <canvas id="scratch-canvas" width="380" height="270" aria-label="Scratch gold foil to reveal the wedding date"></canvas>
+          </div>
+          <button type="button" class="reveal-fallback" id="reveal-btn">Tap here to reveal instead</button>
+        </section>
+
+        <!-- 5. COUNTDOWN -->
+        <section class="panel reveal" id="countdown" aria-labelledby="count-heading">
+          <p class="micro-caps">COUNTING DOWN</p>
+          <h2 id="count-heading">UNTIL WE SAY “I DO”</h2>
+          <div class="diamond-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+
+          <div class="count-tiles" id="count-tiles" role="timer" aria-label="Countdown to wedding ceremony">
+            <div><span id="c-days">00</span><small>DAYS</small></div>
+            <div><span id="c-hours">00</span><small>HOURS</small></div>
+            <div><span id="c-mins">00</span><small>MINUTES</small></div>
+            <div><span id="c-secs">00</span><small>SECONDS</small></div>
+          </div>
+          <p class="count-sub">Sunday, 14 February 2027 · Nandi Hills, Bengaluru</p>
+        </section>
+
+        <!-- 6. THE CELEBRATIONS — 4 CARDS WITH #E8DCC1 DATE PILLS -->
+        <section class="panel reveal" id="celebrations" aria-labelledby="events-heading">
+          <p class="micro-caps">THE CELEBRATIONS</p>
+          <h2 id="events-heading">AT A GLANCE</h2>
+          <div class="diamond-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+
+          <div class="events-stack">
+            <article class="event-card reveal">
+              <p class="date-pill">FRIDAY, 12TH FEBRUARY 2027</p>
+              <h3>Haldi</h3>
+              <p class="ev-time">11:00 A.M. ONWARDS</p>
+              <p class="ev-venue">The Courtyard, Rao Family Home, Basavanagudi, Bengaluru 560004</p>
+              <p class="ev-dress">Dress: Shades of yellow</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Basavanagudi+Bengaluru+560004" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="haldi" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Haldi+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270212T053000Z/20270212T083000Z&amp;location=The+Courtyard%2C+Basavanagudi%2C+Bengaluru+560004&amp;details=Shades+of+yellow+%C2%B7+Morning+turmeric+blessings." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+
+            <article class="event-card reveal">
+              <p class="date-pill">SATURDAY, 13TH FEBRUARY 2027</p>
+              <h3>Mehndi &amp; Sangeet</h3>
+              <p class="ev-time">6:30 P.M. ONWARDS</p>
+              <p class="ev-venue">The Lawns, Mallige Hill Retreat, Nandi Foothills, Bengaluru 562103</p>
+              <p class="ev-dress">Dress: Festive pastels</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Nandi+Hills+Bengaluru+562103" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="sangeet" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Mehndi+%26+Sangeet+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270213T130000Z/20270213T170000Z&amp;location=Mallige+Hill+Retreat%2C+Nandi+Foothills%2C+Bengaluru+562103&amp;details=Festive+pastels+%C2%B7+Henna%2C+music%2C+and+dinner." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+
+            <article class="event-card reveal">
+              <p class="date-pill">SUNDAY, 14TH FEBRUARY 2027</p>
+              <h3>Wedding</h3>
+              <p class="ev-time">10:12 A.M. ONWARDS</p>
+              <p class="ev-venue">The Grand Terrace, Mallige Hill Retreat, Nandi Foothills, Bengaluru 562103</p>
+              <p class="ev-dress">Dress: Traditional</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Nandi+Hills+Bengaluru+562103" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="wedding" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270214T044200Z/20270214T084200Z&amp;location=The+Grand+Terrace%2C+Mallige+Hill+Retreat%2C+Nandi+Foothills%2C+Bengaluru+562103&amp;details=Traditional+attire+%C2%B7+Terrace+wedding+ceremony." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+
+            <article class="event-card reveal">
+              <p class="date-pill">SUNDAY, 14TH FEBRUARY 2027</p>
+              <h3>Reception</h3>
+              <p class="ev-time">7:30 P.M. ONWARDS</p>
+              <p class="ev-venue">The Ballroom, Mallige Gardens, Palace Road, Bengaluru 560052</p>
+              <div class="ev-actions">
+                <a class="pill-primary" href="https://www.google.com/maps/search/?api=1&amp;query=Mallige+Gardens+Convention+Hall+Palace+Road+Bengaluru+560052" target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Directions
+                </a>
+                <a class="pill-ghost" data-gcal="reception" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reception+%E2%80%94+Ananya+%26+Arjun&amp;dates=20270214T140000Z/20270214T173000Z&amp;location=The+Ballroom%2C+Mallige+Gardens%2C+Palace+Road%2C+Bengaluru+560052&amp;details=Evening+celebration+and+dinner." target="_blank" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg> Save date
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="ics-link" id="save-all-ics">
+            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download all events (.ics)
+          </button>
+        </section>
+
+        <!-- 7. OUR MOMENTS — POLAROID STRIP -->
+        <section class="panel reveal" id="moments" aria-labelledby="moments-heading">
+          <p class="micro-caps">OUR MOMENTS</p>
+          <h2 id="moments-heading">BEFORE THE BIG DAY</h2>
+          <div class="diamond-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+
+          <div class="polaroid-track" id="polaroid-track" role="region" aria-label="Story moments carousel">
+            <button type="button" class="polaroid tilt-1" data-idx="0" aria-label="View photo 1 of 4: Misty Hilltop Morning">
+              <img src="assets/moment-hills.jpg" alt="Ananya and Arjun smiling together on a misty stone terrace overlooking the hills" width="864" height="1152">
+              <span>Misty Mornings</span>
+            </button>
+            <button type="button" class="polaroid tilt-2" data-idx="1" aria-label="View photo 2 of 4: Veranda Coffee">
+              <img src="assets/moment-veranda.jpg" alt="Ananya and Arjun enjoying warm morning tea on a jasmine-framed veranda" width="864" height="1152">
+              <span>Veranda Coffee</span>
+            </button>
+            <button type="button" class="polaroid tilt-3" data-idx="2" aria-label="View photo 3 of 4: Under the Pines">
+              <img src="assets/moment-pines.jpg" alt="Ananya and Arjun walking hand in hand down a lantern-lit pine garden path" width="864" height="1152">
+              <span>Twilight Pines</span>
+            </button>
+            <button type="button" class="polaroid tilt-4" data-idx="3" aria-label="View photo 4 of 4: Chameli &amp; Brass Diya">
+              <img src="assets/moment-jasmine.jpg" alt="Fresh white chameli garlands, hammered brass diya, and olive silk ribbon on cotton paper" width="864" height="1152">
+              <span>Jasmine &amp; Gold</span>
+            </button>
+          </div>
+
+          <div class="carousel-dots" id="carousel-dots" role="group" aria-label="Choose moment">
+            <button type="button" data-slide="0" aria-pressed="true" aria-label="Moment 1"></button>
+            <button type="button" data-slide="1" aria-pressed="false" aria-label="Moment 2"></button>
+            <button type="button" data-slide="2" aria-pressed="false" aria-label="Moment 3"></button>
+            <button type="button" data-slide="3" aria-pressed="false" aria-label="Moment 4"></button>
+          </div>
+        </section>
+
+        <!-- 8. CLOSING & FOOTER (NO RSVP) -->
+        <footer class="panel closing reveal">
+          <div class="diamond-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="closing-quote">Your blessings will make our day complete.</p>
+          <p class="closing-names">Ananya <em class="gold-amp">&amp;</em> Arjun</p>
+          <p class="closing-tag">#AnanyaAndArjun</p>
+          <div class="footer-links">
+            <button type="button" class="text-btn" id="replay-doors">Open envelope again</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" class="text-btn" id="open-share">Personalize link</button>
+          </div>
+          <p class="credit">CHAMELI EDITION · 2027</p>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- FULL-VIEWPORT DARK LIGHTBOX -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-caption">
+    <button type="button" class="lb-close" data-close aria-label="Close gallery"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <figure class="lb-fig">
+      <img id="lb-img" src="assets/moment-hills.jpg" alt="">
+      <figcaption id="lb-caption">1 / 4 · Misty Mornings</figcaption>
+    </figure>
+    <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </dialog>
+
+  <!-- PERSONALIZE LINK DIALOG -->
+  <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title">
+    <div class="share-inner">
+      <button type="button" class="dlg-close" data-close aria-label="Close link generator"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <p class="micro-caps">HOST UTILITY</p>
+      <h2 id="share-title">Personalize link</h2>
+      <p class="share-note">Add a guest name to create a personalized link like <code>#to-Priya-Sharma</code>.</p>
+      <label for="guest-input">Guest or family name</label>
+      <input id="guest-input" type="text" maxlength="48" placeholder="Priya Sharma">
+      <div class="share-box">
+        <code id="share-url">#to-Priya-Sharma</code>
+        <button type="button" class="pill-primary" id="copy-share-btn"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Copy</button>
+      </div>
+      <p class="share-status" id="share-status" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>

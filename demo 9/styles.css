@@ -1,4 +1,22 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Raleway:wght@400;500;600&display=swap');
+@font-face {
+  font-family: Cormorant;
+  src: url("assets/cormorant.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Cormorant;
+  src: url("assets/cormorant-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Outfit;
+  src: url("assets/outfit.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
 
 :root {
   --paper: #f4ead4;
@@ -12,7 +30,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: Raleway, sans-serif; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Outfit, sans-serif; }
 body.locked { overflow: hidden; }
 a { color: inherit; text-decoration: none; }
 img { display: block; width: 100%; }
@@ -43,12 +61,12 @@ img { display: block; width: 100%; }
 .seal {
   position: absolute; top: -58px; width: 112px; height: 112px; border-radius: 50%;
   display: grid; place-items: center; background: #fffdf7; border: 1px solid #a7825a;
-  color: var(--brown); font: 500 43px/1 "Cormorant Garamond", serif;
+  color: var(--brown); font: 500 43px/1 Cormorant, serif;
   box-shadow: 0 8px 25px rgba(54,38,20,.12);
 }
 .seal span { color: var(--clay); font-size: 26px; font-style: italic; }
 .envelope > p { margin: 0 0 13px; color: #9b5229; font-size: 12px; letter-spacing: 4px; }
-.envelope h1 { margin: 0; color: #4b3528; font: 500 78px/.82 "Cormorant Garamond", serif; letter-spacing: -4px; }
+.envelope h1 { margin: 0; color: #4b3528; font: 500 78px/.82 Cormorant, serif; letter-spacing: -4px; }
 .envelope h1 span { display: block; height: 52px; color: #ba8b56; font-size: 53px; font-style: italic; }
 .flourish { width: 180px; height: 1px; margin: 20px 0; background: linear-gradient(90deg, transparent, #b7a07e, transparent); }
 .envelope button {
@@ -85,10 +103,10 @@ body.loaded .topbar { opacity: 1; transform: none; }
   backdrop-filter: blur(3px); box-shadow: 0 25px 70px rgba(43,25,14,.22);
 }
 .hero-card > p { margin: 0 0 12px; color: #eadab9; font-size: 11px; letter-spacing: 3.5px; }
-.hero-card h1 { margin: 0; font: 500 clamp(72px, 9vw, 116px)/.72 "Cormorant Garamond", serif; letter-spacing: -5px; }
+.hero-card h1 { margin: 0; font: 500 clamp(72px, 9vw, 116px)/.72 Cormorant, serif; letter-spacing: -5px; }
 .hero-card h1 span { display: block; height: 85px; color: #cda870; font-size: .7em; font-style: italic; }
 .hero-rule { width: 82px; height: 1px; margin: 18px auto 20px; background: #bda675; }
-.hero-card h2 { margin: 0 0 8px; font: 500 20px "Cormorant Garamond", serif; letter-spacing: 1px; }
+.hero-card h2 { margin: 0 0 8px; font: 500 20px Cormorant, serif; letter-spacing: 1px; }
 .hero-card .location { margin: 0; color: #f1dfbc; font-size: 14px; letter-spacing: .5px; }
 .scroll-cue { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); padding: 12px 20px; border: 1px solid rgba(255,255,255,.45); border-radius: 30px; background: rgba(74,44,28,.28); backdrop-filter: blur(8px); white-space: nowrap; font-size: 10px; letter-spacing: 2px; }
 .scroll-cue span { margin-left: 8px; }
@@ -97,7 +115,7 @@ body.loaded .topbar { opacity: 1; transform: none; }
 .story-image { min-height: 720px; background: url("assets/chennai-env-02-kolam-threshold.webp") center/cover no-repeat; }
 .story-card { align-self: center; width: calc(100% + 70px); margin-left: -70px; padding: 70px 64px; background: #f9f2df; box-shadow: 0 20px 50px rgba(74,53,40,.12); }
 .eyebrow { margin: 0 0 18px; color: #9c4c32; font-size: 10px; font-weight: 600; letter-spacing: 3.5px; }
-.story-card h2, .section-heading h2, .venue article h2 { margin: 0; font: 500 clamp(48px, 5vw, 72px)/.94 "Cormorant Garamond", serif; letter-spacing: -2px; }
+.story-card h2, .section-heading h2, .venue article h2 { margin: 0; font: 500 clamp(48px, 5vw, 72px)/.94 Cormorant, serif; letter-spacing: -2px; }
 .story-card h2 em, .section-heading h2 em, .venue article h2 em { color: #8a4d38; font-weight: 400; }
 .story-card > p:not(.eyebrow) { max-width: 430px; color: #66584b; line-height: 1.85; }
 
@@ -109,15 +127,15 @@ body.loaded .topbar { opacity: 1; transform: none; }
 .event-grid article { min-height: 260px; padding: 42px 38px; border-right: 1px solid rgba(255,255,255,.22); }
 .event-grid article:last-child { border-right: 0; }
 .event-grid time { color: #dec994; font-size: 10px; letter-spacing: 2.5px; }
-.event-grid h3 { margin: 24px 0 12px; font: 500 38px "Cormorant Garamond", serif; }
+.event-grid h3 { margin: 24px 0 12px; font: 500 38px Cormorant, serif; }
 .event-grid p { color: #e5d7c2; line-height: 1.7; }
 
 .gallery { display: grid; grid-template-columns: repeat(3,1fr); background: #f2e7d1; }
 .gallery figure { position: relative; margin: 0; overflow: hidden; }
 .gallery img { height: 620px; object-fit: cover; transition: transform .8s ease; }
 .gallery figure:hover img { transform: scale(1.025); }
-.gallery figcaption { position: absolute; left: 28px; bottom: 24px; color: white; font: 500 28px "Cormorant Garamond", serif; text-shadow: 0 2px 15px rgba(0,0,0,.45); }
-.gallery figcaption span { display: block; margin-bottom: 3px; font: 600 9px Raleway, sans-serif; letter-spacing: 2px; }
+.gallery figcaption { position: absolute; left: 28px; bottom: 24px; color: white; font: 500 28px Cormorant, serif; text-shadow: 0 2px 15px rgba(0,0,0,.45); }
+.gallery figcaption span { display: block; margin-bottom: 3px; font: 600 9px Outfit, sans-serif; letter-spacing: 2px; }
 
 .venue { min-height: 660px; display: grid; grid-template-columns: 60% 40%; background: #efe4cb; }
 .venue-image { background: url("assets/chennai-env-01-heritage-entrance.webp") center/cover no-repeat; }
@@ -127,12 +145,18 @@ body.loaded .topbar { opacity: 1; transform: none; }
 .venue article a { display: inline-flex; align-items: center; gap: 16px; margin-top: 20px; padding-bottom: 8px; border-bottom: 1px solid #9c4c32; color: #9c4c32; font-size: 10px; letter-spacing: 2px; }
 
 footer { min-height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #3e3025; color: #f3e8d1; }
-footer p { margin: 0 0 12px; font: 500 54px "Cormorant Garamond", serif; }
+footer p { margin: 0 0 12px; font: 500 54px Cormorant, serif; }
 footer p span { color: #caa975; font-style: italic; }
 footer small { font-size: 9px; letter-spacing: 3px; }
 
 .reveal { opacity: 0; transform: translateY(25px); transition: opacity .9s ease, transform .9s ease; }
 .reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
 
 @media (max-width: 800px) {
   .topbar nav {

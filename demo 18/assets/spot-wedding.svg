@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <radialGradient id="wd-bg" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#f6ebd6"/>
+    </radialGradient>
+    <radialGradient id="fire-halo" cx="50%" cy="55%" r="55%">
+      <stop offset="0" stop-color="#fff099" stop-opacity=".85"/><stop offset=".6" stop-color="#ff9e24" stop-opacity=".28"/><stop offset="1" stop-color="#ff9e24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="90" cy="90" r="80" fill="url(#wd-bg)" stroke="#a8812f" stroke-width="1.35"/>
+  <circle cx="90" cy="90" r="73" fill="none" stroke="#a8812f" stroke-width=".95" stroke-dasharray="2.5 4"/>
+
+  <!-- Crimson silk drape inside mandap -->
+  <path d="M38 56c24 22 40 24 52 10c12 14 28 12 52-10v78H38Z" fill="#6e1a2c" opacity=".94"/>
+  <path d="M44 56h92v9H44Z" fill="#e8b04a"/>
+  <circle cx="90" cy="112" r="34" fill="url(#fire-halo)"/>
+
+  <!-- Carved ivory pillars with lotus bases -->
+  <g fill="#fbf4e6" stroke="#a8812f" stroke-width="1.25">
+    <rect x="34" y="49" width="10" height="86"/><rect x="136" y="49" width="10" height="86"/>
+    <rect x="52" y="54" width="6" height="81"/><rect x="122" y="54" width="6" height="81"/>
+    <rect x="31" y="128" width="16" height="7" rx="1"/><rect x="133" y="128" width="16" height="7" rx="1"/>
+  </g>
+  <!-- Mandap eaves, dome & kalash finial -->
+  <path d="M24 52h132l-14-14H38Z" fill="#e6d3b2" stroke="#a8812f" stroke-width="1.4"/>
+  <path d="M90 21c-13 6-19 11-22 17h44c-3-6-9-11-22-17Z" fill="#d49e38" stroke="#8b621c" stroke-width=".9"/>
+  <line x1="90" y1="15" x2="90" y2="21" stroke="#a8812f" stroke-width="1.8"/>
+
+  <!-- Draped mogra jasmine & marigold garlands -->
+  <path d="M38 54c18 16 34 16 52 0c18 16 34 16 52 0" fill="none" stroke="#fffaf0" stroke-width="5.2" stroke-dasharray="1 7" stroke-linecap="round"/>
+  <path d="M38 61c18 16 34 16 52 0c18 16 34 16 52 0" fill="none" stroke="#f09222" stroke-width="4.2" stroke-dasharray="1 8" stroke-linecap="round"/>
+
+  <!-- Sacred Havan Kund & layered Agni flame -->
+  <path d="M68 134h44l7-12H61Z" fill="#b85a2a" stroke="#702e12" stroke-width="1.35"/>
+  <path d="M90 86c-10 15-14 23-14 29a14 14 0 0 0 28 0c0-6-4-14-14-29Z" fill="#ff841a"/>
+  <path d="M90 97c-5 8-7 13-7 17a7 7 0 0 0 14 0c0-4-2-9-7-17Z" fill="#ffe885"/>
+  <rect x="26" y="134" width="128" height="8" rx="2" fill="#e8d8ba" stroke="#a8812f" stroke-width="1.15"/>
+</svg>

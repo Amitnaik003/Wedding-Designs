@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <defs>
+    <radialGradient id="marble-disc" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#fffdf8"/><stop offset=".85" stop-color="#f5ecd8"/><stop offset="1" stop-color="#dfd0b1"/>
+    </radialGradient>
+    <g id="carnation-petal">
+      <path d="M130 130C114 96 108 62 130 34C152 62 146 96 130 130Z" fill="#fbf4e6" stroke="#a8812f" stroke-width="1.2"/>
+      <path d="M130 112V64" stroke="#1f5e46" stroke-width="1.6"/>
+      <path d="M130 92c-8-4-12-9-13-14 6 1 11 5 13 14ZM130 92c8-4 12-9 13-14-6 1-11 5-13 14Z" fill="#1f5e46"/>
+      <path d="M130 66c-9-2-14-8-12-16 4 2 6 0 12-4 6 4 8 6 12 4 2 8-3 14-12 16Z" fill="#6e1a2c"/>
+      <circle cx="130" cy="56" r="2.2" fill="#e8b04a"/>
+    </g>
+  </defs>
+  <circle cx="130" cy="130" r="122" fill="url(#marble-disc)" stroke="#a8812f" stroke-width="2.4"/>
+  <circle cx="130" cy="130" r="111" fill="none" stroke="#a8812f" stroke-width="1.2"/>
+  <circle cx="130" cy="130" r="102" fill="none" stroke="#fbf4e6" stroke-width="6" stroke-dasharray="1 10.6" stroke-linecap="round"/>
+  <circle cx="130" cy="130" r="99" fill="none" stroke="#a8812f" stroke-width="1"/>
+  <use href="#carnation-petal"/>
+  <use href="#carnation-petal" transform="rotate(45 130 130)"/>
+  <use href="#carnation-petal" transform="rotate(90 130 130)"/>
+  <use href="#carnation-petal" transform="rotate(135 130 130)"/>
+  <use href="#carnation-petal" transform="rotate(180 130 130)"/>
+  <use href="#carnation-petal" transform="rotate(225 130 130)"/>
+  <use href="#carnation-petal" transform="rotate(270 130 130)"/>
+  <use href="#carnation-petal" transform="rotate(315 130 130)"/>
+  <circle cx="130" cy="130" r="24" fill="#fbf4e6" stroke="#a8812f" stroke-width="2"/>
+  <circle cx="130" cy="130" r="18" fill="none" stroke="#a8812f" stroke-width="1" stroke-dasharray="2 3"/>
+</svg>
